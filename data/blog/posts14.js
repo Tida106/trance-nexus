@@ -1815,4 +1815,57 @@ export const posts14 = [
       ],
     },
   }
+  ,
+  {
+    slug: 'asot-london-drumsheds-2026-recap',
+    date: '2026-11-17',
+    readTime: 3,
+    tags: ['armin-van-buuren', 'asot', 'events'],
+    en: {
+      title: 'ASOT London at Drumsheds: Recap of the 25th Anniversary Finale',
+      description: 'A recap of A State of Trance London at Drumsheds on 14 November 2026: Armin van Buuren on the X Stage, the Face 2 Face with Giuseppe Ottaviani, a Pete Tong intro and what comes next.',
+      excerpt: 'A State of Trance London closed the brand’s 25th anniversary celebrations at Drumsheds. Here is what happened and what is coming in 2027.',
+      content: [
+        {
+          heading: 'The finale of the 25th anniversary run',
+          body: `<p>On Saturday 14 November, Drumsheds in London hosted the last stop of A State of Trance’s 25th anniversary celebrations. According to <a href="https://trancehistory.com/2026/11/15/at-the-drumsheds-in-london-the-25th-anniversary-celebrations-of-a-state-of-trance-come-to-a-close/" target="_blank" rel="noopener">Trance History</a>, earlier stops were Rotterdam, Warsaw, Ho Chi Minh City and Hong Kong, plus special nights at Ibiza’s UNVRS. The venue ran three areas, the X, Y and Z Stages, and the bill mixed established names such as Cosmic Gate, Ferry Corsten, Ruben de Ronde and Andrew Rayel with newer neo-classic trance acts including Modeā, Deveraux, Funk Tribu, Ben Hemsley, Luvstruck and River. If you missed our preview, you can read it in the <a href="/blog/asot-london-drumsheds-2026">ASOT London guide</a>.</p>`,
+        },
+        {
+          heading: 'Armin on the X Stage',
+          body: `<p>Armin van Buuren opened the X Stage, the main stage, before his Face 2 Face. Sacha joined him to perform <em>Set Me Free</em> and the more recent <em>Everlasting</em>, and Jonathan Mendelsohn appeared for what looks like a new Armin van Buuren and Andrew Bayer collaboration. Trance History calls it one of the most interesting unreleased IDs of the night and expects an official release next year.</p><p>During the set, Pete Tong delivered a special intro. Armin later said it will be the same intro that opens the A State of Trance Year Mix 2026, which he confirmed for 11 December the morning after the show (<a href="https://weraveyou.com/2026/11/armin-van-buuren-a-state-of-trance-year-mix-2026-december-11" target="_blank" rel="noopener">We Rave You</a>).</p>`,
+        },
+        {
+          heading: 'Face 2 Face with Giuseppe Ottaviani',
+          body: `<p>The set many fans were waiting for was the Face 2 Face between Armin and Giuseppe Ottaviani. Ottaviani has used the format more in recent years, often pairing with artists from further outside trance, so a meeting with a leading name from his own Italian trance scene stood out. Trance History says the full set will be posted online along with the other recordings from the event, so it is worth watching for when it arrives.</p>`,
+        },
+        {
+          heading: 'What comes next',
+          body: `<p>The next dates are <a href="/blog/asot-rotterdam-2027-guide">A State of Trance Rotterdam on 26 and 27 February 2027</a> and <a href="/blog/asot-los-angeles-2027">A State of Trance Los Angeles on 11 and 12 June 2027</a>. Trance History also reports that a new celebratory anthem called <em>Into the Unknown</em> has been announced, produced entirely by Armin himself. The ASOT 2027 anthem was first previewed as an ID in the <a href="/blog/asot-1300-ade-special">ASOT 1300 ADE Special</a>.</p>`,
+        },
+      ],
+    },
+    ja: {
+      title: 'ASOT London（Drumsheds）レポート：25周年フィナーレ',
+      description: '2026年11月14日にDrumshedsで開催されたA State of Trance Londonのレポート。Armin van BuurenのXステージ、Giuseppe OttavianiとのFace 2 Face、Pete Tongのイントロ、そして今後の予定を紹介します。',
+      excerpt: 'A State of Trance Londonが、25周年記念イベントの締めくくりとしてDrumshedsで開催されました。当日の様子と2027年の予定をまとめます。',
+      content: [
+        {
+          heading: '25周年イベントの締めくくり',
+          body: `<p>11月14日（土）、ロンドンのDrumshedsでA State of Trance 25周年記念イベントの最終公演が開催されました。<a href="https://trancehistory.com/2026/11/15/at-the-drumsheds-in-london-the-25th-anniversary-celebrations-of-a-state-of-trance-come-to-a-close/" target="_blank" rel="noopener">Trance History</a>によると、これまでの開催地はロッテルダム、ワルシャワ、ホーチミン、香港で、イビサのUNVRSでも特別な夜がありました。会場はX・Y・Zの3ステージ構成で、Cosmic Gate、Ferry Corsten、Ruben de Ronde、Andrew Rayelといったベテランから、Modeā、Deveraux、Funk Tribu、Ben Hemsley、Luvstruck、Riverなどネオクラシック系の新世代まで出演しました。事前情報は<a href="/blog/asot-london-drumsheds-2026">ASOT Londonガイド</a>をご覧ください。</p>`,
+        },
+        {
+          heading: 'ArminのXステージ',
+          body: `<p>Armin van BuurenはFace 2 Faceの前にメインのXステージを担当しました。Sachaがゲストで登場し、昨年のヒット<em>Set Me Free</em>と最近の曲<em>Everlasting</em>を披露。Jonathan Mendelsohnも登場し、ArminとAndrew Bayerの新しいコラボとみられる曲を歌いました。Trance Historyはこの夜で特に注目のIDの一つとし、来年に正式リリースされる見込みと伝えています。</p><p>セット中にはPete Tongによる特別なイントロも流れました。Arminは後日、これが12月11日リリースの「A State of Trance Year Mix 2026」の冒頭と同じイントロだと明かしています（<a href="https://weraveyou.com/2026/11/armin-van-buuren-a-state-of-trance-year-mix-2026-december-11" target="_blank" rel="noopener">We Rave You</a>）。</p>`,
+        },
+        {
+          heading: 'Giuseppe OttavianiとのFace 2 Face',
+          body: `<p>多くのファンが待っていたのが、ArminとGiuseppe OttavianiのFace 2 Faceです。Ottavianiは近年このスタイルを増やしていて、トランスから離れたジャンルのアーティストと組むことも多いため、同じイタリアのトランスシーンを代表する存在との共演は特別でした。Trance Historyによると、セット全編は他の録画と一緒にオンラインで公開される予定です。公開されたらぜひご覧ください。</p>`,
+        },
+        {
+          heading: '今後の予定',
+          body: `<p>次の開催は、<a href="/blog/asot-rotterdam-2027-guide">2027年2月26〜27日のA State of Trance Rotterdam</a>と、<a href="/blog/asot-los-angeles-2027">2027年6月11〜12日のA State of Trance Los Angeles</a>です。Trance Historyは、Arminが単独で制作した新しい記念アンセム<em>Into the Unknown</em>が発表されたとも伝えています。ASOT 2027アンセムは、<a href="/blog/asot-1300-ade-special">ASOT 1300 ADEスペシャル</a>でIDとして初めて披露されました。</p>`,
+        },
+      ],
+    },
+  }
 ];

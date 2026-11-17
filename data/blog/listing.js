@@ -1,6 +1,9 @@
 // Lightweight listing data — no article body content.
 // Newest first. Keep in sync with data/blog/posts.js when adding articles.
 export const listing = [
+  { slug: 'asot-london-drumsheds-2026-recap', date: '2026-11-17', readTime: 3, tags: ['armin-van-buuren', 'asot', 'events'],
+    en: { title: 'ASOT London at Drumsheds: Recap of the 25th Anniversary Finale', excerpt: 'A State of Trance London closed the brand’s 25th anniversary celebrations at Drumsheds. Here is what happened and what is coming in 2027.' },
+    ja: { title: 'ASOT London（Drumsheds）レポート：25周年フィナーレ', excerpt: 'A State of Trance Londonが、25周年記念イベントの締めくくりとしてDrumshedsで開催されました。当日の様子と2027年の予定をまとめます。' } },
   { slug: 'ruben-de-ronde-find-your-harmony-500-prague-live', date: '2026-11-13', readTime: 2, tags: ['ruben-de-ronde', 'uplifting', 'events'],
     en: { title: 'Ruben de Ronde Live at Find Your Harmony 500, Prague: Watch the Set', excerpt: 'Ruben de Ronde’s Live at Find Your Harmony 500, Prague is now on the Find Your Harmony YouTube channel. Here is how to enjoy it.' },
     ja: { title: 'Ruben de Ronde「Live at Find Your Harmony 500, Prague」：ライブセットを観る', excerpt: 'Ruben de Rondeの「Live at Find Your Harmony 500, Prague」がFind Your HarmonyのYouTubeチャンネルで公開されています。楽しみ方を紹介します。' } },
