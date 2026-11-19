@@ -1,6 +1,12 @@
 // Lightweight listing data — no article body content.
 // Newest first. Keep in sync with data/blog/posts.js when adding articles.
 export const listing = [
+  { slug: 'stoneblue-arizona-sunrise-ellen-smith', date: '2026-11-19', readTime: 2, tags: ['ilan-bluestone', 'uplifting', 'releases'],
+    en: { title: 'Stoneblue “Arizona Sunrise” ft. Ellen Smith: A Nostalgic Trance Single on Dreamstate', excerpt: 'Stoneblue, the alias of Ilan Bluestone, returns with “Arizona Sunrise” featuring Ellen Smith on Dreamstate Records.' },
+    ja: { title: 'Stoneblue「Arizona Sunrise」feat. Ellen Smith：Dreamstateからのノスタルジックなトランス', excerpt: 'Ilan BluestoneのエイリアスStoneblueが、Ellen Smithを迎えた「Arizona Sunrise」をDreamstate Recordsからリリースしました。' } },
+  { slug: 'asot-year-mix-2026-december-11', date: '2026-11-19', readTime: 2, tags: ['armin-van-buuren', 'asot', 'releases'],
+    en: { title: 'A State of Trance Year Mix 2026: 120 Tracks in 120 Minutes Arrives December 11', excerpt: 'Armin van Buuren’s A State of Trance Year Mix 2026 lands on 11 December: 120 tracks in two hours, opened by a Pete Tong intro.' },
+    ja: { title: 'A State of Trance Year Mix 2026：120分に120曲、12月11日リリース', excerpt: 'Armin van BuurenのA State of Trance Year Mix 2026が12月11日に登場。2時間に120曲、Pete Tongのイントロで幕を開けます。' } },
   { slug: 'asot-london-drumsheds-2026-recap', date: '2026-11-17', readTime: 3, tags: ['armin-van-buuren', 'asot', 'events'],
     en: { title: 'ASOT London at Drumsheds: Recap of the 25th Anniversary Finale', excerpt: 'A State of Trance London closed the brand’s 25th anniversary celebrations at Drumsheds. Here is what happened and what is coming in 2027.' },
     ja: { title: 'ASOT London（Drumsheds）レポート：25周年フィナーレ', excerpt: 'A State of Trance Londonが、25周年記念イベントの締めくくりとしてDrumshedsで開催されました。当日の様子と2027年の予定をまとめます。' } },

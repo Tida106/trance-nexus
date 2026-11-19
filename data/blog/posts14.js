@@ -1868,4 +1868,86 @@ export const posts14 = [
       ],
     },
   }
+  ,
+  {
+    slug: 'asot-year-mix-2026-december-11',
+    date: '2026-11-19',
+    readTime: 2,
+    tags: ['armin-van-buuren', 'asot', 'releases'],
+    en: {
+      title: 'A State of Trance Year Mix 2026: 120 Tracks in 120 Minutes Arrives December 11',
+      description: 'Armin van Buuren’s A State of Trance Year Mix 2026 arrives on 11 December with 120 tracks in two hours and an intro voiced by Pete Tong. Here is what we know.',
+      excerpt: 'Armin van Buuren’s A State of Trance Year Mix 2026 lands on 11 December: 120 tracks in two hours, opened by a Pete Tong intro.',
+      content: [
+        {
+          heading: 'What to expect',
+          body: `<p>Armin van Buuren has confirmed <strong>A State of Trance Year Mix 2026</strong> for <strong>11 December 2026</strong>. According to <a href="https://tranceattack.net/asot-year-mix-2026/" target="_blank" rel="noopener">Trance Attack</a>, it packs <strong>120 tracks into 120 minutes</strong>, looks back over Armin’s 2026 using listener Tune of the Year votes and his own favourites, and is the 23rd edition of the series, closing ASOT’s 25th anniversary year.</p>`,
+        },
+        {
+          heading: 'The Pete Tong intro',
+          body: `<p>The mix opens with an intro voiced by Pete Tong. If you were at Drumsheds, you may remember it: Armin opened his London set with the same intro, as covered in our <a href="/blog/asot-london-drumsheds-2026-recap">ASOT London recap</a>.</p>`,
+        },
+        {
+          heading: 'Artists announced so far',
+          body: `<p>The first names confirmed are Above &amp; Beyond, Adam Beyer, Ferry Corsten, Paul van Dyk and Hannah Laing. The full tracklist has not been published yet, so we will not guess at the rest. It is a good one to save for a long listen once it is out, since a year of trance in two hours rewards starting from the first track.</p>`,
+        },
+      ],
+    },
+    ja: {
+      title: 'A State of Trance Year Mix 2026：120分に120曲、12月11日リリース',
+      description: 'Armin van BuurenのA State of Trance Year Mix 2026は12月11日リリース。2時間に120曲を収録し、Pete Tongの声のイントロで始まります。現時点でわかっている情報をまとめました。',
+      excerpt: 'Armin van BuurenのA State of Trance Year Mix 2026が12月11日に登場。2時間に120曲、Pete Tongのイントロで幕を開けます。',
+      content: [
+        {
+          heading: '内容について',
+          body: `<p>Armin van Buurenが<strong>A State of Trance Year Mix 2026</strong>を<strong>2026年12月11日</strong>にリリースすると発表しました。<a href="https://tranceattack.net/asot-year-mix-2026/" target="_blank" rel="noopener">Trance Attack</a>によると、<strong>120分に120曲</strong>を収録し、リスナー投票のTune of the Yearと本人のお気に入りを軸にArminの2026年を振り返る内容です。シリーズ23作目で、ASOT 25周年の締めくくりになります。</p>`,
+        },
+        {
+          heading: 'Pete Tongのイントロ',
+          body: `<p>ミックスはPete Tongの声によるイントロで始まります。Drumshedsにいた方は覚えているかもしれません。Arminはロンドンのセットをこのイントロでスタートしています。詳しくは<a href="/blog/asot-london-drumsheds-2026-recap">ASOT Londonレポート</a>をご覧ください。</p>`,
+        },
+        {
+          heading: '発表済みのアーティスト',
+          body: `<p>現時点で発表されているのは、Above &amp; Beyond、Adam Beyer、Ferry Corsten、Paul van Dyk、Hannah Laingです。トラックリストはまだ公開されていないため、それ以上は推測しません。2時間で1年分のトランスを聴けるミックスなので、公開されたら最初の1曲目からじっくり聴くのがおすすめです。</p>`,
+        },
+      ],
+    },
+  }
+  ,
+  {
+    slug: 'stoneblue-arizona-sunrise-ellen-smith',
+    date: '2026-11-19',
+    readTime: 2,
+    tags: ['ilan-bluestone', 'uplifting', 'releases'],
+    en: {
+      title: 'Stoneblue “Arizona Sunrise” ft. Ellen Smith: A Nostalgic Trance Single on Dreamstate',
+      description: 'Ilan Bluestone’s Stoneblue alias returns with “Arizona Sunrise” featuring Ellen Smith, out now on Dreamstate Records. Here is what it sounds like.',
+      excerpt: 'Stoneblue, the alias of Ilan Bluestone, returns with “Arizona Sunrise” featuring Ellen Smith on Dreamstate Records.',
+      content: [
+        {
+          heading: 'A new Stoneblue single',
+          body: `<p><a href="/artists/ilan-bluestone">Ilan Bluestone</a>’s Stoneblue alias is back with <strong>“Arizona Sunrise”</strong> featuring Ellen Smith, out now on Dreamstate Records, as reported by <a href="https://www.edmtunes.com/2026/11/17/stoneblue-arizona-sunrise-ft-ellen-smith/" target="_blank" rel="noopener">EDMTunes</a>. The track draws on Bluestone’s new home base in Arizona: Smith, a Leeds-based singer-songwriter, visited him there and wrote the lyrics, with the desert landscape as inspiration.</p>`,
+        },
+        {
+          heading: 'How it sounds',
+          body: `<p>It opens with moody, atmospheric textures and builds into shimmery chimes, sweeping strings, bright keys and glowing synth lines, with airy, weightless vocals from Smith. Bluestone said he wanted it to capture a nostalgic trance feeling, which is why it is a Stoneblue release. It suits a sunrise or a long drive, and it arrives just before Dreamstate SoCal, which we cover in our <a href="/blog/dreamstate-socal-2026-complete-guide">Dreamstate SoCal 2026 guide</a>.</p>`,
+        },
+      ],
+    },
+    ja: {
+      title: 'Stoneblue「Arizona Sunrise」feat. Ellen Smith：Dreamstateからのノスタルジックなトランス',
+      description: 'Ilan BluestoneのエイリアスStoneblueが、Ellen Smithを迎えた「Arizona Sunrise」をDreamstate Recordsからリリース。サウンドの特徴を紹介します。',
+      excerpt: 'Ilan BluestoneのエイリアスStoneblueが、Ellen Smithを迎えた「Arizona Sunrise」をDreamstate Recordsからリリースしました。',
+      content: [
+        {
+          heading: 'Stoneblueの新曲',
+          body: `<p><a href="/artists/ilan-bluestone">Ilan Bluestone</a>のエイリアスStoneblueが、Ellen Smithを迎えた<strong>「Arizona Sunrise」</strong>をDreamstate Recordsからリリースしました（<a href="https://www.edmtunes.com/2026/11/17/stoneblue-arizona-sunrise-ft-ellen-smith/" target="_blank" rel="noopener">EDMTunes</a>より）。曲は、Bluestoneの新しい拠点であるアリゾナがテーマです。リーズ出身のシンガーソングライターEllen Smithが現地を訪れ、砂漠の風景に刺激を受けて歌詞を書いたそうです。</p>`,
+        },
+        {
+          heading: 'サウンドの特徴',
+          body: `<p>ムーディーで雰囲気のある音から始まり、きらめくチャイム、広がるストリングス、明るいキー、輝くシンセへと盛り上がっていきます。Ellen Smithの声は軽やかで浮遊感があります。Bluestoneは、ノスタルジックなトランスの感覚を込めたかったためStoneblue名義でリリースしたと話しています。朝焼けやドライブのお供にぴったりです。直前の話題としてDreamstate SoCalも開催されます。詳しくは<a href="/blog/dreamstate-socal-2026-complete-guide">Dreamstate SoCal 2026ガイド</a>をご覧ください。</p>`,
+        },
+      ],
+    },
+  }
 ];
