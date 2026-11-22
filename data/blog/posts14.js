@@ -320,7 +320,7 @@ export const posts14 = [
       content: [
         {
           heading: '1. Event Basics',
-          body: '<ul><li><strong>Edition:</strong> 11th</li><li><strong>Dates:</strong> November 20–21, 2026</li><li><strong>Venue:</strong> Queen Mary Waterfront, Long Beach, CA</li><li><strong>Organizer:</strong> Insomniac</li></ul><p>According to EDM Tunes, the 2026 edition has over 70 acts across four stages. The new additions are the Long Beach Amphitheater and Beatbox\'s Art Car stage, which features local trance artists.</p>'
+          body: '<p><strong>Update: this festival took place on 20 and 21 November 2026.</strong> The information below is kept as it was before the event. The next big dates for trance fans are in our <a href="/blog/asot-rotterdam-2027-guide">ASOT Rotterdam 2027 guide</a> and <a href="/blog/asot-los-angeles-2027">ASOT Los Angeles 2027 article</a>.</p><ul><li><strong>Edition:</strong> 11th</li><li><strong>Dates:</strong> November 20–21, 2026</li><li><strong>Venue:</strong> Queen Mary Waterfront, Long Beach, CA</li><li><strong>Organizer:</strong> Insomniac</li></ul><p>According to EDM Tunes, the 2026 edition has over 70 acts across four stages. The new additions are the Long Beach Amphitheater and Beatbox\'s Art Car stage, which features local trance artists.</p>'
         },
         {
           heading: '2. Above & Beyond: Anjunabeats Classics',
@@ -343,7 +343,7 @@ export const posts14 = [
       content: [
         {
           heading: '1. 開催概要',
-          body: '<ul><li><strong>回数：</strong>第11回</li><li><strong>日程：</strong>2026年11月20〜21日</li><li><strong>会場：</strong>Queen Mary Waterfront（カリフォルニア州ロングビーチ）</li><li><strong>主催：</strong>Insomniac</li></ul><p>EDM Tunesによると、2026年は4ステージで70組を超える出演者が登場します。新たに加わったのはLong Beach Amphitheaterと、地元のトランスアーティストを紹介するBeatboxのArt Carステージです。</p>'
+          body: '<p><strong>更新：このフェスは2026年11月20〜21日に開催されました。</strong>以下は開催前の情報のまま残しています。次の注目イベントは<a href="/blog/asot-rotterdam-2027-guide">ASOT Rotterdam 2027ガイド</a>と<a href="/blog/asot-los-angeles-2027">ASOT Los Angeles 2027の記事</a>をご覧ください。</p><ul><li><strong>回数：</strong>第11回</li><li><strong>日程：</strong>2026年11月20〜21日</li><li><strong>会場：</strong>Queen Mary Waterfront（カリフォルニア州ロングビーチ）</li><li><strong>主催：</strong>Insomniac</li></ul><p>EDM Tunesによると、2026年は4ステージで70組を超える出演者が登場します。新たに加わったのはLong Beach Amphitheaterと、地元のトランスアーティストを紹介するBeatboxのArt Carステージです。</p>'
         },
         {
           heading: '2. Above & Beyond：Anjunabeats Classics',
