@@ -1950,4 +1950,129 @@ export const posts14 = [
       ],
     },
   }
+  ,
+  {
+    slug: 'trance-radio-shows-guide',
+    date: '2026-11-29',
+    readTime: 5,
+    tags: ['radio', 'guide', 'armin-van-buuren'],
+    en: {
+      title: 'Trance Radio Shows Guide: What Each Show Sounds Like',
+      description: 'A listener’s guide to 13 trance radio shows, from A State of Trance and Group Therapy to Maddix and Vini Vici: what each one feels like and who it suits.',
+      excerpt: 'Not sure which trance radio show to start with? Here is what each one feels like and who it suits.',
+      content: [
+        {
+          heading: 'How to use this guide',
+          body: `<p>Trance radio is still the easiest way to hear what is new each week. Almost every show below is free as a podcast or on YouTube, so you can sample an episode and keep the one that fits your mood. Our <a href="/radio">Radio page</a> lists every show with its schedule. Here is what each one actually feels like.</p>`,
+        },
+        {
+          heading: 'A State of Trance (Armin van Buuren)',
+          body: `<p>The flagship weekly show hosted by Armin van Buuren. Start here if you want the broad picture of where trance is right now. See our <a href="/blog/asot-los-angeles-2027">ASOT Los Angeles 2027</a> article for where the brand is heading.</p>`,
+        },
+        {
+          heading: 'Group Therapy Radio (Above & Beyond)',
+          body: `<p>A two-hour weekly show that includes a 30-minute guest mix, regular interviews and “Flashback” classics alongside new releases from Anjunabeats and other labels (<a href="https://www.mixcloud.com/aboveandbeyond/" target="_blank" rel="noopener">Mixcloud</a>). It began in November 2012 as the successor to Trance Around the World. Pick it for emotional, melodic progressive and trance with a strong sense of community.</p>`,
+        },
+        {
+          heading: 'Future Sound of Egypt (Aly & Fila)',
+          body: `<p>Aly & Fila’s two-hour weekly show is built around uplifting and euphoric trance, the sound they are known for (<a href="https://en.wikipedia.org/wiki/Aly_%26_Fila" target="_blank" rel="noopener">Wikipedia</a>). The show has run since 2006 and has grown into a label and events brand of the same name. Pick it for the big, bright, hands-in-the-air side of trance.</p>`,
+        },
+        {
+          heading: 'Find Your Harmony (Andrew Rayel)',
+          body: `<p>A weekly two-hour mix of trance, progressive and melodic techno, often drawing on Rayel’s own labels, with recurring segments such as the Light Side Track of the Week (<a href="https://podcastrex.com/shows/find-your-harmony-radioshow" target="_blank" rel="noopener">Podcast Rex</a>). The 500th episode was celebrated at EPIC in Prague; see our <a href="/blog/ruben-de-ronde-find-your-harmony-500-prague-live">Ruben de Ronde Prague set</a> article. Pick it for modern, energetic uplifting trance.</p>`,
+        },
+        {
+          heading: 'Resonation Radio (Ferry Corsten)',
+          body: `<p>Roughly one hour a week of new music from across trance and progressive, with highlights that mix Ferry’s own collaborations and fresh releases from many labels (<a href="https://podcasts.apple.com/us/podcast/id361221823" target="_blank" rel="noopener">Apple Podcasts</a>). It airs on Wednesdays at 8 pm CET. Pick it when you want a compact, current snapshot you can finish on a commute.</p>`,
+        },
+        {
+          heading: 'VONYC Sessions (Paul van Dyk)',
+          body: `<p>One of the longest-running shows in electronic music. It launched on 31 August 2006 (<a href="https://edmidentity.com/?p=223123" target="_blank" rel="noopener">EDM Identity</a>) and reached its 1,000th episode in January 2026, celebrated with a sold-out event in Berlin (<a href="https://www.skiddle.com/news/all/Paul-van-Dyk-marks-1000-episodes-of-VONYC-Sessions-with-new-single-and-global-tour/61232/" target="_blank" rel="noopener">Skiddle</a>). Pick it for a personal, host-led hour that bridges classic records and newer sounds.</p>`,
+        },
+        {
+          heading: 'Open Up (Simon Patterson)',
+          body: `<p>The radio show of Simon Patterson’s Open Up brand, known for underground trance, tech and psy (<a href="https://podnews.net/podcast/i4ttw" target="_blank" rel="noopener">Podnews</a>). Pick it when you want a darker, driving sound instead of the usual uplifting melodies.</p>`,
+        },
+        {
+          heading: 'GO On Air (Giuseppe Ottaviani)',
+          body: `<p>When Giuseppe Ottaviani relaunched the show in 2017, it became a monthly, multimedia show that airs an hour of his Live 2.0 sets, so you hear a live act rather than a standard mix (<a href="https://www.giuseppeottaviani.com/new-go-air-show-kicks-off-live-2-0-buenos-aires-set/" target="_blank" rel="noopener">official site</a>). Pick it for hands-on, emotional uplifting trance played live.</p>`,
+        },
+        {
+          heading: 'Statement! Radio (Ruben de Ronde)',
+          body: `<p>The weekly show from Ruben de Ronde, co-host of A State of Trance and founder of the Statement! label (<a href="https://edm.com/interviews/meet-ruben-de-ronde-one-of-the-biggest-influencers-in-trance-music" target="_blank" rel="noopener">EDM.com</a>). Pick it for progressive and trance with a warm, melodic feel.</p>`,
+        },
+        {
+          heading: 'Altitude Radio (MaRLo)',
+          body: `<p>MaRLo’s show of uplifting and tech trance, broadcast on AH.FM. Pick it for high-energy, festival-style trance.</p>`,
+        },
+        {
+          heading: 'Maddix presents XTTC Radio',
+          body: `<p>A monthly show from Maddix in the techno, trance and rave space, released on the first Friday of each month (<a href="https://podcasts.apple.com/us/podcast/maddix-presents-xttc-radio/id1766521871" target="_blank" rel="noopener">Apple Podcasts</a>). Pick it for a harder, rave-ready edge.</p>`,
+        },
+        {
+          heading: 'Dreamstate Radio by Vini Vici',
+          body: `<p>A monthly psytrance show from Vini Vici (<a href="https://soundcloud.com/vinivicimusic" target="_blank" rel="noopener">SoundCloud</a>). Pick it for high-energy psytrance.</p>`,
+        },
+      ],
+    },
+    ja: {
+      title: 'トランスのラジオ番組ガイド：各番組の雰囲気を紹介',
+      description: 'A State of TranceやGroup TherapyからMaddix、Vini Viciまで、13のトランスのラジオ番組の雰囲気と、どんな人に向いているかを紹介します。',
+      excerpt: 'どのトランスのラジオ番組から聴けばいいか迷っている方へ。各番組の雰囲気と向いている人を紹介します。',
+      content: [
+        {
+          heading: 'このガイドの使い方',
+          body: `<p>トランスの新曲を知るには、今もラジオ番組が一番手軽です。ほとんどの番組はポッドキャストかYouTubeで無料で聴けるので、気になる1本を試して、気分に合うものを続けるのがおすすめです。放送スケジュールは<a href="/radio">Radioページ</a>にまとめています。ここでは各番組の雰囲気を紹介します。</p>`,
+        },
+        {
+          heading: 'A State of Trance（Armin van Buuren）',
+          body: `<p>Armin van Buurenがホストを務める、トランスの顔ともいえる週刊番組です。いまのトランスを広く知りたい人は、まずこの番組から。ブランドの今後は<a href="/blog/asot-los-angeles-2027">ASOT Los Angeles 2027</a>の記事をご覧ください。</p>`,
+        },
+        {
+          heading: 'Group Therapy Radio（Above & Beyond）',
+          body: `<p>毎週2時間で、30分のゲストミックスや定期的なインタビュー、「Flashback」の名曲、Anjunabeatsなどの新曲を紹介します（<a href="https://www.mixcloud.com/aboveandbeyond/" target="_blank" rel="noopener">Mixcloud</a>）。2012年11月にTrance Around the Worldの後継として始まりました。エモーショナルでメロディックなプログレッシブ／トランスと、リスナーとの一体感を楽しみたい人に向いています。</p>`,
+        },
+        {
+          heading: 'Future Sound of Egypt（Aly & Fila）',
+          body: `<p>Aly & Filaが毎週2時間お届けする番組で、彼らの代名詞であるアップリフティングでユーフォリックなトランスが中心です（<a href="https://en.wikipedia.org/wiki/Aly_%26_Fila" target="_blank" rel="noopener">Wikipedia</a>）。2006年に始まり、同名のレーベルやイベントのブランドにも成長しました。明るく壮大な、手を挙げたくなるトランスが好きな人におすすめです。</p>`,
+        },
+        {
+          heading: 'Find Your Harmony（Andrew Rayel）',
+          body: `<p>トランス、プログレッシブ、メロディックテクノを毎週2時間のミックスで届ける番組で、Rayel自身のレーベルの曲も多く、「Light Side Track of the Week」などのコーナーがあります（<a href="https://podcastrex.com/shows/find-your-harmony-radioshow" target="_blank" rel="noopener">Podcast Rex</a>）。第500回はプラハのEPICで祝われました。詳しくは<a href="/blog/ruben-de-ronde-find-your-harmony-500-prague-live">Ruben de Rondeのプラハでのセット</a>の記事をご覧ください。現代的でエネルギッシュなアップリフティング・トランスが好きな人向けです。</p>`,
+        },
+        {
+          heading: 'Resonation Radio（Ferry Corsten）',
+          body: `<p>毎週約1時間、トランスとプログレッシブの新曲を中心に、Ferry本人のコラボ曲や各レーベルの新作を紹介します（<a href="https://podcasts.apple.com/us/podcast/id361221823" target="_blank" rel="noopener">Apple Podcasts</a>）。水曜20時（CET）に放送されます。通勤時間にちょうど聴ける、コンパクトで最新のスナップショットが欲しいときにおすすめです。</p>`,
+        },
+        {
+          heading: 'VONYC Sessions（Paul van Dyk）',
+          body: `<p>エレクトロニックミュージックで最も長く続く番組の一つです。2006年8月31日に始まり（<a href="https://edmidentity.com/?p=223123" target="_blank" rel="noopener">EDM Identity</a>）、2026年1月に第1,000回を迎えて、ベルリンで完売のイベントが開催されました（<a href="https://www.skiddle.com/news/all/Paul-van-Dyk-marks-1000-episodes-of-VONYC-Sessions-with-new-single-and-global-tour/61232/" target="_blank" rel="noopener">Skiddle</a>）。クラシックと新しいサウンドをつなぐ、ホストの個性が光る1時間を楽しみたい人におすすめです。</p>`,
+        },
+        {
+          heading: 'Open Up（Simon Patterson）',
+          body: `<p>Simon Pattersonの「Open Up」ブランドの番組で、アンダーグラウンドなトランス、テック、サイを扱います（<a href="https://podnews.net/podcast/i4ttw" target="_blank" rel="noopener">Podnews</a>）。アップリフティングなメロディとは違う、ダークで疾走感のあるサウンドが聴きたいときに向いています。</p>`,
+        },
+        {
+          heading: 'GO On Air（Giuseppe Ottaviani）',
+          body: `<p>Giuseppe Ottavianiが2017年に刷新した番組は、月1回のマルチメディア番組となり、Live 2.0のセットを1時間分放送します。通常のミックスではなく、ライブアクトを聴ける番組です（<a href="https://www.giuseppeottaviani.com/new-go-air-show-kicks-off-live-2-0-buenos-aires-set/" target="_blank" rel="noopener">公式サイト</a>）。生演奏のようなエモーショナルなアップリフティング・トランスが好きな人におすすめです。</p>`,
+        },
+        {
+          heading: 'Statement! Radio（Ruben de Ronde）',
+          body: `<p>A State of Trance の共同ホストで、Statement!レーベルの創設者でもあるRuben de Rondeの週刊番組です（<a href="https://edm.com/interviews/meet-ruben-de-ronde-one-of-the-biggest-influencers-in-trance-music" target="_blank" rel="noopener">EDM.com</a>）。温かくメロディックなプログレッシブとトランスが好きな人向けです。</p>`,
+        },
+        {
+          heading: 'Altitude Radio（MaRLo）',
+          body: `<p>MaRLoによるアップリフティングとテックトランスの番組で、AH.FMで放送されています。ハイエナジーなフェス向きのトランスが好きな人におすすめです。</p>`,
+        },
+        {
+          heading: 'Maddix presents XTTC Radio',
+          body: `<p>Maddixによる、テクノ、トランス、レイヴ系の月1回の番組です。毎月第1金曜に配信されます（<a href="https://podcasts.apple.com/us/podcast/maddix-presents-xttc-radio/id1766521871" target="_blank" rel="noopener">Apple Podcasts</a>）。ハードでレイヴ感のあるサウンドが好きな人向けです。</p>`,
+        },
+        {
+          heading: 'Dreamstate Radio by Vini Vici',
+          body: `<p>Vini Viciによる月1回のサイトランス番組です（<a href="https://soundcloud.com/vinivicimusic" target="_blank" rel="noopener">SoundCloud</a>）。ハイエナジーなサイトランスが好きな人向けです。</p>`,
+        },
+      ],
+    },
+  }
 ];

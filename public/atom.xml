@@ -5,12 +5,20 @@
   <link href="https://trance-nexus.com/atom.xml" rel="self" type="application/atom+xml" />
   <link href="https://trance-nexus.com" />
   <id>https://trance-nexus.com/atom.xml</id>
-  <updated>2026-11-19T00:00:00.000Z</updated>
+  <updated>2026-11-29T00:00:00.000Z</updated>
   <author>
     <name>TRANCE NEXUS</name>
     <email>hello.sacredjapan@gmail.com</email>
   </author>
   <generator>trance-nexus atom generator</generator>
+  <entry>
+    <title>Trance Radio Shows Guide: What Each Show Sounds Like</title>
+    <link href="https://trance-nexus.com/blog/trance-radio-shows-guide" />
+    <id>https://trance-nexus.com/blog/trance-radio-shows-guide</id>
+    <updated>2026-11-29T00:00:00.000Z</updated>
+    <published>2026-11-29T00:00:00.000Z</published>
+    <summary>Not sure which trance radio show to start with? Here is what each one feels like and who it suits.</summary>
+  </entry>
   <entry>
     <title>A State of Trance Year Mix 2026: 120 Tracks in 120 Minutes Arrives December 11</title>
     <link href="https://trance-nexus.com/blog/asot-year-mix-2026-december-11" />

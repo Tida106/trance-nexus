@@ -6,8 +6,15 @@
   <atom:link href="https://trance-nexus.com/rss.en.xml" rel="self" type="application/rss+xml" />
   <description>Long-form trance music coverage: history, artists, labels, scene reports, gear and production guides.</description>
   <language>en</language>
-  <lastBuildDate>Sun, 29 Nov 2026 03:07:35 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 29 Nov 2026 03:12:15 GMT</lastBuildDate>
   <generator>trance-nexus rss generator</generator>
+  <item>
+    <title>Trance Radio Shows Guide: What Each Show Sounds Like</title>
+    <link>https://trance-nexus.com/blog/trance-radio-shows-guide</link>
+    <guid isPermaLink="true">https://trance-nexus.com/blog/trance-radio-shows-guide</guid>
+    <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+    <description>Not sure which trance radio show to start with? Here is what each one feels like and who it suits.</description>
+  </item>
   <item>
     <title>A State of Trance Year Mix 2026: 120 Tracks in 120 Minutes Arrives December 11</title>
     <link>https://trance-nexus.com/blog/asot-year-mix-2026-december-11</link>
