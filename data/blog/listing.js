@@ -2,8 +2,8 @@
 // Newest first. Keep in sync with data/blog/posts.js when adding articles.
 export const listing = [
   { slug: 'trance-radio-shows-guide', date: '2026-11-29', readTime: 5, tags: ['radio', 'guide', 'armin-van-buuren'],
-    en: { title: 'Trance Radio Shows Guide: What Each Show Sounds Like', excerpt: 'Not sure which trance radio show to start with? Here is what each one feels like and who it suits.' },
-    ja: { title: 'トランスのラジオ番組ガイド：各番組の雰囲気を紹介', excerpt: 'どのトランスのラジオ番組から聴けばいいか迷っている方へ。各番組の雰囲気と向いている人を紹介します。' } },
+    en: { title: 'Trance Radio Shows Guide: What Each Show Sounds Like', excerpt: 'Not sure which trance radio show to start with? Here is what each of 12 shows feels like, who it suits and where to listen.' },
+    ja: { title: 'トランスのラジオ番組ガイド：各番組の雰囲気を紹介', excerpt: 'どのトランスのラジオ番組から聴けばいいか迷っている方へ。12番組の雰囲気と向いている人、聴ける場所を紹介します。' } },
   { slug: 'stoneblue-arizona-sunrise-ellen-smith', date: '2026-11-19', readTime: 2, tags: ['ilan-bluestone', 'uplifting', 'releases'],
     en: { title: 'Stoneblue “Arizona Sunrise” ft. Ellen Smith: A Nostalgic Trance Single on Dreamstate', excerpt: 'Stoneblue, the alias of Ilan Bluestone, returns with “Arizona Sunrise” featuring Ellen Smith on Dreamstate Records.' },
     ja: { title: 'Stoneblue「Arizona Sunrise」feat. Ellen Smith：Dreamstateからのノスタルジックなトランス', excerpt: 'Ilan BluestoneのエイリアスStoneblueが、Ellen Smithを迎えた「Arizona Sunrise」をDreamstate Recordsからリリースしました。' } },
