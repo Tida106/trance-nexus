@@ -188,5 +188,43 @@
     "descJa": "MaRLoによるアップリフティング／テックトランスの番組。AH.FMで放送。",
     "descEn": "Uplifting and tech-trance show from MaRLo. Broadcast on AH.FM.",
     "url": "https://ah.fm/shows/marlo-altitude-radio/"
+  },
+  {
+    "name": "Maddix presents XTTC Radio",
+    "dj": "Maddix",
+    "num": "SHOW #011",
+    "live": false,
+    "freq": "monthly",
+    "genre": "Techno / Trance / Rave",
+    "sched": [
+      {
+        "day": "FRI",
+        "time": "",
+        "epJa": "毎月第1金曜",
+        "epEn": "1st Friday monthly"
+      }
+    ],
+    "descJa": "オランダのDJ/プロデューサーMaddixによる月1回のラジオ番組。毎月第1金曜に、世界各地でプレイしているお気に入りのトラックを約1時間お届けします。",
+    "descEn": "Monthly radio show by Dutch DJ/producer Maddix. Every first Friday, an hour of his personal favorites from his sets around the world.",
+    "url": "https://podcasts.apple.com/us/podcast/maddix-presents-xttc-radio/id1766521871"
+  },
+  {
+    "name": "Dreamstate Radio by Vini Vici",
+    "dj": "Vini Vici",
+    "num": "SHOW #012",
+    "live": false,
+    "freq": "monthly",
+    "genre": "Psytrance",
+    "sched": [
+      {
+        "day": "",
+        "time": "",
+        "epJa": "毎月",
+        "epEn": "Monthly"
+      }
+    ],
+    "descJa": "イスラエルのサイトランス・デュオVini Viciによる月1回の番組。最新のサイトランスとトランスに加え、その月のお気に入りを紹介するスポットライト・トラックと、往年のクラシック・トラックを毎回紹介します。",
+    "descEn": "Monthly show by Israeli psytrance duo Vini Vici, featuring the latest psytrance and trance plus a Spotlight Track of their favorite pick and a Classic Track in every episode.",
+    "url": "https://soundcloud.com/vinivicimusic"
   }
 ]
