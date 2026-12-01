@@ -745,13 +745,13 @@ export const posts14 = [
     readTime: 4,
     tags: ['asot', 'armin-van-buuren', 'rotterdam', 'festival', 'netherlands'],
     en: {
-      title: 'A State of Trance Rotterdam 2027: Dates, First-Wave Lineup & Tickets',
-      description: 'A State of Trance Rotterdam 2027 takes place on 26–27 February at Rotterdam Ahoy. Dates, the first-wave lineup, Armin van Buuren’s sets and ticket options.',
+      title: 'ASOT Rotterdam 2027: Lineup, Armin’s 5-Hour Set & Tickets',
+      description: 'ASOT Rotterdam 2027 at Rotterdam Ahoy, 26–27 February: lineup by day, Armin van Buuren’s five-hour set and vinyl set, and ticket options.',
       excerpt: 'A State of Trance returns to Rotterdam Ahoy on 26–27 February 2027. Here are the dates, the first-wave lineup by day, Armin van Buuren’s sets and the ticket options.',
       content: [
         {
           heading: 'The Event at a Glance',
-          body: `<p><strong>A State of Trance Rotterdam 2027</strong> takes place on <strong>Friday 26 and Saturday 27 February 2027</strong> at <strong>Rotterdam Ahoy</strong> in the Netherlands. It is an 18+ event. This is the festival&rsquo;s fourth year at Ahoy, following the 2024, 2025 and 2026 editions; the 2026 edition marked 25 years of A State of Trance.</p><p>Ticket options listed on the official site are weekend tickets and two- and three-night hotel packages. Weekend VIP tickets are sold out, with a waiting list open. Check <a href="https://festival.astateoftrance.com/rotterdam/" target="_blank" rel="noopener">festival.astateoftrance.com/rotterdam</a> for current availability.</p>`,
+          body: `<p><em>Update, 1 December 2026: the lineup below is still the one listed by ticketing partner <a href="https://festivalfans.nl/event/a-state-trance-festival/" target="_blank" rel="noopener">FestivalFans</a>, which says the timetable will follow soon.</em></p><p><strong>A State of Trance Rotterdam 2027</strong> takes place on <strong>Friday 26 and Saturday 27 February 2027</strong> at <strong>Rotterdam Ahoy</strong> in the Netherlands. It is an 18+ event. This is the festival&rsquo;s fourth year at Ahoy, following the 2024, 2025 and 2026 editions; the 2026 edition marked 25 years of A State of Trance.</p><p>Ticket options listed on the official site are weekend tickets and two- and three-night hotel packages. Weekend VIP tickets are sold out, with a waiting list open. Check <a href="https://festival.astateoftrance.com/rotterdam/" target="_blank" rel="noopener">festival.astateoftrance.com/rotterdam</a> for current availability.</p>`,
         },
         {
           heading: 'Lineup: First Wave',
@@ -772,13 +772,13 @@ export const posts14 = [
       ],
     },
     ja: {
-      title: 'A State of Trance Rotterdam 2027：日程・第1弾ラインナップ・チケット',
-      description: 'A State of Trance Rotterdam 2027は2月26〜27日にRotterdam Ahoyで開催。日程、第1弾ラインナップ、Armin van Buurenのセット、チケットの種類をまとめました。',
+      title: 'ASOT Rotterdam 2027：ラインナップ・Arminの5時間セット・チケット',
+      description: '2027年2月26〜27日にRotterdam Ahoyで開催するASOT Rotterdam。曜日別ラインナップ、Armin van Buurenの5時間セットとヴァイナルセット、チケットの種類をまとめました。',
       excerpt: 'A State of Trance Rotterdam 2027は2027年2月26〜27日、Rotterdam Ahoyで開催。日程、曜日別の第1弾ラインナップ、Armin van Buurenのセット、チケットを紹介します。',
       content: [
         {
           heading: 'イベント概要',
-          body: `<p><strong>A State of Trance Rotterdam 2027</strong>は<strong>2027年2月26日（金）・27日（土）</strong>、オランダの<strong>Rotterdam Ahoy</strong>で開催されます。18歳以上限定。2024年・2025年・2026年に続く、Ahoyでの4回目の開催で、2026年はA State of Trance 25周年を記念した回でした。</p><p>公式サイトに掲載されているチケットは、週末通し券と2泊・3泊のホテルパッケージです。週末VIPは完売で、キャンセル待ちを受け付けています。最新の販売状況は<a href="https://festival.astateoftrance.com/rotterdam/" target="_blank" rel="noopener">festival.astateoftrance.com/rotterdam</a>でご確認ください。</p>`,
+          body: `<p><em>2026年12月1日更新：以下のラインナップは、チケット販売パートナーの<a href="https://festivalfans.nl/event/a-state-trance-festival/" target="_blank" rel="noopener">FestivalFans</a>に掲載されているものと同じです。タイムテーブルは近日公開予定とされています。</em></p><p><strong>A State of Trance Rotterdam 2027</strong>は<strong>2027年2月26日（金）・27日（土）</strong>、オランダの<strong>Rotterdam Ahoy</strong>で開催されます。18歳以上限定。2024年・2025年・2026年に続く、Ahoyでの4回目の開催で、2026年はA State of Trance 25周年を記念した回でした。</p><p>公式サイトに掲載されているチケットは、週末通し券と2泊・3泊のホテルパッケージです。週末VIPは完売で、キャンセル待ちを受け付けています。最新の販売状況は<a href="https://festival.astateoftrance.com/rotterdam/" target="_blank" rel="noopener">festival.astateoftrance.com/rotterdam</a>でご確認ください。</p>`,
         },
         {
           heading: 'ラインナップ（第1弾）',
