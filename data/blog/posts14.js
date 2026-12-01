@@ -2075,4 +2075,57 @@ export const posts14 = [
       ],
     },
   }
+  ,
+  {
+    slug: 'dreamstate-australia-2027-tiesto-trance-set',
+    date: '2026-12-01',
+    readTime: 4,
+    tags: ['dreamstate', 'festival', 'tiesto', 'australia'],
+    en: {
+      title: 'Dreamstate Australia 2027: Tiësto’s Trance Set, Ferry Corsten and MaRLo',
+      description: 'Dreamstate Australia returns to Sydney on 6 February and Melbourne on 7 February 2027, with an exclusive Tiësto trance set and Ferry Corsten and MaRLo on the final lineup.',
+      excerpt: 'Tiësto returns to trance at Dreamstate Australia, 6–7 February 2027. Dates, lineup and venue rules.',
+      content: [
+        {
+          heading: 'The short version',
+          body: `<p>Dreamstate Australia returns on <b>Saturday 6 February 2027 at Sydney Showground</b> and <b>Sunday 7 February 2027 at Flemington Racecourse in Melbourne</b> (<a href="https://au.rollingstone.com/?p=96858" target="_blank" rel="noopener">Rolling Stone Australia</a>). The headline is Tiësto, who is billed to play an exclusive trance set. If you have never been to a Dreamstate, it is the Insomniac trance brand; our <a href="/blog/dreamstate-socal-2026-complete-guide">Dreamstate SoCal guide</a> shows what the format feels like.</p>`,
+        },
+        {
+          heading: 'Tiësto goes back to trance',
+          body: `<p>Dreamstate confirmed that Tiësto will play <b>two-hour trance sets</b> in both Sydney and Melbourne, and that it will be his first visit to Australia since the 2023 Palm Tree Music Festival (<a href="https://themusic.com.au/news/ti-sto-confirmed-to-headline-dreamstate-festivals-2027-edition/HGCiDjEwMzI/15-06-26" target="_blank" rel="noopener">The Music</a>). The set is presented exclusively by Dreamstate Australia and is described as celebrating the sound that launched his career (<a href="https://musicfeeds.com.au/?p=574800" target="_blank" rel="noopener">Music Feeds</a>). For anyone who grew up on his trance records, this is the draw of the weekend.</p>`,
+        },
+        {
+          heading: 'The rest of the lineup',
+          body: `<p>The full lineup includes Reinier Zonneveld, Infected Mushroom, Billy Gillies, Indira Paganotto presents Artcore, Lilly Palmer, Marie Vaunt, Onlynumbers, Prada2000 and BIIA. The final additions are <b>Ferry Corsten, MaRLo</b>, Natte Visstick, XiJaro &amp; Pitch, Nikolina, Nicolas Julian, VisionV and Alt1 (<a href="https://routenote.com/radar/dreamstate-australia-2027-lineup-tiesto-ferry-corsten-infected-mushroom-and-more/" target="_blank" rel="noopener">RouteNote</a>). Expect more than classic trance: <a href="https://routenote.com/radar/dreamstate-australia-2027-lineup-tiesto-ferry-corsten-infected-mushroom-and-more/" target="_blank" rel="noopener">techno, hard techno and harder styles sit alongside the melodic and uplifting sounds</a> the festival is known for. If you want to hear Ferry and MaRLo before you go, both host weekly shows listed on our <a href="/radio">Radio page</a>.</p>`,
+        },
+        {
+          heading: 'Before you go',
+          body: `<p>The Sydney venue page lists the practical rules: Dreamstate is 18+, pass-outs are not permitted, Sydney Showground is cashless, and bags over A4 size and all backpacks are not allowed (<a href="https://www.sydneyshowground.com.au/whats-on/dreamstate/" target="_blank" rel="noopener">Sydney Showground</a>). Pre-sale tickets went on sale in June 2026 (<a href="https://au.rollingstone.com/?p=96858" target="_blank" rel="noopener">Rolling Stone Australia</a>), so check the official Dreamstate Australia channels for current ticket availability and set times.</p>`,
+        },
+      ],
+    },
+    ja: {
+      title: 'Dreamstate Australia 2027：Tiëstoのトランスセット、Ferry Corsten、MaRLo',
+      description: 'Dreamstate Australiaは2027年2月6日にシドニー、7日にメルボルンで開催。Tiëstoの限定トランスセット、最終ラインナップにFerry CorstenとMaRLoが加わりました。',
+      excerpt: 'TiëstoがDreamstate Australiaでトランスに戻ります。2027年2月6〜7日の日程、ラインナップ、会場ルール。',
+      content: [
+        {
+          heading: '要点',
+          body: `<p>Dreamstate Australiaは、<b>2027年2月6日（土）にシドニーのSydney Showground</b>、<b>2月7日（日）にメルボルンのFlemington Racecourse</b>で開催されます（<a href="https://au.rollingstone.com/?p=96858" target="_blank" rel="noopener">Rolling Stone Australia</a>）。ヘッドライナーはTiësto で、トランスセットを披露する予定です。Dreamstateが初めての方は、InsomniacのトランスブランドというイメージでOKです。雰囲気は<a href="/blog/dreamstate-socal-2026-complete-guide">Dreamstate SoCalガイド</a>で紹介しています。</p>`,
+        },
+        {
+          heading: 'Tiëstoがトランスに戻る',
+          body: `<p>DreamstateはTiëstoが、シドニーとメルボルンの両方で<b>2時間のトランスセット</b>を行うと発表しました。2023年のPalm Tree Music Festival以来、初のオーストラリア訪問になります（<a href="https://themusic.com.au/news/ti-sto-confirmed-to-headline-dreamstate-festivals-2027-edition/HGCiDjEwMzI/15-06-26" target="_blank" rel="noopener">The Music</a>）。このセットはDreamstate Australiaだけの限定企画で、彼のキャリアの原点となったサウンドを祝う内容とされています（<a href="https://musicfeeds.com.au/?p=574800" target="_blank" rel="noopener">Music Feeds</a>）。彼のトランスを聴いて育った人にとって、この週末の一番の目玉です。</p>`,
+        },
+        {
+          heading: 'そのほかの出演者',
+          body: `<p>ラインナップには、Reinier Zonneveld、Infected Mushroom、Billy Gillies、Indira Paganotto presents Artcore、Lilly Palmer、Marie Vaunt、Onlynumbers、Prada2000、BIIAが入っています。最終追加は<b>Ferry Corsten、MaRLo</b>、Natte Visstick、XiJaro &amp; Pitch、Nikolina、Nicolas Julian、VisionV、Alt1です（<a href="https://routenote.com/radar/dreamstate-australia-2027-lineup-tiesto-ferry-corsten-infected-mushroom-and-more/" target="_blank" rel="noopener">RouteNote</a>）。クラシックなトランスだけでなく、<a href="https://routenote.com/radar/dreamstate-australia-2027-lineup-tiesto-ferry-corsten-infected-mushroom-and-more/" target="_blank" rel="noopener">テクノやハードテクノなどの激しいスタイルも、メロディックでアップリフティングなサウンドと並びます</a>。行く前にFerryとMaRLoの音を聴きたい人は、二人とも週刊番組を持っているので<a href="/radio">Radioページ</a>をご覧ください。</p>`,
+        },
+        {
+          heading: '行く前に',
+          body: `<p>シドニー会場の案内には、18歳以上限定、再入場不可、会場はキャッシュレス、A4サイズを超えるバッグとすべてのバックパックは持ち込み不可と記載されています（<a href="https://www.sydneyshowground.com.au/whats-on/dreamstate/" target="_blank" rel="noopener">Sydney Showground</a>）。プレセールのチケットは2026年6月に発売されています（<a href="https://au.rollingstone.com/?p=96858" target="_blank" rel="noopener">Rolling Stone Australia</a>）。現在のチケット状況とタイムテーブルは、Dreamstate Australiaの公式情報でご確認ください。</p>`,
+        },
+      ],
+    },
+  }
 ];

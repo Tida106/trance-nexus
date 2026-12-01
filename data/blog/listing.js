@@ -1,6 +1,9 @@
 // Lightweight listing data — no article body content.
 // Newest first. Keep in sync with data/blog/posts.js when adding articles.
 export const listing = [
+  { slug: 'dreamstate-australia-2027-tiesto-trance-set', date: '2026-12-01', readTime: 4, tags: ['dreamstate', 'festival', 'tiesto', 'australia'],
+    en: { title: 'Dreamstate Australia 2027: Tiësto’s Trance Set, Ferry Corsten and MaRLo', excerpt: 'Tiësto returns to trance at Dreamstate Australia, 6–7 February 2027. Dates, lineup and venue rules.' },
+    ja: { title: 'Dreamstate Australia 2027：Tiëstoのトランスセット、Ferry Corsten、MaRLo', excerpt: 'TiëstoがDreamstate Australiaでトランスに戻ります。2027年2月6〜7日の日程、ラインナップ、会場ルール。' } },
   { slug: 'trance-radio-shows-guide', date: '2026-11-29', readTime: 5, tags: ['radio', 'guide', 'armin-van-buuren'],
     en: { title: 'Trance Radio Shows Guide: What Each Show Sounds Like', excerpt: 'Not sure which trance radio show to start with? Here is what each of 12 shows feels like, who it suits and where to listen.' },
     ja: { title: 'トランスのラジオ番組ガイド：各番組の雰囲気を紹介', excerpt: 'どのトランスのラジオ番組から聴けばいいか迷っている方へ。12番組の雰囲気と向いている人、聴ける場所を紹介します。' } },
