@@ -267,7 +267,7 @@ export default function ArtistDetail({ artist, related, mentioned, performingAt 
 
                 {featured.length > 0 && (
                   <div className="mt-8">
-                    <h3 className="font-bebas text-lg tracking-widest text-[#F4E5A8] mb-3">
+                    <h3 className="font-bebas text-2xl tracking-widest text-[#F4E5A8] mb-3">
                       {isJA ? 'シグネチャー楽曲' : 'Signature Tracks'}
                     </h3>
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
@@ -295,10 +295,10 @@ export default function ArtistDetail({ artist, related, mentioned, performingAt 
                     className="bg-white/[0.05] border border-[rgba(212,175,55,0.3)] rounded-sm p-3 flex items-baseline justify-between gap-3"
                   >
                     <div className="min-w-0">
-                      <div className="text-text-light text-sm font-barlow truncate">
+                      <div className="text-text-light text-lg font-barlow truncate">
                         {w.title}
                       </div>
-                      <div className="text-xs tracking-widest text-text-muted uppercase">
+                      <div className="text-sm tracking-widest text-text-muted uppercase">
                         {w.type}
                       </div>
                     </div>

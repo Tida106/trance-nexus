@@ -48,13 +48,6 @@ export default function RadioPage() {
             <div className="w-20 h-1 bg-gradient-to-r from-accent-red via-accent-orange to-transparent" />
           </div>
 
-          {/* AdSense ad slot 2 */}
-          <div className="mb-8 p-4 bg-white/[0.05] border border-[rgba(212,175,55,0.3)] rounded text-center">
-            <div id="ad-slot-2" className="min-h-[90px] flex items-center justify-center">
-              <p className="text-text-muted text-sm">Advertisement</p>
-            </div>
-          </div>
-
           {/* Tabs */}
           <div className="flex border-b border-[rgba(212,175,55,0.3)] mb-8">
             {['all', 'weekly', 'biweekly', 'monthly'].map((tab) => (
