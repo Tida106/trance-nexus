@@ -414,7 +414,7 @@ body:has(#top) nav[aria-label] svg{color:#2B7EE0!important;stroke:currentColor}
    then an iridescent cyan/violet/pink/lime foil. Chromatic-split ghosts
    (::before/::after), neon glow, a rare glitch jitter and a floor reflection
    sell the "projected hologram" look. Decorative only. */
-.holo-title{position:relative;display:inline-block;letter-spacing:.14em;
+.holo-title{position:relative;display:inline-block;white-space:nowrap;letter-spacing:.14em;
   background:
     repeating-linear-gradient(0deg,rgba(255,255,255,0) 0 2px,rgba(255,255,255,.7) 2px 3px),
     linear-gradient(105deg,rgba(255,255,255,0) 40%,rgba(255,255,255,.95) 50%,rgba(255,255,255,0) 60%),
@@ -423,10 +423,9 @@ body:has(#top) nav[aria-label] svg{color:#2B7EE0!important;stroke:currentColor}
   -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
   -webkit-text-stroke:1.5px #0A2A6B;
   filter:drop-shadow(0 0 6px rgba(0,209,255,.95)) drop-shadow(0 0 18px rgba(155,77,255,.7)) drop-shadow(0 0 38px rgba(255,61,203,.45));
-  -webkit-box-reflect:below -.12em linear-gradient(to bottom,rgba(255,255,255,0) 52%,rgba(255,255,255,.4));
   transform-style:preserve-3d;will-change:transform;
   animation:holo-sweep 6s linear infinite,holo-flicker 5s steps(1) infinite,holo-float 6s ease-in-out infinite}
-.holo-title::before,.holo-title::after{content:attr(data-text);position:absolute;left:0;top:0;pointer-events:none;
+.holo-title::before,.holo-title::after{content:attr(data-text);position:absolute;left:0;top:0;white-space:nowrap;pointer-events:none;
   -webkit-text-fill-color:transparent;-webkit-text-stroke:1.5px;mix-blend-mode:multiply;opacity:.7}
 .holo-title::before{-webkit-text-stroke-color:#00C8FF;animation:holo-glitch-a 5s steps(1) infinite,holo-drift-a 4s ease-in-out infinite}
 .holo-title::after{-webkit-text-stroke-color:#FF3DCB;animation:holo-glitch-b 5s steps(1) infinite,holo-drift-b 4s ease-in-out infinite}
@@ -438,3 +437,25 @@ body:has(#top) nav[aria-label] svg{color:#2B7EE0!important;stroke:currentColor}
 @keyframes holo-glitch-a{0%,100%{transform:translate(-3px,0)}91%{transform:translate(-9px,1px)}93%{transform:translate(-3px,0)}}
 @keyframes holo-glitch-b{0%,100%{transform:translate(3px,0)}91%{transform:translate(9px,-1px)}93%{transform:translate(3px,0)}}
 @media (prefers-reduced-motion:reduce){.holo-title,.holo-title::before,.holo-title::after{animation:none}}
+
+/* ── Sub-pages: cyber background ──────────────────────────────────
+   Deep navy -> electric blue with a faint neon grid and cyan/violet/pink
+   glows. Home keeps its own silver hero (excluded via :has(#top)). */
+html:not(:has(#top)){
+  background-color:#3F8BDC;
+  background-image:linear-gradient(180deg,#1A55B5 0%,#2B78D4 38%,#3F8BDC 72%,#5A7FDF 100%);
+}
+body:not(:has(#top))::before{
+  background:
+    radial-gradient(ellipse 55% 40% at 12% 12%,rgba(125,235,255,.35) 0%,transparent 65%),
+    radial-gradient(ellipse 50% 40% at 90% 30%,rgba(190,140,255,.30) 0%,transparent 65%),
+    radial-gradient(ellipse 60% 35% at 50% 100%,rgba(255,120,220,.22) 0%,transparent 70%),
+    repeating-linear-gradient(0deg,rgba(255,255,255,.12) 0 1px,transparent 1px 64px),
+    repeating-linear-gradient(90deg,rgba(255,255,255,.12) 0 1px,transparent 1px 64px);
+  -webkit-mask-image:linear-gradient(180deg,#000 0%,#000 60%,rgba(0,0,0,.35) 100%);
+  mask-image:linear-gradient(180deg,#000 0%,#000 60%,rgba(0,0,0,.35) 100%);
+}
+body:not(:has(#top))::after{background:repeating-linear-gradient(0deg,transparent 0 2px,rgba(125,223,255,.035) 2px 4px)}
+
+/* Home hero: lasers removed (kept in the component so they can be restored by deleting this rule). */
+#top .hs-beam,#top .hs-flare{display:none}
