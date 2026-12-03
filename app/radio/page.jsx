@@ -174,9 +174,9 @@ export default function RadioPage() {
                 <div className="border-t border-white/5 pt-3 flex flex-col gap-1 text-xs">
                   {show.sched.map((s, j) => (
                     <div key={j} className="flex justify-between items-center gap-3">
-                      <span className="font-bebas text-white tracking-widest">{s.day}</span>
-                      {s.time && (
-                        <span className="text-text-light font-mono">{s.time}</span>
+                      <span className="font-bebas text-white tracking-widest">{language === 'ja' ? (s.dayJa || s.day) : s.day}</span>
+                      {(language === 'ja' ? (s.timeJa || s.time) : s.time) && (
+                        <span className="text-text-light font-mono">{language === 'ja' ? (s.timeJa || s.time) : s.time}</span>
                       )}
                       <span className="text-text-light">
                         {language === 'ja' ? (s.epJa || s.ep) : (s.epEn || s.ep)}
