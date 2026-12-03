@@ -28,7 +28,7 @@ module.exports = {
       },
       fontFamily: {
         'bebas': ['var(--font-bebas)', 'Bebas Neue', 'sans-serif'],
-        'barlow': ['var(--font-barlow)', 'Barlow Condensed', 'sans-serif'],
+        'barlow': ['var(--font-inter)', 'Space Grotesk', 'Noto Sans JP', 'sans-serif'],
         'jp': ['Noto Sans JP', 'Hiragino Kaku Gothic ProN', 'Yu Gothic UI', 'Meiryo', 'sans-serif'],
       },
     },

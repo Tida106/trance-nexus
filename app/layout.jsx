@@ -16,11 +16,21 @@ const barlow = localFont({
   src: [
     { path: '../node_modules/@fontsource/barlow-condensed/files/barlow-condensed-latin-300-normal.woff2', weight: '300', style: 'normal' },
     { path: '../node_modules/@fontsource/barlow-condensed/files/barlow-condensed-latin-400-normal.woff2', weight: '400', style: 'normal' },
-    { path: '../node_modules/@fontsource/barlow-condensed/files/barlow-condensed-latin-600-normal.woff2', weight: '600', style: 'normal' },
+    { path: '../node_modules/@fontsource/barlow-condensed/files/barlow-condensed-latin-600-normal.woff2', weight: '500', style: 'normal' },
     { path: '../node_modules/@fontsource/barlow-condensed/files/barlow-condensed-latin-700-normal.woff2', weight: '700', style: 'normal' },
   ],
   display: 'swap',
   variable: '--font-barlow',
+});
+
+const inter = localFont({
+  src: [
+    { path: '../node_modules/@fontsource/space-grotesk/files/space-grotesk-latin-400-normal.woff2', weight: '400', style: 'normal' },
+    { path: '../node_modules/@fontsource/space-grotesk/files/space-grotesk-latin-500-normal.woff2', weight: '500', style: 'normal' },
+    { path: '../node_modules/@fontsource/space-grotesk/files/space-grotesk-latin-700-normal.woff2', weight: '700', style: 'normal' },
+  ],
+  display: 'swap',
+  variable: '--font-inter',
 });
 
 const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH || '';
@@ -120,7 +130,7 @@ export const viewport = {
 };
 
 export default function RootLayout({ children }) {
-  const fontVars = `${bebas.variable} ${barlow.variable}`;
+  const fontVars = `${bebas.variable} ${barlow.variable} ${inter.variable}`;
   // Initial render uses lang="en" to match LanguageProvider's initial state.
   // Once the client hydrates and reads the saved preference from
   // localStorage, useTranslation flips document.documentElement.lang. The
