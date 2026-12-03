@@ -442,18 +442,14 @@ body:has(#top) nav[aria-label] svg{color:#2B7EE0!important;stroke:currentColor}
    Deep navy -> electric blue with a faint neon grid and cyan/violet/pink
    glows. Home keeps its own silver hero (excluded via :has(#top)). */
 html:not(:has(#top)){
-  background-color:#3F8BDC;
-  background-image:linear-gradient(180deg,#1A55B5 0%,#2B78D4 38%,#3F8BDC 72%,#5A7FDF 100%);
+  background-color:#58A0EE;
+  background-image:linear-gradient(180deg,#2B6FD6 0%,#3F8BE6 38%,#58A0EE 72%,#7A9EF2 100%);
 }
 body:not(:has(#top))::before{
   background:
     radial-gradient(ellipse 55% 40% at 12% 12%,rgba(125,235,255,.35) 0%,transparent 65%),
     radial-gradient(ellipse 50% 40% at 90% 30%,rgba(190,140,255,.30) 0%,transparent 65%),
-    radial-gradient(ellipse 60% 35% at 50% 100%,rgba(255,120,220,.22) 0%,transparent 70%),
-    repeating-linear-gradient(0deg,rgba(255,255,255,.12) 0 1px,transparent 1px 64px),
-    repeating-linear-gradient(90deg,rgba(255,255,255,.12) 0 1px,transparent 1px 64px);
-  -webkit-mask-image:linear-gradient(180deg,#000 0%,#000 60%,rgba(0,0,0,.35) 100%);
-  mask-image:linear-gradient(180deg,#000 0%,#000 60%,rgba(0,0,0,.35) 100%);
+    radial-gradient(ellipse 60% 35% at 50% 100%,rgba(255,120,220,.22) 0%,transparent 70%);
 }
 body:not(:has(#top))::after{background:repeating-linear-gradient(0deg,transparent 0 2px,rgba(125,223,255,.035) 2px 4px)}
 
