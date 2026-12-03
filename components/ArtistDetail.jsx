@@ -63,10 +63,10 @@ function FactRow({ label, value }) {
   if (!value) return null;
   return (
     <div className="flex items-baseline gap-3 py-2 border-b border-[rgba(212,175,55,0.3)]">
-      <div className="font-bebas text-xs tracking-widest text-text-muted w-32 shrink-0">
+      <div className="font-bebas text-base tracking-widest text-text-muted w-36 shrink-0">
         {label}
       </div>
-      <div className="text-sm text-text-light font-barlow">{value}</div>
+      <div className="text-lg text-text-light font-barlow">{value}</div>
     </div>
   );
 }
@@ -155,7 +155,7 @@ export default function ArtistDetail({ artist, related, mentioned, performingAt 
                     href={links.website}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-sm tracking-widest font-bebas px-3 py-2 rounded border border-accent-orange/30 text-accent-peach hover:bg-accent-orange/10 transition-all"
+                    className="text-base tracking-widest font-bebas px-3 py-2 rounded border border-accent-orange/30 text-accent-peach hover:bg-accent-orange/10 transition-all"
                   >
                     🌐 {isJA ? '公式サイト' : 'OFFICIAL SITE'}
                   </a>
@@ -164,7 +164,7 @@ export default function ArtistDetail({ artist, related, mentioned, performingAt 
                   href={links.spotify}
                   target="_blank"
                   rel="noopener noreferrer sponsored"
-                  className="text-sm tracking-widest font-bebas px-3 py-2 rounded border border-accent-orange/30 text-accent-peach hover:bg-accent-orange/10 transition-all"
+                  className="text-base tracking-widest font-bebas px-3 py-2 rounded border border-accent-orange/30 text-accent-peach hover:bg-accent-orange/10 transition-all"
                 >
                   🎧 {isJA ? 'SPOTIFYで検索' : 'SPOTIFY SEARCH'}
                 </a>
@@ -172,7 +172,7 @@ export default function ArtistDetail({ artist, related, mentioned, performingAt 
                   href={links.youtube}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-sm tracking-widest font-bebas px-3 py-2 rounded border border-accent-orange/30 text-accent-peach hover:bg-accent-orange/10 transition-all"
+                  className="text-base tracking-widest font-bebas px-3 py-2 rounded border border-accent-orange/30 text-accent-peach hover:bg-accent-orange/10 transition-all"
                 >
                   ▶ {isJA ? 'YOUTUBE' : 'YOUTUBE'}
                 </a>
@@ -180,7 +180,7 @@ export default function ArtistDetail({ artist, related, mentioned, performingAt 
                   href={links.appleMusic}
                   target="_blank"
                   rel="noopener noreferrer sponsored"
-                  className="text-sm tracking-widest font-bebas px-3 py-2 rounded border border-accent-orange/30 text-accent-peach hover:bg-accent-orange/10 transition-all"
+                  className="text-base tracking-widest font-bebas px-3 py-2 rounded border border-accent-orange/30 text-accent-peach hover:bg-accent-orange/10 transition-all"
                 >
                   🍎 APPLE MUSIC
                 </a>
@@ -188,7 +188,7 @@ export default function ArtistDetail({ artist, related, mentioned, performingAt 
                   href={links.beatport}
                   target="_blank"
                   rel="noopener noreferrer sponsored"
-                  className="text-sm tracking-widest font-bebas px-3 py-2 rounded border border-accent-orange/30 text-accent-peach hover:bg-accent-orange/10 transition-all"
+                  className="text-base tracking-widest font-bebas px-3 py-2 rounded border border-accent-orange/30 text-accent-peach hover:bg-accent-orange/10 transition-all"
                 >
                   🛒 BEATPORT
                 </a>
@@ -196,7 +196,7 @@ export default function ArtistDetail({ artist, related, mentioned, performingAt 
                   href={links.soundcloud}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-sm tracking-widest font-bebas px-3 py-2 rounded border border-accent-orange/30 text-accent-peach hover:bg-accent-orange/10 transition-all"
+                  className="text-base tracking-widest font-bebas px-3 py-2 rounded border border-accent-orange/30 text-accent-peach hover:bg-accent-orange/10 transition-all"
                 >
                   ☁️ SOUNDCLOUD
                 </a>
@@ -204,7 +204,7 @@ export default function ArtistDetail({ artist, related, mentioned, performingAt 
                   href={links.ra}
                   target="_blank"
                   rel="noopener noreferrer sponsored"
-                  className="text-sm tracking-widest font-bebas px-3 py-2 rounded border border-accent-orange/30 text-accent-peach hover:bg-accent-orange/10 transition-all"
+                  className="text-base tracking-widest font-bebas px-3 py-2 rounded border border-accent-orange/30 text-accent-peach hover:bg-accent-orange/10 transition-all"
                 >
                   📅 RESIDENT ADVISOR
                 </a>
@@ -218,7 +218,7 @@ export default function ArtistDetail({ artist, related, mentioned, performingAt 
               {isJA ? 'バイオグラフィ' : 'Biography'}
             </h2>
             <div className="w-16 h-0.5 bg-gradient-to-r from-accent-red via-accent-orange to-transparent mb-6" />
-            <div className="text-text-light text-base leading-loose font-barlow whitespace-pre-line">
+            <div className="text-text-light text-xl leading-loose font-barlow whitespace-pre-line">
               {bio}
             </div>
           </section>
@@ -229,7 +229,7 @@ export default function ArtistDetail({ artist, related, mentioned, performingAt 
               {isJA ? 'サウンドスタイル' : 'Sound Style'}
             </h2>
             <div className="w-16 h-0.5 bg-gradient-to-r from-accent-red via-accent-orange to-transparent mb-6" />
-            <div className="bg-white/[0.05] border-l-2 border-accent-orange p-5 italic text-text-light text-base leading-relaxed font-barlow">
+            <div className="bg-white/[0.05] border-l-2 border-accent-orange p-5 italic text-text-light text-xl leading-relaxed font-barlow">
               {style}
             </div>
           </section>
