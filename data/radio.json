@@ -204,8 +204,8 @@
         "epEn": "1st Friday monthly"
       }
     ],
-    "descJa": "オランダのDJ/プロデューサーMaddixによる月1回のラジオ番組。毎月第1金曜に、世界各地でプレイしているお気に入りのトラックを約1時間お届けします。",
-    "descEn": "Monthly radio show by Dutch DJ/producer Maddix. Every first Friday, an hour of his personal favorites from his sets around the world.",
+    "descJa": "Maddix による、テクノ、トランス、レイヴ系の月1回のラジオ番組。毎月第1金曜に配信されます。",
+    "descEn": "Monthly radio show from Maddix in the techno, trance and rave space, released on the first Friday of each month.",
     "url": "https://podcasts.apple.com/us/podcast/maddix-presents-xttc-radio/id1766521871"
   },
   {
@@ -223,8 +223,84 @@
         "epEn": "Monthly"
       }
     ],
-    "descJa": "イスラエルのサイトランス・デュオVini Viciによる月1回の番組。最新のサイトランスとトランスに加え、その月のお気に入りを紹介するスポットライト・トラックと、往年のクラシック・トラックを毎回紹介します。",
-    "descEn": "Monthly show by Israeli psytrance duo Vini Vici, featuring the latest psytrance and trance plus a Spotlight Track of their favorite pick and a Classic Track in every episode.",
+    "descJa": "Vini Vici による月1回のサイトランス番組です。",
+    "descEn": "Monthly psytrance show from Vini Vici.",
     "url": "https://soundcloud.com/vinivicimusic"
+  },
+  {
+    "name": "PRISMATIC",
+    "dj": "Tiësto",
+    "num": "SHOW #013",
+    "live": false,
+    "freq": "weekly",
+    "genre": "Trance / Progressive",
+    "sched": [
+      {
+        "day": "SAT",
+        "time": "",
+        "epJa": "土曜の夜（オランダ時間の深夜0時）",
+        "epEn": "Saturday night, midnight (NL)"
+      }
+    ],
+    "descJa": "Tiësto の週刊ラジオ番組。2026年1月に Club Life の後継として始まり、トランスのルーツに戻った内容です。オランダの Radio 538 で放送されています。",
+    "descEn": "Tiësto’s weekly radio show, launched in January 2026 after Club Life ended, marking his return to trance. Broadcast on Radio 538 in the Netherlands.",
+    "url": "https://podcasts.apple.com/podcast/id251507798"
+  },
+  {
+    "name": "Wake Your Mind Radio",
+    "dj": "Cosmic Gate",
+    "num": "SHOW #014",
+    "live": false,
+    "freq": "weekly",
+    "genre": "Progressive / Trance / Melodic Techno",
+    "sched": [
+      {
+        "day": "",
+        "time": "",
+        "epJa": "毎週1時間",
+        "epEn": "Weekly · 1 hour"
+      }
+    ],
+    "descJa": "Cosmic Gate の週刊番組。プログレッシブ、トランス、メロディックテクノの最新曲を、毎回1時間のミックスで紹介します。",
+    "descEn": "Weekly show from Cosmic Gate. Each week, a one-hour mix of the latest in progressive, trance and melodic techno from around the globe.",
+    "url": "https://podcasts.apple.com/podcast/id862312494"
+  },
+  {
+    "name": "Global DJ Broadcast",
+    "dj": "Markus Schulz",
+    "num": "SHOW #015",
+    "live": false,
+    "freq": "weekly",
+    "genre": "Progressive / Trance",
+    "sched": [
+      {
+        "day": "THU",
+        "time": "",
+        "epJa": "毎週約2時間・月1回はワールドツアー版",
+        "epEn": "Weekly 2-hour show · monthly World Tour edition"
+      }
+    ],
+    "descJa": "Markus Schulz の週刊番組。DI.FM や AH.FM などで放送されます。月に1回は、クラブでのライブを収録したワールドツアー版が届きます。",
+    "descEn": "Weekly show from Markus Schulz, aired on DI.FM, AH.FM and other stations. Once a month, a World Tour edition recorded live at a club.",
+    "url": "https://podcasts.apple.com/us/podcast/id460107093"
+  },
+  {
+    "name": "Pure Trance Radio",
+    "dj": "Solarstone",
+    "num": "SHOW #016",
+    "live": false,
+    "freq": "weekly",
+    "genre": "Progressive / Uplifting Trance",
+    "sched": [
+      {
+        "day": "",
+        "time": "",
+        "epJa": "毎週配信のポッドキャスト",
+        "epEn": "Weekly podcast"
+      }
+    ],
+    "descJa": "Solarstone による、プログレッシブとアップリフティングの「Pure Trance」を届ける週刊ポッドキャストです。",
+    "descEn": "A weekly podcast of progressive and uplifting Pure Trance music, presented by Solarstone.",
+    "url": "https://podcasts.apple.com/us/podcast/pure-trance-radio-podcast-with-solarstone/id270338166"
   }
 ]
