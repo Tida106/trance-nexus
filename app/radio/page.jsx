@@ -142,13 +142,6 @@ export default function RadioPage() {
                   className="absolute -right-12 -top-12 w-44 h-44 rounded-full pointer-events-none"
                   style={{ background: `radial-gradient(circle, rgba(${themeColor},0.45) 0%, transparent 70%)` }}
                 />
-                {show.live && (
-                  <div className="absolute top-3 right-3 flex items-center gap-2 bg-accent-red/20 border border-accent-red/50 text-[#FFDAD3] px-2 py-1 rounded text-xs tracking-widest font-bebas">
-                    <div className="w-1 h-1 rounded-full bg-accent-red animate-pulse" />
-                    {t('radio.live')}
-                  </div>
-                )}
-
                 <div className="font-bebas text-xs tracking-widest text-white mb-1">
                   {show.num}
                 </div>
