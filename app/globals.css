@@ -410,18 +410,31 @@ body:has(#top) nav[aria-label] a:not([aria-label="TRANCE NEXUS — home"]):hover
 body:has(#top) nav[aria-label] svg{color:#2B7EE0!important;stroke:currentColor}
 
 /* ── Holographic wordmark (home hero) ─────────────────────────────
-   Iridescent cyan/violet/pink foil with a slow sweep, chromatic-split
-   ghost layers and faint scanlines. Decorative layers are aria-hidden
-   via ::before/::after (content from data-text). */
+   Layers (all clipped to the glyphs): scanlines, a moving white shine band,
+   then an iridescent cyan/violet/pink/lime foil. Chromatic-split ghosts
+   (::before/::after), neon glow, a rare glitch jitter and a floor reflection
+   sell the "projected hologram" look. Decorative only. */
 .holo-title{position:relative;display:inline-block;letter-spacing:.14em;
-  background:linear-gradient(100deg,#00C2FF 0%,#5B7CFF 18%,#B66BFF 34%,#FF6BD6 48%,#7DF3FF 62%,#5BA8FF 78%,#00C2FF 100%);
-  background-size:260% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
-  -webkit-text-stroke:1px rgba(30,42,74,.55);
-  filter:drop-shadow(0 0 10px rgba(91,168,255,.65)) drop-shadow(0 0 26px rgba(182,107,255,.45));
-  animation:holo-sweep 7s ease-in-out infinite}
+  background:
+    repeating-linear-gradient(0deg,rgba(255,255,255,0) 0 2px,rgba(255,255,255,.7) 2px 3px),
+    linear-gradient(105deg,rgba(255,255,255,0) 40%,rgba(255,255,255,.95) 50%,rgba(255,255,255,0) 60%),
+    linear-gradient(100deg,#00D1FF 0%,#3D6BFF 16%,#9B4DFF 30%,#FF3DCB 44%,#FFB347 54%,#7DFFB0 64%,#00E5FF 78%,#4D7CFF 100%);
+  background-size:100% 100%,250% 100%,300% 100%;
+  -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+  -webkit-text-stroke:1.5px #0A2A6B;
+  filter:drop-shadow(0 0 6px rgba(0,209,255,.95)) drop-shadow(0 0 18px rgba(155,77,255,.7)) drop-shadow(0 0 38px rgba(255,61,203,.45));
+  -webkit-box-reflect:below -.12em linear-gradient(to bottom,rgba(255,255,255,0) 52%,rgba(255,255,255,.4));
+  transform-style:preserve-3d;will-change:transform;
+  animation:holo-sweep 6s linear infinite,holo-flicker 5s steps(1) infinite,holo-float 6s ease-in-out infinite}
 .holo-title::before,.holo-title::after{content:attr(data-text);position:absolute;left:0;top:0;pointer-events:none;
-  -webkit-text-fill-color:transparent;-webkit-text-stroke:1px;mix-blend-mode:multiply;opacity:.55}
-.holo-title::before{-webkit-text-stroke-color:#00C2FF;transform:translate(-3px,0)}
-.holo-title::after{-webkit-text-stroke-color:#FF4FD8;transform:translate(3px,0)}
-@keyframes holo-sweep{0%,100%{background-position:0% 0}50%{background-position:100% 0}}
-@media (prefers-reduced-motion:reduce){.holo-title{animation:none}}
+  -webkit-text-fill-color:transparent;-webkit-text-stroke:1.5px;mix-blend-mode:multiply;opacity:.7}
+.holo-title::before{-webkit-text-stroke-color:#00C8FF;animation:holo-glitch-a 5s steps(1) infinite,holo-drift-a 4s ease-in-out infinite}
+.holo-title::after{-webkit-text-stroke-color:#FF3DCB;animation:holo-glitch-b 5s steps(1) infinite,holo-drift-b 4s ease-in-out infinite}
+@keyframes holo-sweep{0%{background-position:0 0,160% 0,0% 0}100%{background-position:0 0,-60% 0,300% 0}}
+@keyframes holo-float{0%,100%{transform:perspective(900px) translateY(0) rotateX(0) rotateY(-3deg)}25%{transform:perspective(900px) translateY(-7px) rotateX(2deg) rotateY(0)}50%{transform:perspective(900px) translateY(-3px) rotateX(0) rotateY(3deg)}75%{transform:perspective(900px) translateY(-8px) rotateX(-2deg) rotateY(0)}}
+@keyframes holo-drift-a{0%,100%{margin-left:0}50%{margin-left:-3px}}
+@keyframes holo-drift-b{0%,100%{margin-left:0}50%{margin-left:3px}}
+@keyframes holo-flicker{0%,100%{opacity:1}92%{opacity:.82}93%{opacity:1}96%{opacity:.9}97%{opacity:1}}
+@keyframes holo-glitch-a{0%,100%{transform:translate(-3px,0)}91%{transform:translate(-9px,1px)}93%{transform:translate(-3px,0)}}
+@keyframes holo-glitch-b{0%,100%{transform:translate(3px,0)}91%{transform:translate(9px,-1px)}93%{transform:translate(3px,0)}}
+@media (prefers-reduced-motion:reduce){.holo-title,.holo-title::before,.holo-title::after{animation:none}}

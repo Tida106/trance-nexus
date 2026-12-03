@@ -169,7 +169,7 @@ export default function Home() {
             {t('home.tagline')}
           </div>
 
-          <h1 className="font-bebas text-6xl md:text-8xl lg:text-9xl mb-1 animate-in fade-in slide-in-from-bottom-10 duration-700 delay-100">
+          <h1 className="font-bebas text-5xl md:text-7xl lg:text-8xl mb-1 animate-in fade-in slide-in-from-bottom-10 duration-700 delay-100">
             {/* Holographic wordmark — see .holo-title in app/globals.css. */}
             <span className="holo-title" data-text="TRANCE NEXUS">TRANCE NEXUS</span>
           </h1>
