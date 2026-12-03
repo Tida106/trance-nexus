@@ -48,54 +48,6 @@ export default function RadioPage() {
             <div className="w-20 h-1 bg-gradient-to-r from-accent-red via-accent-orange to-transparent" />
           </div>
 
-          {/* Hero Card - ASOT */}
-          <div className="featured-rainbow border border-accent-orange/45 rounded-sm p-10 grid grid-cols-1 lg:grid-cols-2 gap-10 items-center mb-12 relative overflow-hidden">
-            <div className="absolute -right-20 -top-20 w-60 h-60 bg-gradient-radial from-accent-orange/20 to-transparent rounded-full pointer-events-none" />
-            
-            <div>
-              <div className="flex items-center gap-2 font-bebas text-xs tracking-widest text-accent-peach mb-3">
-                <span>★</span> {t('radio.featured')}
-              </div>
-              <h2 className="font-bebas text-4xl tracking-widest text-[#F4E5A8] mb-2">
-                A State of <span className="text-accent-peach">Trance</span>
-              </h2>
-              <p className="text-text-light text-sm leading-relaxed mb-4">
-                {t('radio.asotDesc')}
-              </p>
-              <div className="flex gap-2 flex-wrap mb-4">
-                {['border-accent-orange/30 bg-accent-orange/5 text-accent-peach',
-                  'border-accent-amber/30 bg-accent-amber/5 text-accent-peach',
-                  'border-accent-red/30 bg-accent-red/5 text-white',
-                ].map((cls, idx) => (
-                  <span key={idx} className={`text-xs tracking-widest px-3 py-1 rounded border ${cls}`}>
-                    {t('radio.asotTags')[idx]}
-                  </span>
-                ))}
-              </div>
-              <a
-                href="https://www.astateoftrance.com"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-block font-bebas text-xs tracking-widest px-4 py-2 border border-accent-orange/30 text-accent-peach hover:bg-accent-orange/10 transition-all rounded"
-              >
-                ▶ {t('radio.officialSite')}
-              </a>
-            </div>
-
-            <div className="flex items-end justify-end h-20 gap-1">
-              {[35, 75, 50, 90, 60, 40, 80, 55, 70, 45].map((height, i) => (
-                <div
-                  key={i}
-                  className="w-2 rounded-t bg-gradient-to-t from-accent-fire via-accent-orange to-accent-amber opacity-85 animate-pulse"
-                  style={{
-                    height: `${height}%`,
-                    animationDelay: `${i * 0.08}s`,
-                  }}
-                />
-              ))}
-            </div>
-          </div>
-
           {/* AdSense ad slot 2 */}
           <div className="mb-8 p-4 bg-white/[0.05] border border-[rgba(212,175,55,0.3)] rounded text-center">
             <div id="ad-slot-2" className="min-h-[90px] flex items-center justify-center">
