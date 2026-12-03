@@ -334,5 +334,26 @@
     "descJa": "Solarstone による、プログレッシブとアップリフティングの「Pure Trance」を届ける週刊ポッドキャストです。",
     "descEn": "A weekly podcast of progressive and uplifting Pure Trance music, presented by Solarstone.",
     "url": "https://podcasts.apple.com/us/podcast/pure-trance-radio-podcast-with-solarstone/id270338166"
+  },
+  {
+    "name": "Capture Radio",
+    "dj": "Laura van Dam",
+    "num": "SHOW #017",
+    "live": false,
+    "freq": "weekly",
+    "genre": "Melodic Electronic",
+    "sched": [
+      {
+        "day": "SUN",
+        "time": "",
+        "dayJa": "日曜",
+        "timeJa": "",
+        "epEn": "Weekly on SLAM · live studio recording on the last Sunday of the month",
+        "epJa": "毎週SLAMで放送・毎月最終日曜にスタジオからのライブ収録（時刻は未確認）"
+      }
+    ],
+    "descJa": "Laura van Damによる週刊番組。メロディックなエレクトロニックミュージックを軸に、オランダのラジオ局SLAMで毎週放送されます。毎月最終日曜にはスタジオからのライブ収録をYouTube動画でも公開します。",
+    "descEn": "Laura van Dam's weekly show built around melodic electronic music. It airs weekly on SLAM in the Netherlands, with a live recording from her studio on the last Sunday of each month, also released as a YouTube video.",
+    "url": "https://podcasts.apple.com/us/podcast/1776620946"
   }
 ]

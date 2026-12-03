@@ -7,7 +7,7 @@ import { useState } from 'react';
 import { useTranslation } from '@/lib/useTranslation';
 import radio from '@/data/radio.json';
 
-// Neon accent per card (16 shows, no repeats). RGB triplets for rgba(var(--c), a).
+// Neon accent per card (17 shows, no repeats). RGB triplets for rgba(var(--c), a).
 const CARD_THEMES = [
   '0, 229, 255',    // cyan
   '255, 61, 242',   // magenta
@@ -25,6 +25,7 @@ const CARD_THEMES = [
   '255, 140, 200',  // pink
   '255, 200, 120',  // peach
   '90, 200, 255',   // sky
+  '255, 128, 96',   // salmon
 ];
 
 export default function RadioPage() {
