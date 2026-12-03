@@ -284,7 +284,7 @@ export default function Home() {
                       {post.tags.slice(0, 2).map((tag) => (
                         <span
                           key={tag}
-                          className="text-[10px] tracking-widest px-1.5 py-0.5 rounded border border-sky-400/40 bg-sky-400/10 text-sky-400"
+                          className="text-sm tracking-widest px-1.5 py-0.5 rounded border border-sky-400/40 bg-sky-400/10 text-sky-400"
                         >
                           {tag}
                         </span>
@@ -419,7 +419,7 @@ export default function Home() {
                   >
                     <div className="h-1 bg-gradient-to-r from-accent-amber to-accent-orange" />
                     <div className="p-4">
-                      <span className="font-bebas text-[10px] tracking-widest px-1.5 py-0.5 rounded border border-accent-amber/40 bg-accent-amber/10 text-accent-peach inline-block mb-2">
+                      <span className="font-bebas text-sm tracking-widest px-1.5 py-0.5 rounded border border-accent-amber/40 bg-accent-amber/10 text-accent-peach inline-block mb-2">
                         🔥 {isJA ? '注目記事' : 'Popular Now'}
                       </span>
                       <h3 className="font-bebas text-lg tracking-widest text-[#F4E5A8] mb-2 leading-tight group-hover:text-yellow-200 transition-colors line-clamp-3 min-h-[3.5rem]">
@@ -459,7 +459,7 @@ export default function Home() {
               className="group block text-left bg-white/[0.05] border border-accent-orange/40 hover:border-accent-orange rounded-sm p-5 md:p-8 transition-all hover:shadow-xl hover:shadow-accent-orange/10 hover:translate-y-[-2px]"
             >
               <div className="flex items-baseline gap-3 mb-3 flex-wrap">
-                <span className="font-bebas text-[11px] tracking-widest px-2 py-0.5 rounded border border-accent-orange bg-accent-orange/15 text-accent-peach">
+                <span className="font-bebas text-sm tracking-widest px-2 py-0.5 rounded border border-accent-orange bg-accent-orange/15 text-accent-peach">
                   ⭐ {isJA ? '今週のトップ・ピック' : 'Top Pick This Week'}
                 </span>
                 <span className="text-sm text-text-muted tracking-widest">
@@ -515,11 +515,11 @@ export default function Home() {
                     <div className="h-1.5 bg-gradient-to-r from-accent-red via-accent-orange to-accent-amber" />
                     <div className="p-5 md:p-6">
                       <div className="flex gap-1.5 flex-wrap mb-3">
-                        <span className="text-[10px] tracking-widest px-1.5 py-0.5 rounded border border-accent-orange/40 bg-accent-orange/10 text-accent-peach font-bebas">
+                        <span className="text-sm tracking-widest px-1.5 py-0.5 rounded border border-accent-orange/40 bg-accent-orange/10 text-accent-peach font-bebas">
                           🏆 {isJA ? '決定版' : 'Definitive'}
                         </span>
                         {featured && (
-                          <span className="text-[10px] tracking-widest px-1.5 py-0.5 rounded border border-accent-amber/40 bg-accent-amber/10 text-accent-peach font-bebas">
+                          <span className="text-sm tracking-widest px-1.5 py-0.5 rounded border border-accent-amber/40 bg-accent-amber/10 text-accent-peach font-bebas">
                             {isJA ? '注目' : 'Featured'}
                           </span>
                         )}
@@ -689,7 +689,7 @@ export default function Home() {
                     prefetch={false}
                     className="group bg-white/[0.05] border border-[rgba(212,175,55,0.3)] rounded-sm p-4 hover:border-accent-orange/50 hover:translate-y-[-2px] transition-all"
                   >
-                    <div className="font-bebas text-[10px] tracking-widest text-accent-peach mb-1 uppercase">
+                    <div className="font-bebas text-sm tracking-widest text-accent-peach mb-1 uppercase">
                       {g.category}
                     </div>
                     <div className="font-bebas text-lg tracking-widest text-white mb-2 group-hover:text-accent-peach transition-colors">

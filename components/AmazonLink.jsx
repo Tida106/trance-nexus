@@ -130,11 +130,11 @@ export default function AmazonLink({
       <div className="p-5 flex flex-col gap-3">
         <div className="flex items-center justify-between gap-3">
           {category && (
-            <span className="font-bebas text-[10px] tracking-widest px-2 py-0.5 rounded border border-accent-orange/30 bg-accent-orange/5 text-accent-peach">
+            <span className="font-bebas text-sm tracking-widest px-2 py-0.5 rounded border border-accent-orange/30 bg-accent-orange/5 text-accent-peach">
               {category}
             </span>
           )}
-          <span className="font-bebas text-[10px] tracking-widest text-text-muted shrink-0 ml-auto">
+          <span className="font-bebas text-sm tracking-widest text-text-muted shrink-0 ml-auto">
             {STORE.label}
           </span>
         </div>

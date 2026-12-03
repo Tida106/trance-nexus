@@ -432,7 +432,7 @@ export default function ArtistDetail({ artist, related, mentioned, performingAt 
                       <div className="font-bebas text-sm tracking-widest text-text-light">
                         {lname}
                       </div>
-                      <div className="text-[10px] text-text-muted tracking-widest mt-1">
+                      <div className="text-sm text-text-muted tracking-widest mt-1">
                         {isJA ? '外部レーベル' : 'external'}
                       </div>
                     </div>

@@ -98,13 +98,13 @@ export default function EventCard({ event }) {
           {event.headliners.slice(0, 5).map((h) => (
             <span
               key={h}
-              className="text-[10px] tracking-widest px-2 py-0.5 rounded bg-accent-orange/10 border border-accent-orange/25 text-accent-peach font-bebas"
+              className="text-sm tracking-widest px-2 py-0.5 rounded bg-accent-orange/10 border border-accent-orange/25 text-accent-peach font-bebas"
             >
               {h.replace(/-/g, ' ').toUpperCase()}
             </span>
           ))}
           {event.headliners.length > 5 && (
-            <span className="text-[10px] tracking-widest px-2 py-0.5 text-text-muted font-bebas">
+            <span className="text-sm tracking-widest px-2 py-0.5 text-text-muted font-bebas">
               +{event.headliners.length - 5}
             </span>
           )}

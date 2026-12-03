@@ -43,7 +43,7 @@ export default function HeroSearchBar() {
         <span className="flex-1 text-[rgba(212,175,55,0.7)] group-hover:text-[rgba(244,229,168,0.9)] font-barlow text-sm md:text-base truncate transition-colors">
           {placeholder}
         </span>
-        <kbd className="hidden sm:inline-block font-bebas text-[11px] tracking-widest px-2 py-1 rounded border border-[rgba(212,175,55,0.35)] text-[rgba(244,229,168,0.75)] bg-white/[0.05] shrink-0">
+        <kbd className="hidden sm:inline-block font-bebas text-sm tracking-widest px-2 py-1 rounded border border-[rgba(212,175,55,0.35)] text-[rgba(244,229,168,0.75)] bg-white/[0.05] shrink-0">
           ⌘K
         </kbd>
       </button>

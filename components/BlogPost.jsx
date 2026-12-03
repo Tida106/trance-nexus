@@ -263,7 +263,7 @@ export default function BlogPost({ post, prevPost, nextPost, related }) {
                         <span className="italic">&ldquo;{t.title}&rdquo;</span>
                       </div>
                       {(t.label || t.genre) && (
-                        <div className="text-[11px] text-text-muted tracking-widest mb-3 flex flex-wrap gap-x-2 gap-y-1">
+                        <div className="text-sm text-text-muted tracking-widest mb-3 flex flex-wrap gap-x-2 gap-y-1">
                           {t.label && <span>{t.label}</span>}
                           {t.label && t.genre && <span>·</span>}
                           {t.genre && <span className="text-accent-peach">{t.genre}</span>}
