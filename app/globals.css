@@ -375,35 +375,53 @@ body::before {
 :is(#newsletter-top,#latest-posts,#artist,#latest-chart,#trending,#top-pick,#all-time-best,#browse-genre,#events,#glossary-picks,#discover) :is([class*="bg-white/[0.05]"],[class*="from-accent-red/15"]) h2::before{display:none}
 
 
-/* ── Homepage hero: pastel sunrise ─────────────────────────────────
-   Apricot → peach → pink → lavender. Gold stays: metallic fill with a
-   deep-purple outline + drop shadow and a slow shimmer so it still
-   "shines" on a light background. Lasers switch from additive light
-   (invisible on pastel) to coloured beams. */
-#top{background:linear-gradient(180deg,#FFE3C8 0%,#FFD2C2 38%,#F6CDE2 72%,#DCD3F5 100%)}
-#top .text-accent-peach,#top p,#top .text-white{color:#3B2566!important}
+/* ── Homepage hero: silver metallic ────────────────────────────────
+   Brushed silver matching the logo panel (#ECEEF5 -> #B4BAC8) with logo
+   blue (#2B7EE0 / #5BA8FF) accents. Gold title keeps its shine with a deep
+   navy outline; lasers stay as coloured beams. */
+#top{background:
+  repeating-linear-gradient(0deg,rgba(255,255,255,.0) 0 3px,rgba(60,80,120,.035) 3px 4px),
+  linear-gradient(115deg,rgba(255,255,255,0) 30%,rgba(255,255,255,.9) 42%,rgba(255,255,255,0) 54%),
+  linear-gradient(180deg,#FFFFFF 0%,#F3F6FC 40%,#E3E9F4 75%,#D3DBEA 100%)}
+#top .text-accent-peach{color:#2B7EE0!important}
+#top p,#top .text-white{color:#1E2A4A!important}
 #top .gold-metallic{
   background:linear-gradient(110deg,#B8860B 0%,#FFD700 18%,#FFF0A0 30%,#FFD700 42%,#DAA520 58%,#FFD700 72%,#FFF0A0 84%,#B8860B 100%);
   background-size:220% 100%;
   -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
-  -webkit-text-stroke:1.8px #3B2566;
-  filter:drop-shadow(0 2px 0 #7a5500) drop-shadow(0 4px 0 #3B2566) drop-shadow(0 0 14px rgba(255,200,0,0.9));
+  -webkit-text-stroke:1.8px #1E2A4A;
+  filter:drop-shadow(0 2px 0 #7a5500) drop-shadow(0 4px 0 #1E2A4A) drop-shadow(0 0 12px rgba(255,200,0,0.7));
   animation:gold-shimmer 6s ease-in-out infinite;
 }
 @keyframes gold-shimmer{0%,100%{background-position:100% 0}50%{background-position:0 0}}
-#top .text-\[\#F4E5A8\]{color:#FFD700!important;text-shadow:1.2px 0 0 #3B2566,-1.2px 0 0 #3B2566,0 1.2px 0 #3B2566,0 -1.2px 0 #3B2566,0 3px 0 #8B6500,0 4px 4px rgba(0,0,0,0.4),0 0 16px rgba(255,210,0,0.5)}
+#top .text-\[\#F4E5A8\]{color:#D4A930!important;text-shadow:1.2px 0 0 #1E2A4A,-1.2px 0 0 #1E2A4A,0 1.2px 0 #1E2A4A,0 -1.2px 0 #1E2A4A,0 3px 0 #7a5500,0 0 14px rgba(255,210,0,0.4)}
 #top .hs-beam{mix-blend-mode:normal;opacity:.75}
 #top .hs-flare{display:none}
 #top .hs-glow{animation:none;opacity:.14}
-#top [class*="gold-metallic-search"]{background:rgba(255,255,255,.55)!important;border-color:rgba(59,37,102,.35)!important}
-#top [class*="gold-metallic-search"] span{color:#3B2566!important}
+#top [class*="gold-metallic-search"]{background:rgba(255,255,255,.7)!important;border-color:rgba(43,126,224,.55)!important;box-shadow:0 0 18px rgba(91,168,255,.3)}
+#top [class*="gold-metallic-search"] span{color:#1E2A4A!important}
 @media (prefers-reduced-motion:reduce){#top .gold-metallic{animation:none}}
 
-/* Homepage on pastel: hide the dark scanline texture and give the fixed
-   header a deep-purple glass so the gold nav stays readable. */
 body:has(#top)::after{display:none}
-body:has(#top) nav[aria-label]{background:rgba(255,255,255,.72)!important;box-shadow:0 4px 20px rgba(59,37,102,.08)}
-body:has(#top) nav[aria-label] .gold-metallic-nav,body:has(#top) nav[aria-label] a:not([aria-label="TRANCE NEXUS — home"]),body:has(#top) nav[aria-label] button,body:has(#top) nav[aria-label] span{background:none!important;-webkit-text-fill-color:#3B2566!important;color:#3B2566!important;text-shadow:none!important}
-body:has(#top) nav[aria-label] [class*="border-l"]{border-color:rgba(59,37,102,.12)!important}
-body:has(#top) nav[aria-label] a:not([aria-label="TRANCE NEXUS — home"]):hover{background:rgba(249,115,22,.08)!important}
-body:has(#top) nav[aria-label] svg{color:#F97316!important;stroke:currentColor}
+body:has(#top) nav[aria-label]{background:rgba(236,238,245,.85)!important;box-shadow:0 4px 20px rgba(30,42,74,.12)}
+body:has(#top) nav[aria-label] .gold-metallic-nav,body:has(#top) nav[aria-label] a:not([aria-label="TRANCE NEXUS — home"]),body:has(#top) nav[aria-label] button,body:has(#top) nav[aria-label] span{background:none!important;-webkit-text-fill-color:#1E2A4A!important;color:#1E2A4A!important;text-shadow:none!important}
+body:has(#top) nav[aria-label] [class*="border-l"]{border-color:rgba(30,42,74,.15)!important}
+body:has(#top) nav[aria-label] a:not([aria-label="TRANCE NEXUS — home"]):hover{background:rgba(43,126,224,.1)!important}
+body:has(#top) nav[aria-label] svg{color:#2B7EE0!important;stroke:currentColor}
+
+/* ── Holographic wordmark (home hero) ─────────────────────────────
+   Iridescent cyan/violet/pink foil with a slow sweep, chromatic-split
+   ghost layers and faint scanlines. Decorative layers are aria-hidden
+   via ::before/::after (content from data-text). */
+.holo-title{position:relative;display:inline-block;letter-spacing:.14em;
+  background:linear-gradient(100deg,#00C2FF 0%,#5B7CFF 18%,#B66BFF 34%,#FF6BD6 48%,#7DF3FF 62%,#5BA8FF 78%,#00C2FF 100%);
+  background-size:260% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+  -webkit-text-stroke:1px rgba(30,42,74,.55);
+  filter:drop-shadow(0 0 10px rgba(91,168,255,.65)) drop-shadow(0 0 26px rgba(182,107,255,.45));
+  animation:holo-sweep 7s ease-in-out infinite}
+.holo-title::before,.holo-title::after{content:attr(data-text);position:absolute;left:0;top:0;pointer-events:none;
+  -webkit-text-fill-color:transparent;-webkit-text-stroke:1px;mix-blend-mode:multiply;opacity:.55}
+.holo-title::before{-webkit-text-stroke-color:#00C2FF;transform:translate(-3px,0)}
+.holo-title::after{-webkit-text-stroke-color:#FF4FD8;transform:translate(3px,0)}
+@keyframes holo-sweep{0%,100%{background-position:0% 0}50%{background-position:100% 0}}
+@media (prefers-reduced-motion:reduce){.holo-title{animation:none}}

@@ -169,15 +169,13 @@ export default function Home() {
             {t('home.tagline')}
           </div>
 
-          <h1 className="font-bebas text-5xl md:text-6xl lg:text-7xl tracking-wider mb-2 animate-in fade-in slide-in-from-bottom-10 duration-700 delay-100">
-            {/* Gold metallic fill — see .gold-metallic in app/globals.css.
-                Step 1 of the gold rollout: hero title only; other accent
-                surfaces (section headings, sub-header, inline accents)
-                are intentionally left on the existing orange palette. */}
-            <span className="gold-metallic drop-shadow-xl">
-              {t('home.subtitle')}
-            </span>
+          <h1 className="font-bebas text-6xl md:text-8xl lg:text-9xl mb-1 animate-in fade-in slide-in-from-bottom-10 duration-700 delay-100">
+            {/* Holographic wordmark — see .holo-title in app/globals.css. */}
+            <span className="holo-title" data-text="TRANCE NEXUS">TRANCE NEXUS</span>
           </h1>
+          <h2 className="font-bebas text-2xl md:text-3xl tracking-[0.25em] mb-2 animate-in fade-in slide-in-from-bottom-10 duration-700 delay-150">
+            <span className="gold-metallic">{t('home.subtitle')}</span>
+          </h2>
 
           <div className="w-20 h-1 bg-gradient-to-r from-transparent via-accent-orange to-transparent mx-auto my-6" />
 
