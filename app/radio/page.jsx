@@ -7,32 +7,20 @@ import { useState } from 'react';
 import { useTranslation } from '@/lib/useTranslation';
 import radio from '@/data/radio.json';
 
+// Neon accent per card (12 shows, no repeats). RGB triplets for rgba(var(--c), a).
 const CARD_THEMES = [
-  '210, 170, 70',   // gold
-  '60, 160, 120',   // emerald
-  '130, 90, 180',   // amethyst
-  '60, 150, 160',   // teal
-  '185, 70, 90',    // ruby
-  '80, 110, 200',   // sapphire
-  '175, 110, 60',   // bronze
-  '200, 95, 55',    // copper
-  '130, 145, 165',  // steel
-  '80, 165, 110',   // jade
-];
-
-// Lightened tint of each CARD_THEMES colour for small text on the card
-// (AA, 4.5:1+ against the card gradient). Same order as CARD_THEMES.
-const LINK_TINTS = [
-  '233, 213, 163',   // gold
-  '150, 204, 182',   // emerald
-  '185, 163, 213',   // amethyst
-  '150, 198, 204',   // teal
-  '217, 155, 166',   // ruby
-  '157, 174, 224',   // sapphire
-  '210, 174, 146',   // bronze
-  '225, 169, 147',   // copper
-  '185, 193, 205',   // steel
-  '161, 206, 177',   // jade
+  '0, 229, 255',    // cyan
+  '255, 61, 242',   // magenta
+  '182, 255, 0',    // lime
+  '255, 212, 0',    // yellow
+  '124, 77, 255',   // violet
+  '0, 255, 163',    // mint
+  '255, 92, 138',   // coral pink
+  '61, 155, 255',   // azure
+  '255, 159, 28',   // orange
+  '46, 255, 213',   // turquoise
+  '211, 107, 255',  // lavender
+  '157, 255, 61',   // yellow-green
 ];
 
 export default function RadioPage() {
@@ -135,25 +123,20 @@ export default function RadioPage() {
             {filteredRadio.map((show, i) => {
               const themeIdx = radio.indexOf(show) % CARD_THEMES.length;
               const themeColor = CARD_THEMES[themeIdx];
-              // gold (index 0) is the lightest theme: a darker top stop and a softer
-              // corner glow keep white / gold / LIVE-badge text above AA contrast.
-              const topTone = themeIdx === 0 ? 0.5 : 0.78;
-              const glowAlpha = themeIdx === 0 ? 0.2 : 0.45;
-              const [r, g, b] = themeColor.split(',').map(s => parseInt(s.trim(), 10));
-              const tone = (f) => `${Math.round(r * f)}, ${Math.round(g * f)}, ${Math.round(b * f)}`;
               return (
               <div
                 key={i}
                 style={{
                   '--c': themeColor,
-                  '--lt': LINK_TINTS[themeIdx],
-                  background: `linear-gradient(135deg, rgba(${tone(topTone)},0.96) 0%, rgba(${tone(0.58)},0.95) 45%, rgba(${tone(0.50)},0.95) 70%, rgba(${tone(0.36)},0.97) 100%)`,
+                  background: `linear-gradient(135deg, rgba(${themeColor},0.40) 0%, rgba(${themeColor},0.18) 55%, rgba(4,20,36,0.72) 100%)`,
+                  borderLeft: `6px solid rgb(${themeColor})`,
+                  boxShadow: `0 0 22px rgba(${themeColor},0.33), inset 0 0 18px rgba(${themeColor},0.08)`,
                 }}
-                className="border border-[rgba(var(--c),0.6)] rounded-sm p-5 relative overflow-hidden transition-all duration-300 hover:translate-y-[-4px] hover:shadow-[0_0_42px_rgba(var(--c),0.60)] hover:border-[rgba(var(--c),0.95)]"
+                className="border border-[rgba(var(--c),0.85)] rounded-xl p-5 relative overflow-hidden transition-all duration-300 hover:translate-y-[-4px] hover:shadow-[0_0_42px_rgba(var(--c),0.70)]"
               >
                 <div
                   className="absolute -right-12 -top-12 w-44 h-44 rounded-full pointer-events-none"
-                  style={{ background: `radial-gradient(circle, rgba(${themeColor},${glowAlpha}) 0%, transparent 70%)` }}
+                  style={{ background: `radial-gradient(circle, rgba(${themeColor},0.45) 0%, transparent 70%)` }}
                 />
                 {show.live && (
                   <div className="absolute top-3 right-3 flex items-center gap-2 bg-accent-red/20 border border-accent-red/50 text-[#FFDAD3] px-2 py-1 rounded text-xs tracking-widest font-bebas">
@@ -168,7 +151,7 @@ export default function RadioPage() {
                 <h3 className="font-bebas text-2xl tracking-widest text-[#F4E5A8] mb-1">
                   {show.name}
                 </h3>
-                <div className="text-accent-peach text-sm tracking-widest mb-3">
+                <div className="text-white font-semibold text-sm tracking-widest mb-3">
                   by {show.dj}
                 </div>
 
@@ -187,7 +170,7 @@ export default function RadioPage() {
                 <div className="border-t border-white/5 pt-3 flex flex-col gap-1 text-xs">
                   {show.sched.map((s, j) => (
                     <div key={j} className="flex justify-between items-center gap-3">
-                      <span className="font-bebas text-accent-peach tracking-widest">{s.day}</span>
+                      <span className="font-bebas text-white tracking-widest">{s.day}</span>
                       {s.time && (
                         <span className="text-text-light font-mono">{s.time}</span>
                       )}
@@ -203,7 +186,7 @@ export default function RadioPage() {
                     href={show.url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="relative inline-block font-bebas text-xs tracking-widest mt-3 px-4 py-2 border rounded transition-all duration-300 border-[rgba(var(--c),0.45)] text-[rgb(var(--lt))] hover:bg-[rgba(var(--c),0.10)] hover:border-[rgba(var(--c),0.75)] hover:shadow-[0_0_18px_rgba(var(--c),0.35)]"
+                    className="relative inline-block font-bebas text-sm tracking-widest mt-3 px-5 py-2 rounded-lg font-bold text-[#041424] bg-[rgb(var(--c))] shadow-[0_0_16px_rgba(var(--c),0.53)] transition-all duration-300 hover:brightness-110 hover:shadow-[0_0_26px_rgba(var(--c),0.8)]"
                   >
                     ▶ {t('radio.listen')}
                   </a>
