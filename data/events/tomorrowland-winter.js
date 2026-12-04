@@ -11,7 +11,7 @@ const tomorrowlandWinter = {
   country: 'FR',
 
   dates: {
-    next: { start: '2026-03-21', end: '2026-03-28' },
+    next: { start: '2027-03-20', end: '2027-03-27' },
     typicalMonth: 'March',
     cadence: 'annual',
     note: 'Week-long festival on the slopes of Alpe d\'Huez',
@@ -36,7 +36,8 @@ const tomorrowlandWinter = {
   labels: ['Armada Music', 'Anjunabeats'],
 
   editions: [
-    { year: 2026, dates: 'March 21–28', note: 'Confirmed next edition' },
+    { year: 2027, dates: 'March 20–27', note: 'Confirmed next edition (7th), theme "The Great Library of Tomorrow"' },
+    { year: 2026, dates: 'March 21–28' },
     { year: 2025, dates: 'March 15–22' },
     { year: 2024, dates: 'March 16–23', note: '4th edition, ~22,000 attendees' },
     { year: 2023, dates: 'March 18–24' },

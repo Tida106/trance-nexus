@@ -15,7 +15,7 @@ const tomorrowland = {
   country: 'BE',
 
   dates: {
-    next: { start: '2026-07-17', end: '2026-07-26' },
+    next: { start: '2027-07-16', end: '2027-07-25' },
     typicalMonth: 'July',
     cadence: 'annual',
     note: 'Two consecutive weekends in late July',
@@ -46,7 +46,8 @@ const tomorrowland = {
   labels: ['Armada Music', 'Anjunabeats'],
 
   editions: [
-    { year: 2026, dates: 'July 17–19 + 24–26', note: 'Officially announced dates' },
+    { year: 2027, dates: 'July 16–18 + 23–25', note: 'Officially announced dates' },
+    { year: 2026, dates: 'July 17–19 + 24–26' },
     { year: 2024, dates: 'July 19–21 + 26–28' },
     { year: 2023, dates: 'July 21–23 + 28–30' },
     { year: 2022, dates: 'July 15–17 + 22–24' },
