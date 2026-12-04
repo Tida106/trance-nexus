@@ -464,5 +464,45 @@ body:not(:has(#top))::after{background:repeating-linear-gradient(0deg,transparen
 :is(#newsletter-top,#latest-posts,#artist,#latest-chart,#trending,#top-pick,#all-time-best,#browse-genre,#events,#glossary-picks,#discover) :is([class*="bg-white/[0.05]"],[class*="from-accent-red/15"]) :is([class*="text-accent-peach"],[class*="text-accent-orange"],[class*="text-accent-amber"],[class*="text-accent-gold"]){color:#0F55C7!important;font-weight:600}
 :is(#newsletter-top,#latest-posts,#artist,#latest-chart,#trending,#top-pick,#all-time-best,#browse-genre,#events,#glossary-picks,#discover) :is([class*="bg-white/[0.05]"],[class*="from-accent-red/15"]) [class*="border-accent-orange"][class*="bg-accent-orange"]{background:rgba(79,163,255,.16)!important;border-color:rgba(31,111,224,.6)!important}
 
+/* ── Artists (B: silver + neon) / Events (C: hologram ripples) ── */
+html:has(#artists-page){background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.85) 42%,transparent 54%),repeating-linear-gradient(0deg,rgba(60,80,120,.04) 0 1px,transparent 1px 4px),linear-gradient(180deg,#FFFFFF,#E6ECF7 55%,#D3DCEC)!important;background-attachment:fixed!important}
+html:has(#events-page){background:repeating-radial-gradient(circle at 50% 120%,rgba(0,160,255,.16) 0 2px,transparent 2px 70px),radial-gradient(ellipse 70% 90% at 50% 120%,rgba(0,200,255,.45),transparent 70%),linear-gradient(180deg,#EAF6FF,#BFE0FF)!important;background-attachment:fixed!important}
+body:has(:is(#artists-page,#events-page))::before{background:none!important}
+body:has(:is(#artists-page,#events-page))::after{background:none!important}
+#artists-page{box-shadow:inset 0 3px 0 #00B4FF,inset 0 18px 22px -14px rgba(0,180,255,.55)}
+:is(#artists-page,#events-page) h1{color:#16328F!important;text-shadow:0 0 18px rgba(0,180,255,.35)}
+:is(#artists-page,#events-page) :is(p,li,span,a,div):not(button *):not(select *):not(a[class*="block"] *):not(a[class*="relative"] *){color:#1A2050}
+:is(#artists-page,#events-page) nav a,:is(#artists-page,#events-page) ol a{color:#0F55C7!important}
+:is(#artists-page,#events-page) .text-xs{font-size:.95rem!important}
+:is(#artists-page,#events-page) .text-sm{font-size:1.05rem!important}
+:is(#artists-page,#events-page) :is(input,select){background:#fff!important;color:#1A2050!important;border:1px solid rgba(0,160,255,.65)!important;box-shadow:0 0 10px rgba(0,180,255,.3)}
+:is(#artists-page,#events-page) input::placeholder{color:rgba(26,32,80,.55)!important}
+:is(#artists-page,#events-page) div[class*="border-[rgba(212,175,55,0.3)]"]{border-color:rgba(0,160,255,.65)!important;background:#fff}
+:is(#artists-page,#events-page) span[class*="bg-accent-orange"][class*="text-black"]{background:linear-gradient(90deg,#1F6FE0,#4FA3FF)!important;color:#fff!important}
+:is(#artists-page,#events-page) button{font-size:1rem!important;background:rgba(255,255,255,.85)!important;color:#0F55C7!important;border:1px solid rgba(0,160,255,.7)!important;box-shadow:0 0 10px rgba(0,180,255,.25)}
+:is(#artists-page,#events-page) button[class*="bg-accent-orange/20"]{background:linear-gradient(90deg,#1F6FE0,#4FA3FF)!important;color:#fff!important;border-color:#fff!important}
+:is(#artists-page,#events-page) a[class*="bg-white/[0.05]"],:is(#artists-page,#events-page) a[href^="/events/"][class*="relative"]{background:linear-gradient(#00B4FF,#00B4FF) left top/22px 3px no-repeat,linear-gradient(#00B4FF,#00B4FF) left top/3px 22px no-repeat,linear-gradient(#00B4FF,#00B4FF) right top/22px 3px no-repeat,linear-gradient(#00B4FF,#00B4FF) right top/3px 22px no-repeat,linear-gradient(#00B4FF,#00B4FF) left bottom/22px 3px no-repeat,linear-gradient(#00B4FF,#00B4FF) left bottom/3px 22px no-repeat,linear-gradient(#00B4FF,#00B4FF) right bottom/22px 3px no-repeat,linear-gradient(#00B4FF,#00B4FF) right bottom/3px 22px no-repeat,repeating-linear-gradient(0deg,rgba(0,120,255,.05) 0 1px,transparent 1px 4px),linear-gradient(145deg,#FFFFFF,#DCEBFF 70%,#CFE6FF)!important;border:1px solid rgba(0,160,255,.65)!important;border-radius:2px!important;box-shadow:0 0 0 1px rgba(255,255,255,.8) inset,0 0 20px rgba(0,180,255,.45),0 10px 26px rgba(31,111,224,.22)}
+:is(#artists-page,#events-page) :is(a[class*="bg-white/[0.05]"],a[href^="/events/"][class*="relative"]):hover{box-shadow:0 0 0 1px rgba(255,255,255,.8) inset,0 0 34px rgba(0,200,255,.85),0 12px 30px rgba(31,111,224,.35)!important;border-color:#00B4FF!important}
+:is(#artists-page,#events-page) a :is(h2,h3,div[class*="font-bebas"][class*="text-white"],div[class*="font-bebas"][class*="text-\[#"]){color:#16328F!important}
+:is(#artists-page,#events-page) a :is(p,[class*="text-text-light"],[class*="text-text-muted"]){color:#1A2050!important}
+:is(#artists-page,#events-page) a :is([class*="text-accent-peach"],[class*="text-accent-orange"],[class*="text-accent-amber"],[class*="text-gold"]){color:#0F55C7!important;font-weight:600}
+:is(#artists-page,#events-page) a span[class*="border-accent-orange"],:is(#artists-page,#events-page) a span[class*="sky-400"],:is(#artists-page,#events-page) a div[class*="border-accent-orange"]{background:rgba(0,180,255,.14)!important;border:1px solid rgba(0,160,255,.7)!important;border-left:3px solid #00B4FF!important;border-radius:0!important;color:#0A4FC2!important;font-weight:700;text-transform:uppercase;letter-spacing:.14em}
+:is(#artists-page,#events-page) a [class*="from-accent-red"][class*="w-1"],:is(#artists-page,#events-page) a [class*="h-1"][class*="via-accent-orange"]{background:linear-gradient(90deg,#0066FF,#00B4FF,#7DF3FF)!important;box-shadow:0 0 12px rgba(0,200,255,.9)}
+:is(#artists-page,#events-page) section div[class*="bg-[rgba(212,175,55,0.3)]"]{background:rgba(0,160,255,.5)!important}
+:is(#artists-page,#events-page) section>div:first-child>div:first-child{color:#0F55C7!important}
+
+body:has(:is(#artists-page,#events-page)) nav[aria-label]{background:rgba(236,238,245,.85)!important;box-shadow:0 4px 20px rgba(30,42,74,.12)}
+body:has(:is(#artists-page,#events-page)) nav[aria-label] .gold-metallic-nav,body:has(:is(#artists-page,#events-page)) nav[aria-label] a:not([aria-label="TRANCE NEXUS — home"]),body:has(:is(#artists-page,#events-page)) nav[aria-label] button,body:has(:is(#artists-page,#events-page)) nav[aria-label] span{background:none!important;-webkit-text-fill-color:#1E2A4A!important;color:#1E2A4A!important;text-shadow:none!important}
+body:has(:is(#artists-page,#events-page)) nav[aria-label] [class*="border-l"]{border-color:rgba(30,42,74,.15)!important}
+body:has(:is(#artists-page,#events-page)) nav[aria-label] a:not([aria-label="TRANCE NEXUS — home"]):hover{background:rgba(43,126,224,.1)!important}
+body:has(:is(#artists-page,#events-page)) nav[aria-label] svg{color:#2B7EE0!important;stroke:currentColor}
+:is(#artists-page,#events-page) a :is(span[class*="border-accent-orange"],span[class*="sky-400"],div[class*="border-accent-orange"]){letter-spacing:.05em!important;padding-left:.5rem!important;padding-right:.5rem!important}
+#artists-page a [class*="line-clamp-3"]{flex:none!important;min-height:calc(3*1.625em)}
+:is(#artists-page,#events-page) nav[aria-label]{background:none!important;box-shadow:none!important}
+:is(#artists-page,#events-page) nav[aria-label] a:not(:hover){-webkit-text-fill-color:currentColor!important}
+:is(#artists-page,#events-page) button span{color:inherit!important;opacity:.8}
+body:has(:is(#artists-page,#events-page)) main nav[aria-label]{background:none!important;box-shadow:none!important}
+body:has(:is(#artists-page,#events-page)) main nav[aria-label] :is(a,span,button){-webkit-text-fill-color:currentColor!important}
+
 /* ── Home: aurora only on Latest Posts + Artist Directory ── */
 html body :is(#latest-posts,#artist){background:radial-gradient(ellipse 55% 80% at 8% 10%,rgba(0,230,255,.55),transparent 70%),radial-gradient(ellipse 50% 70% at 95% 20%,rgba(190,120,255,.45),transparent 70%),radial-gradient(ellipse 60% 60% at 60% 105%,rgba(255,140,220,.35),transparent 70%),linear-gradient(135deg,#DDF3FF,#E9E2FF)!important}

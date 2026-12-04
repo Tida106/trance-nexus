@@ -129,7 +129,7 @@ export default function EventsPage() {
   return (
     <>
       <Navigation />
-      <main className="relative z-10 min-h-screen pt-[84px] pb-20 px-12">
+      <main id="events-page" className="relative z-10 min-h-screen pt-[84px] pb-20 px-12">
         <div className="max-w-6xl mx-auto">
           <div className="py-12">
             <div className="mb-4">
