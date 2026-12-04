@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, useMemo } from 'react';
+import { useState, useMemo, useEffect } from 'react';
 import Navigation from '@/components/Navigation';
 import Footer from '@/components/Footer';
 import Breadcrumb from '@/components/Breadcrumb';
@@ -49,6 +49,15 @@ function eventMatchesMonth(e, month) {
   return false;
 }
 
+// An event is "past" once its end date (or start date) is before today,
+// even if its status field still says annual/upcoming.
+function isPastEvent(e, today) {
+  if (e.status === 'past') return true;
+  const end = e.dates?.next?.end || e.dates?.next?.start;
+  if (!end || !today) return false;
+  return new Date(end + 'T23:59:59').getTime() < today;
+}
+
 function eventGenres() {
   const set = new Set();
   for (const e of events) (e.genres || []).forEach((g) => set.add(g));
@@ -64,14 +73,17 @@ export default function EventsPage() {
   const [genre, setGenre] = useState('ALL');
   const [month, setMonth] = useState('All');
   const [search, setSearch] = useState('');
+  // Set after mount so the static build and the browser agree on first render.
+  const [today, setToday] = useState(null);
+  useEffect(() => { setToday(Date.now()); }, []);
 
   const allGenres = useMemo(() => eventGenres(), []);
 
   const filtered = useMemo(() => {
     let out = events;
 
-    if (tab === 'upcoming') out = out.filter((e) => e.status !== 'past');
-    else if (tab === 'past') out = out.filter((e) => e.status === 'past');
+    if (tab === 'upcoming') out = out.filter((e) => !isPastEvent(e, today));
+    else if (tab === 'past') out = out.filter((e) => isPastEvent(e, today));
 
     if (region !== 'ALL') out = out.filter((e) => e.region === region);
     if (genre !== 'ALL') out = out.filter((e) => (e.genres || []).includes(genre));
@@ -101,11 +113,11 @@ export default function EventsPage() {
     return [...out].sort((a, b) => {
       const av = a.dates?.next?.start ? new Date(a.dates.next.start).getTime() : Infinity;
       const bv = b.dates?.next?.start ? new Date(b.dates.next.start).getTime() : Infinity;
-      if (av !== bv) return av - bv;
+      if (av !== bv) return tab === 'past' ? bv - av : av - bv; // past: most recent first
       // Tie-break by name
       return (a.name || '').localeCompare(b.name || '');
     });
-  }, [tab, region, genre, month, search]);
+  }, [tab, region, genre, month, search, today]);
 
   // Group filtered by typicalMonth for a calendar-style month grouping.
   const grouped = useMemo(() => {
@@ -123,8 +135,8 @@ export default function EventsPage() {
     return Array.from(map.entries());
   }, [filtered, isJA]);
 
-  const upcomingCount = events.filter((e) => e.status !== 'past').length;
-  const pastCount = events.filter((e) => e.status === 'past').length;
+  const upcomingCount = events.filter((e) => !isPastEvent(e, today)).length;
+  const pastCount = events.filter((e) => isPastEvent(e, today)).length;
 
   return (
     <>
