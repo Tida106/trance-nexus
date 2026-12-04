@@ -756,18 +756,18 @@ export default function Home() {
         className="cv-auto relative z-10 py-16 px-6 md:px-12 overflow-hidden"
         aria-label="Explore Trance History"
       >
-        <div className="absolute inset-0 bg-gradient-to-r from-accent-red/10 via-accent-orange/15 to-amber-500/10 pointer-events-none" />
+        <div className="absolute inset-0 pointer-events-none bg-[linear-gradient(135deg,#1F5FC0_0%,#3F8BE6_50%,#7A9EF2_100%)]" />
         <svg
           aria-hidden="true"
-          className="absolute inset-x-0 bottom-0 w-full h-24 opacity-25 pointer-events-none"
+          className="absolute inset-x-0 bottom-0 w-full h-24 opacity-50 pointer-events-none"
           viewBox="0 0 1200 100"
           preserveAspectRatio="none"
         >
           <defs>
             <linearGradient id="home-tl-wave" x1="0" x2="1" y1="0" y2="0">
-              <stop offset="0%" stopColor="#dc2626" />
-              <stop offset="50%" stopColor="#f97316" />
-              <stop offset="100%" stopColor="#fbbf24" />
+              <stop offset="0%" stopColor="#FFFFFF" />
+              <stop offset="50%" stopColor="#BFE3FF" />
+              <stop offset="100%" stopColor="#FFFFFF" />
             </linearGradient>
           </defs>
           <path
@@ -777,7 +777,7 @@ export default function Home() {
         </svg>
 
         <div className="relative max-w-3xl mx-auto text-center">
-          <span className="inline-block text-xs tracking-widest text-accent-peach font-bebas mb-3 px-2 py-1 rounded border border-accent-orange/30 bg-accent-orange/5">
+          <span className="inline-block text-sm tracking-widest text-white font-bebas mb-3 px-3 py-1 rounded-full border border-white/70 bg-white/15 shadow-[0_0_14px_rgba(255,255,255,0.45)]">
             1988 — 2026
           </span>
           <h2 className="font-bebas text-3xl md:text-5xl tracking-wider text-[#F4E5A8] mb-3 leading-tight">
@@ -790,9 +790,9 @@ export default function Home() {
           </p>
           <Link
             href="/timeline"
-            className="inline-block font-bebas text-base tracking-widest px-7 py-3 border border-accent-orange bg-accent-orange/15 text-accent-peach hover:bg-accent-orange/25 hover:shadow-lg transition-all rounded"
+            className="inline-block font-bebas text-lg tracking-widest px-8 py-3 border border-white/70 bg-gradient-to-r from-[#FFFFFF] to-[#DCEBFF] text-[#1E2A4A] shadow-[0_0_22px_rgba(255,255,255,0.65)] hover:brightness-105 transition-all rounded-lg"
           >
-            🔥 {isJA ? 'タイムラインを開く' : 'OPEN THE TIMELINE'} →
+            ▶ {isJA ? 'タイムラインを開く' : 'OPEN THE TIMELINE'} →
           </Link>
         </div>
       </section>

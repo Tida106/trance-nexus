@@ -441,11 +441,11 @@ body:has(#top) nav[aria-label] svg{color:#2B7EE0!important;stroke:currentColor}
 /* ── Sub-pages: cyber background ──────────────────────────────────
    Deep navy -> electric blue with a faint neon grid and cyan/violet/pink
    glows. Home keeps its own silver hero (excluded via :has(#top)). */
-html:not(:has(#top)){
+html{
   background-color:#58A0EE;
   background-image:linear-gradient(180deg,#2B6FD6 0%,#3F8BE6 38%,#58A0EE 72%,#7A9EF2 100%);
 }
-body:not(:has(#top))::before{
+body::before{
   background:
     radial-gradient(ellipse 55% 40% at 12% 12%,rgba(125,235,255,.35) 0%,transparent 65%),
     radial-gradient(ellipse 50% 40% at 90% 30%,rgba(190,140,255,.30) 0%,transparent 65%),
