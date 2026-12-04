@@ -102,12 +102,12 @@ export default function PWARegister() {
     <div
       role="dialog"
       aria-label={isJA ? 'アプリとしてインストール' : 'Install as app'}
-      className="fixed bottom-4 right-4 z-50 max-w-xs bg-dark-header backdrop-blur border border-accent-orange/40 rounded-sm shadow-2xl p-4 flex flex-col gap-2"
+      className="fixed bottom-28 right-4 z-50 max-w-sm rounded-2xl border border-white/70 p-5 flex flex-col gap-2 backdrop-blur-xl shadow-[0_10px_40px_rgba(30,60,140,0.35),0_0_24px_rgba(91,168,255,0.45)] bg-[linear-gradient(135deg,rgba(255,255,255,0.92),rgba(226,234,248,0.88))]"
     >
-      <div className="font-bebas text-sm tracking-widest text-accent-peach">
+      <div className="font-bebas text-lg tracking-widest text-[#1E2A4A]">
         {isJA ? 'アプリとして追加' : 'INSTALL TRANCE NEXUS'}
       </div>
-      <p className="text-xs text-text-light leading-relaxed">
+      <p className="text-sm text-[#2B3A66] leading-relaxed">
         {isJA
           ? 'ホーム画面に追加してオフラインでも記事を読めるようにします。'
           : 'Add to your home screen to read articles offline and launch faster.'}
@@ -116,14 +116,14 @@ export default function PWARegister() {
         <button
           type="button"
           onClick={handleInstall}
-          className="font-bebas text-xs tracking-widest px-3 py-2 rounded border border-accent-orange bg-accent-orange/15 text-accent-peach hover:bg-accent-orange/25 transition-all"
+          className="font-bebas text-base tracking-widest px-5 py-2 rounded-lg border border-white/60 bg-gradient-to-r from-[#2B7EE0] to-[#5BA8FF] text-white shadow-[0_0_16px_rgba(91,168,255,0.6)] hover:brightness-110 transition-all"
         >
           {isJA ? 'インストール' : 'INSTALL'}
         </button>
         <button
           type="button"
           onClick={handleDismiss}
-          className="font-bebas text-xs tracking-widest px-3 py-2 rounded border border-[rgba(212,175,55,0.3)] text-text-muted hover:text-text-light transition-all"
+          className="font-bebas text-base tracking-widest px-5 py-2 rounded-lg border border-[#2B7EE0]/40 text-[#1E2A4A] hover:bg-[#2B7EE0]/10 transition-all"
           aria-label={isJA ? '閉じる' : 'Dismiss'}
         >
           {isJA ? 'あとで' : 'NOT NOW'}
