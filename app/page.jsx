@@ -260,9 +260,9 @@ export default function Home() {
             </div>
             <Link
               href="/blog"
-              className="inline-block font-bebas text-sm tracking-widest px-5 py-2.5 border border-accent-orange/30 text-accent-peach hover:bg-accent-orange/10 transition-all rounded"
+              className="inline-block font-bebas text-xl tracking-widest px-8 py-3.5 rounded-xl border !border-white/80 bg-gradient-to-r from-[#1F6FE0] to-[#4FA3FF] !text-white [&_span]:!text-white shadow-[0_6px_22px_rgba(31,111,224,0.45),inset_0_1px_0_rgba(255,255,255,0.6)] hover:brightness-110 hover:-translate-y-0.5 transition-all"
             >
-              ✍️ {isJA ? 'すべての記事' : 'All Posts'} →
+              {isJA ? 'すべての記事' : 'All Posts'} →
             </Link>
           </div>
 
@@ -325,9 +325,8 @@ export default function Home() {
             </div>
             <Link
               href="/artists"
-              className="inline-flex items-center gap-2 font-bebas text-sm tracking-widest px-5 py-2.5 rounded bg-gradient-to-r from-accent-red via-accent-orange to-accent-amber text-black shadow-lg hover:shadow-xl hover:shadow-accent-orange/40 hover:scale-105 transition-all"
+              className="inline-flex items-center gap-3 font-bebas text-xl md:text-2xl tracking-widest px-8 py-3.5 rounded-xl border border-white/80 bg-gradient-to-r from-[#1F6FE0] to-[#4FA3FF] !text-white !border-white/80 [&_span]:!text-white shadow-[0_6px_22px_rgba(31,111,224,0.45),inset_0_1px_0_rgba(255,255,255,0.6)] hover:brightness-110 hover:-translate-y-0.5 transition-all"
             >
-              <span>🎯</span>
               <span>
                 {isJA
                   ? `${artists.length}名のアーティストを全て見る`
@@ -539,7 +538,7 @@ export default function Home() {
 
             <Link
               href="/category/all-time-best"
-              className="inline-block font-bebas text-sm tracking-widest px-6 py-3 border border-accent-orange/30 text-accent-peach hover:bg-accent-orange/10 transition-all rounded"
+              className="inline-block font-bebas text-xl tracking-widest px-8 py-3.5 rounded-xl border !border-white/80 bg-gradient-to-r from-[#1F6FE0] to-[#4FA3FF] !text-white [&_span]:!text-white shadow-[0_6px_22px_rgba(31,111,224,0.45),inset_0_1px_0_rgba(255,255,255,0.6)] hover:brightness-110 hover:-translate-y-0.5 transition-all"
             >
               🏆 {isJA ? 'すべての決定版' : 'All Definitive Lists'} →
             </Link>
@@ -613,7 +612,7 @@ export default function Home() {
               </div>
               <Link
                 href="/events"
-                className="inline-block font-bebas text-sm tracking-widest px-5 py-2.5 border border-accent-orange/30 text-accent-peach hover:bg-accent-orange/10 transition-all rounded"
+                className="inline-block font-bebas text-xl tracking-widest px-8 py-3.5 rounded-xl border !border-white/80 bg-gradient-to-r from-[#1F6FE0] to-[#4FA3FF] !text-white [&_span]:!text-white shadow-[0_6px_22px_rgba(31,111,224,0.45),inset_0_1px_0_rgba(255,255,255,0.6)] hover:brightness-110 hover:-translate-y-0.5 transition-all"
               >
                 🎉 {t('home.sections.events')} →
               </Link>
@@ -671,7 +670,7 @@ export default function Home() {
               </div>
               <Link
                 href="/glossary"
-                className="inline-block font-bebas text-sm tracking-widest px-5 py-2.5 border border-accent-orange/30 text-accent-peach hover:bg-accent-orange/10 transition-all rounded"
+                className="inline-block font-bebas text-xl tracking-widest px-8 py-3.5 rounded-xl border !border-white/80 bg-gradient-to-r from-[#1F6FE0] to-[#4FA3FF] !text-white [&_span]:!text-white shadow-[0_6px_22px_rgba(31,111,224,0.45),inset_0_1px_0_rgba(255,255,255,0.6)] hover:brightness-110 hover:-translate-y-0.5 transition-all"
               >
                 📖 {isJA ? '用語集全体を見る' : 'Browse the glossary'} →
               </Link>
