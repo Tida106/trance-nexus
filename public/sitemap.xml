@@ -146,6 +146,15 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://trance-nexus.com/blog"/>
   </url>
   <url>
+    <loc>https://trance-nexus.com/blog/tomorrowland-thailand-2026-trance-ferry-corsten-cosmic-gate</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://trance-nexus.com/blog/tomorrowland-thailand-2026-trance-ferry-corsten-cosmic-gate"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trance-nexus.com/blog/tomorrowland-thailand-2026-trance-ferry-corsten-cosmic-gate"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trance-nexus.com/blog/tomorrowland-thailand-2026-trance-ferry-corsten-cosmic-gate"/>
+  </url>
+  <url>
     <loc>https://trance-nexus.com/blog/dreamstate-australia-2027-tiesto-trance-set</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>monthly</changefreq>
@@ -2952,6 +2961,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://trance-nexus.com/events/sunburn-festival"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://trance-nexus.com/events/sunburn-festival"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://trance-nexus.com/events/sunburn-festival"/>
+  </url>
+  <url>
+    <loc>https://trance-nexus.com/events/tomorrowland-thailand</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://trance-nexus.com/events/tomorrowland-thailand"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trance-nexus.com/events/tomorrowland-thailand"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trance-nexus.com/events/tomorrowland-thailand"/>
   </url>
   <url>
     <loc>https://trance-nexus.com/events/tomorrowland-winter</loc>

@@ -53,6 +53,7 @@ import dreamstateSocal from './dreamstate-socal';
 import edcLasVegas from './edc-las-vegas';
 import ultraMusicFestivalMiami from './ultra-music-festival-miami';
 import tomorrowlandWinter from './tomorrowland-winter';
+import tomorrowlandThailand from './tomorrowland-thailand';
 import untoldFestival from './untold-festival';
 import creamfields from './creamfields';
 import ultraEurope from './ultra-europe';
@@ -81,6 +82,7 @@ export const events = [
   edcLasVegas,
   ultraMusicFestivalMiami,
   tomorrowlandWinter,
+  tomorrowlandThailand,
   untoldFestival,
   creamfields,
   ultraEurope,

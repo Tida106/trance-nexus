@@ -2168,4 +2168,57 @@ export const posts14 = [
       ],
     },
   }
+  ,
+  {
+    slug: 'tomorrowland-thailand-2026-trance-ferry-corsten-cosmic-gate',
+    date: '2026-12-04',
+    readTime: 3,
+    tags: ['tomorrowland', 'festival', 'thailand', 'ferry-corsten'],
+    en: {
+      title: 'Tomorrowland Thailand 2026: Ferry Corsten, Cosmic Gate and Aly & Fila Play Friday',
+      description: 'Tomorrowland Thailand runs 11–13 December 2026 near Pattaya. Ferry Corsten, Cosmic Gate and Aly & Fila all play the Crystal Garden stage on Friday 11 December.',
+      excerpt: 'Tomorrowland Thailand, 11–13 December: where to find the trance acts, and what is still unconfirmed.',
+      content: [
+        {
+          heading: 'The short version',
+          body: `<p><a href="/events/tomorrowland-thailand">Tomorrowland Thailand</a> is the first full-scale Tomorrowland festival in Asia. It runs <b>11–13 December 2026 at Wisdom Valley near Pattaya</b> (<a href="https://www.nationthailand.com/news/tourism/40060874" target="_blank" rel="noopener">The Nation Thailand</a>), with more than 50,000 people expected each day (<a href="https://www.timeout.com/bangkok/news/confirmed-tomorrowland-thailand-officially-debuts-on-december-11-13-010626" target="_blank" rel="noopener">Time Out Bangkok</a>) across seven stages (<a href="https://routenote.com/radar/?p=5936" target="_blank" rel="noopener">RouteNote</a>). The three trance names on the bill are <a href="/artists/ferry-corsten">Ferry Corsten</a>, <a href="/artists/cosmic-gate">Cosmic Gate</a> and <a href="/artists/aly-and-fila">Aly &amp; Fila</a> (<a href="https://edm.com/events/tomorrowland-thailand-lineup-2026/" target="_blank" rel="noopener">EDM.com</a>). All three play on the same day, <b>Friday 11 December</b>.</p>`,
+        },
+        {
+          heading: 'Friday: the trance stage',
+          body: `<p>The timetable puts the three on the <b>Crystal Garden by Anker</b> stage on Friday 11 December. The running order is Amy Wiles, Marsh, Eli &amp; Fur b2b Yotto, <a href="/artists/cosmic-gate">Cosmic Gate</a> and <a href="/artists/aly-and-fila">Aly &amp; Fila</a>. Then <a href="/artists/ferry-corsten">Ferry Corsten</a> b2b Marsh follow, and <a href="/artists/ferry-corsten">Ferry Corsten</a> closes the stage with a solo set (<a href="https://edmhousenetwork.com/tomorrowland-thailand-reveals-full-daily-timetable/" target="_blank" rel="noopener">EDM House Network</a>). <a href="https://djmag.com/news/tomorrowland-thailands-2026-set-times-are-here" target="_blank" rel="noopener">DJ Mag</a> also lists Ferry Corsten among the Friday headliners, alongside Funk Tribu, with Martin Garrix closing the Mainstage. If you are going for the trance, Friday is the day to plan around.</p>`,
+        },
+        {
+          heading: 'The rest of the weekend',
+          body: `<p>Other names from the same timetable: MANDY plays Freedom by Bud on Friday, ARTBAT plays the Mainstage on Saturday, and on Sunday ARTBAT b2b R3HAB play the final set at Freedom by Bud. Kölsch plays the Mainstage on Sunday, and Swedish House Mafia close the festival from 22:30 until midnight (<a href="https://edmhousenetwork.com/tomorrowland-thailand-reveals-full-daily-timetable/" target="_blank" rel="noopener">EDM House Network</a>).</p>`,
+        },
+        {
+          heading: 'Before you go',
+          body: `<p>Tickets are gone: <a href="https://djmag.com/news/tomorrowland-thailands-2026-set-times-are-here" target="_blank" rel="noopener">DJ Mag</a> reports that Tomorrowland Thailand sold out in under an hour when sales opened in March. Each day runs from 1 PM to 1 AM. The timetable I checked does not give clock times for the individual sets, so check the <a href="https://thailand.tomorrowland.com/en/passes-packages/" target="_blank" rel="noopener">official Tomorrowland Thailand pass page</a> and the festival’s own channels for set times before you plan your evening.</p>`,
+        },
+      ],
+    },
+    ja: {
+      title: 'Tomorrowland Thailand 2026：Ferry Corsten、Cosmic Gate、Aly & Filaは金曜に出演',
+      description: 'Tomorrowland Thailandは2026年12月11〜13日にパタヤ近郊で開催。Ferry Corsten、Cosmic Gate、Aly & Filaは12月11日（金）のCrystal Gardenステージに出演します。',
+      excerpt: 'Tomorrowland Thailand（12月11〜13日）のトランス勢の出演日と、まだ確認できていない点。',
+      content: [
+        {
+          heading: '要点',
+          body: `<p><a href="/events/tomorrowland-thailand">Tomorrowland Thailand</a>は、アジア初の本格的なTomorrowlandです。<b>2026年12月11〜13日、パタヤ近郊のWisdom Valley</b>で開催されます（<a href="https://www.nationthailand.com/news/tourism/40060874" target="_blank" rel="noopener">The Nation Thailand</a>）。1日5万人以上の来場が見込まれ（<a href="https://www.timeout.com/bangkok/news/confirmed-tomorrowland-thailand-officially-debuts-on-december-11-13-010626" target="_blank" rel="noopener">Time Out Bangkok</a>）、ステージは7つです（<a href="https://routenote.com/radar/?p=5936" target="_blank" rel="noopener">RouteNote</a>）。ラインナップのトランス勢は<a href="/artists/ferry-corsten">Ferry Corsten</a>、<a href="/artists/cosmic-gate">Cosmic Gate</a>、<a href="/artists/aly-and-fila">Aly &amp; Fila</a>の3組です（<a href="https://edm.com/events/tomorrowland-thailand-lineup-2026/" target="_blank" rel="noopener">EDM.com</a>）。3組とも<b>12月11日（金）</b>の同じ日に出演します。</p>`,
+        },
+        {
+          heading: '金曜日：トランスのステージ',
+          body: `<p>タイムテーブルでは、3組は12月11日（金）の<b>Crystal Garden by Anker</b>ステージに出演します。出演順は、Amy Wiles、Marsh、Eli &amp; Fur b2b Yotto、<a href="/artists/cosmic-gate">Cosmic Gate</a>、<a href="/artists/aly-and-fila">Aly &amp; Fila</a>です。そのあとに<a href="/artists/ferry-corsten">Ferry Corsten</a> b2b Marshが続き、<a href="/artists/ferry-corsten">Ferry Corsten</a>がソロセットでステージを締めます（<a href="https://edmhousenetwork.com/tomorrowland-thailand-reveals-full-daily-timetable/" target="_blank" rel="noopener">EDM House Network</a>）。<a href="https://djmag.com/news/tomorrowland-thailands-2026-set-times-are-here" target="_blank" rel="noopener">DJ Mag</a>も、Ferry Corstenを金曜のヘッドライナーの一人として挙げています。ほかにFunk Tribuがいて、Mainstageの締めはMartin Garrixです。トランス目当てなら、金曜日を軸に予定を組むのがよさそうです。</p>`,
+        },
+        {
+          heading: '週末のそのほかの出演者',
+          body: `<p>同じタイムテーブルから、そのほかの名前です。MANDYは金曜にFreedom by Budに出演し、ARTBATは土曜にMainstageに出ます。日曜はARTBAT b2b R3HABがFreedom by Budで最後のセットを担当します。KölschはMainstageの日曜に出演し、Swedish House Mafiaが22:30から深夜0時まででフェスティバルを締めます（<a href="https://edmhousenetwork.com/tomorrowland-thailand-reveals-full-daily-timetable/" target="_blank" rel="noopener">EDM House Network</a>）。</p>`,
+        },
+        {
+          heading: '行く前に',
+          body: `<p>チケットはすでにありません。<a href="https://djmag.com/news/tomorrowland-thailands-2026-set-times-are-here" target="_blank" rel="noopener">DJ Mag</a>によると、Tomorrowland Thailandは3月の発売から1時間かからずに完売しました。開催時間は毎日13時から翌1時までです。私が確認したタイムテーブルには、各セットの時刻は載っていませんでした。夜の予定を立てる前に、<a href="https://thailand.tomorrowland.com/en/passes-packages/" target="_blank" rel="noopener">Tomorrowland Thailand公式のチケットページ</a>や公式の発信でセットタイムをご確認ください。</p>`,
+        },
+      ],
+    },
+  }
 ];

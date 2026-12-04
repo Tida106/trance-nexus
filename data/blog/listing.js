@@ -1,6 +1,9 @@
 // Lightweight listing data — no article body content.
 // Newest first. Keep in sync with data/blog/posts.js when adding articles.
 export const listing = [
+  { slug: 'tomorrowland-thailand-2026-trance-ferry-corsten-cosmic-gate', date: '2026-12-04', readTime: 3, tags: ['tomorrowland', 'festival', 'thailand', 'ferry-corsten'],
+    en: { title: 'Tomorrowland Thailand 2026: Ferry Corsten, Cosmic Gate and Aly & Fila Play Friday', excerpt: 'Tomorrowland Thailand, 11–13 December: where to find the trance acts, and what is still unconfirmed.' },
+    ja: { title: 'Tomorrowland Thailand 2026：Ferry Corsten、Cosmic Gate、Aly & Filaは金曜に出演', excerpt: 'Tomorrowland Thailand（12月11〜13日）のトランス勢の出演日と、まだ確認できていない点。' } },
   { slug: 'dreamstate-australia-2027-tiesto-trance-set', date: '2026-12-01', readTime: 4, tags: ['dreamstate', 'festival', 'tiesto', 'australia'],
     en: { title: 'Dreamstate Australia 2027: Tiësto’s Trance Set, Ferry Corsten and MaRLo', excerpt: 'Tiësto returns to trance at Dreamstate Australia, 6–7 February 2027. Dates, lineup and venue rules.' },
     ja: { title: 'Dreamstate Australia 2027：Tiëstoのトランスセット、Ferry Corsten、MaRLo', excerpt: 'TiëstoがDreamstate Australiaでトランスに戻ります。2027年2月6〜7日の日程、ラインナップ、会場ルール。' } },
