@@ -172,7 +172,7 @@ export default function NewsletterForm({ variant = 'full', className = '' }) {
             placeholder={isJA ? 'your@email.com' : 'your@email.com'}
             disabled={status === 'submitting' || status === 'success'}
             aria-label={isJA ? 'メールアドレス' : 'Email address'}
-            className="flex-1 bg-white/[0.05] border border-[rgba(212,175,55,0.3)] rounded px-3 py-2 text-sm text-text-light placeholder-text-muted/50 focus:outline-none focus:border-accent-orange disabled:opacity-50"
+            className="flex-1 bg-white !text-[#1A2050] placeholder:!text-[#1A2050]/50 border !border-[#2B7EE0]/70 rounded-md px-4 py-3 text-lg shadow-[0_0_14px_rgba(0,180,255,0.35)] focus:outline-none focus:!border-[#00B4FF] focus:shadow-[0_0_22px_rgba(0,200,255,0.7)] disabled:opacity-50"
           />
           {/* Honeypot — hidden from real users, attractive to dumb bots. */}
           <input
@@ -188,7 +188,7 @@ export default function NewsletterForm({ variant = 'full', className = '' }) {
           <button
             type="submit"
             disabled={status === 'submitting' || status === 'success'}
-            className="font-bebas text-sm tracking-widest px-5 py-2 rounded border border-accent-orange/40 bg-accent-orange/10 text-accent-peach hover:bg-accent-orange/20 disabled:opacity-50 transition-all"
+            className="font-bebas text-xl tracking-widest px-7 py-3 rounded-lg border !border-white/80 bg-gradient-to-r from-[#1F6FE0] to-[#4FA3FF] !text-white shadow-[0_6px_20px_rgba(31,111,224,0.45)] hover:brightness-110 disabled:opacity-50 transition-all"
           >
             {status === 'submitting'
               ? (isJA ? '送信中…' : 'SUBMITTING…')
@@ -237,7 +237,7 @@ export default function NewsletterForm({ variant = 'full', className = '' }) {
             disabled={status === 'submitting' || status === 'success'}
             aria-required="true"
             aria-invalid={status === 'error'}
-            className="w-full bg-white/[0.05] border border-[rgba(212,175,55,0.3)] rounded px-3 py-2 text-base text-text-light placeholder-text-muted/50 focus:outline-none focus:border-accent-orange disabled:opacity-50"
+            className="w-full bg-white !text-[#1A2050] placeholder:!text-[#1A2050]/50 border !border-[#2B7EE0]/70 rounded-md px-4 py-3 text-lg shadow-[0_0_14px_rgba(0,180,255,0.35)] focus:outline-none focus:!border-[#00B4FF] focus:shadow-[0_0_22px_rgba(0,200,255,0.7)] disabled:opacity-50"
           />
         </div>
 
@@ -310,7 +310,7 @@ export default function NewsletterForm({ variant = 'full', className = '' }) {
         <button
           type="submit"
           disabled={status === 'submitting' || status === 'success'}
-          className="font-bebas text-base tracking-widest px-6 py-3 rounded border border-accent-orange bg-accent-orange/15 text-accent-peach hover:bg-accent-orange/25 disabled:opacity-50 transition-all self-start"
+          className="font-bebas text-xl tracking-widest px-7 py-3 rounded-lg border !border-white/80 bg-gradient-to-r from-[#1F6FE0] to-[#4FA3FF] !text-white shadow-[0_6px_20px_rgba(31,111,224,0.45)] hover:brightness-110 disabled:opacity-50 transition-all self-start"
         >
           {status === 'submitting'
             ? (isJA ? '送信中…' : 'SUBMITTING…')
