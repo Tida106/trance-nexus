@@ -229,9 +229,6 @@ export default function EventsPage() {
                   {groupKey}
                 </div>
                 <div className="flex-1 h-px bg-[rgba(212,175,55,0.3)]" />
-                <div className="text-xs text-text-muted font-bebas tracking-widest">
-                  {items.length}
-                </div>
               </div>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 {items.map((e) => (
