@@ -1,6 +1,9 @@
 // Lightweight listing data — no article body content.
 // Newest first. Keep in sync with data/blog/posts.js when adding articles.
 export const listing = [
+  { slug: 'armin-only-awake-rotterdam-2027-new-album', date: '2026-12-08', readTime: 3, tags: ['armin-van-buuren', 'asot', 'rotterdam', 'album'],
+    en: { title: 'Armin Only: AWAKE — Armin van Buuren’s First Solo Show in a Decade, With a 36-Track Album', excerpt: 'Armin Only returns on 26 February 2027 in Rotterdam, with the new album AWAKE out the same day.' },
+    ja: { title: 'Armin Only: AWAKE：Armin van Buurenが約10年ぶりのソロショーと全36曲の新作を発表', excerpt: '2027年2月26日にRotterdamでArmin Onlyが復活。新作『AWAKE』も同日リリース。' } },
   { slug: 'tomorrowland-thailand-2026-trance-ferry-corsten-cosmic-gate', date: '2026-12-04', readTime: 3, tags: ['tomorrowland', 'festival', 'thailand', 'ferry-corsten'],
     en: { title: 'Tomorrowland Thailand 2026: Ferry Corsten, Cosmic Gate and Aly & Fila Play Friday', excerpt: 'Tomorrowland Thailand, 11–13 December: where to find the trance acts, and what is still unconfirmed.' },
     ja: { title: 'Tomorrowland Thailand 2026：Ferry Corsten、Cosmic Gate、Aly & Filaは金曜に出演', excerpt: 'Tomorrowland Thailand（12月11〜13日）のトランス勢の出演日と、まだ確認できていない点。' } },

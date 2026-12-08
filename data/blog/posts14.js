@@ -2221,4 +2221,57 @@ export const posts14 = [
       ],
     },
   }
+  ,
+  {
+    slug: 'armin-only-awake-rotterdam-2027-new-album',
+    date: '2026-12-08',
+    readTime: 3,
+    tags: ['armin-van-buuren', 'asot', 'rotterdam', 'album'],
+    en: {
+      title: 'Armin Only: AWAKE — Armin van Buuren’s First Solo Show in a Decade, With a 36-Track Album',
+      description: 'Armin van Buuren brings back Armin Only on 26 February 2027 at Rotterdam Ahoy, alongside his new 36-track album AWAKE. Dates, tickets and what is still unconfirmed.',
+      excerpt: 'Armin Only returns on 26 February 2027 in Rotterdam, with the new album AWAKE out the same day.',
+      content: [
+        {
+          heading: 'The short version',
+          body: `<p><a href="/artists/armin-van-buuren">Armin van Buuren</a> is reviving <b>Armin Only</b>, his solo show concept, for the first time in about a decade. <b>Armin Only: AWAKE</b> premieres on <b>Friday 26 February 2027 at Rotterdam Ahoy</b>, as the headline performance on the opening night of <a href="/events/a-state-of-trance-festival">A State of Trance</a> Rotterdam (<a href="https://djmag.com/news/armin-van-buuren-teases-first-armin-only-world-tour-ten-years" target="_blank" rel="noopener">DJ Mag</a>). It is the venue where the original Armin Only shows took place in 2005 and 2006; the last edition was in 2017 (<a href="https://edmhousenetwork.com/armin-van-buuren-announces-armin-only-world-tour-awake-album/" target="_blank" rel="noopener">EDM House Network</a>). The show is reported to run about five hours (<a href="https://edmhousenetwork.com/armin-van-buuren-announces-armin-only-world-tour-awake-album/" target="_blank" rel="noopener">EDM House Network</a>).</p>`,
+        },
+        {
+          heading: 'The AWAKE album',
+          body: `<p>The show is built around a new album. <i>AWAKE</i> is a two-sided release with 36 tracks, and it comes out on the same day as the premiere, 26 February 2027 (<a href="https://edmhousenetwork.com/armin-van-buuren-announces-armin-only-world-tour-awake-album/" target="_blank" rel="noopener">EDM House Network</a>). According to <a href="https://djmag.com/news/armin-van-buuren-teases-first-armin-only-world-tour-ten-years" target="_blank" rel="noopener">DJ Mag</a>, the album forms the musical framework for the show and the tour that follows.</p>`,
+        },
+        {
+          heading: 'Tickets and what is still unconfirmed',
+          body: `<p>Anyone with a Friday or weekend ticket for ASOT Rotterdam gets access to the premiere (<a href="https://djmag.com/news/armin-van-buuren-teases-first-armin-only-world-tour-ten-years" target="_blank" rel="noopener">DJ Mag</a>). <a href="https://edmhousenetwork.com/armin-van-buuren-announces-armin-only-world-tour-awake-album/" target="_blank" rel="noopener">EDM House Network</a> reported that very few of those tickets remained, that registration on arminonly.com closed on Thursday 26 November, and that general sales opened that day at 17:00 CET, subject to availability. Check the official sites for what is left. No other tour dates have been announced; Armin says more are coming “in the coming months” (<a href="https://djmag.com/news/armin-van-buuren-teases-first-armin-only-world-tour-ten-years" target="_blank" rel="noopener">DJ Mag</a>). No individual guests are named either, only “special live appearances from artists featured on his music” (<a href="https://edmhousenetwork.com/armin-van-buuren-announces-armin-only-world-tour-awake-album/" target="_blank" rel="noopener">EDM House Network</a>).</p>`,
+        },
+        {
+          heading: 'Planning your weekend',
+          body: `<p>The first-wave lineup, announced in September, already listed a five-hour Armin set for that Friday. The sources I checked do not say whether that set and the Armin Only show are the same thing, so wait for the organisers’ running order before planning around either. For the day-by-day lineup and the ticket options, see our <a href="/blog/asot-rotterdam-2027-guide">ASOT Rotterdam 2027 guide</a>.</p>`,
+        },
+      ],
+    },
+    ja: {
+      title: 'Armin Only: AWAKE：Armin van Buurenが約10年ぶりのソロショーと全36曲の新作を発表',
+      description: 'Armin van Buurenが2027年2月26日にRotterdam AhoyでArmin Onlyを復活。全36曲の新作『AWAKE』も同日リリース。日程、チケット、未確認の点。',
+      excerpt: '2027年2月26日にRotterdamでArmin Onlyが復活。新作『AWAKE』も同日リリース。',
+      content: [
+        {
+          heading: '要点',
+          body: `<p><a href="/artists/armin-van-buuren">Armin van Buuren</a>が、約10年ぶりに自身のソロショー<b>Armin Only</b>を復活させます。<b>Armin Only: AWAKE</b>は<b>2027年2月26日（金）、Rotterdam Ahoy</b>で初演され、<a href="/events/a-state-of-trance-festival">A State of Trance</a> Rotterdam初日のヘッドライナー公演になります（<a href="https://djmag.com/news/armin-van-buuren-teases-first-armin-only-world-tour-ten-years" target="_blank" rel="noopener">DJ Mag</a>）。同会場は2005年と2006年に最初のArmin Onlyが開かれた場所で、前回の開催は2017年でした（<a href="https://edmhousenetwork.com/armin-van-buuren-announces-armin-only-world-tour-awake-album/" target="_blank" rel="noopener">EDM House Network</a>）。公演時間は約5時間と報じられています（<a href="https://edmhousenetwork.com/armin-van-buuren-announces-armin-only-world-tour-awake-album/" target="_blank" rel="noopener">EDM House Network</a>）。</p>`,
+        },
+        {
+          heading: '新アルバム『AWAKE』',
+          body: `<p>ショーは新作アルバムを軸に組まれます。<i>AWAKE</i>は2枚組（two-sided）で全36曲、初演と同じ2027年2月26日にリリースされます（<a href="https://edmhousenetwork.com/armin-van-buuren-announces-armin-only-world-tour-awake-album/" target="_blank" rel="noopener">EDM House Network</a>）。<a href="https://djmag.com/news/armin-van-buuren-teases-first-armin-only-world-tour-ten-years" target="_blank" rel="noopener">DJ Mag</a>によると、アルバムはショーとその後のツアーの音楽的な土台になります。</p>`,
+        },
+        {
+          heading: 'チケットと、まだ分かっていないこと',
+          body: `<p>ASOT Rotterdamの金曜券または週末券があれば、初演に入場できます（<a href="https://djmag.com/news/armin-van-buuren-teases-first-armin-only-world-tour-ten-years" target="_blank" rel="noopener">DJ Mag</a>）。<a href="https://edmhousenetwork.com/armin-van-buuren-announces-armin-only-world-tour-awake-album/" target="_blank" rel="noopener">EDM House Network</a>は、これらのチケットの残りがごくわずかであること、arminonly.comの事前登録が11月26日（木）に締め切られたこと、一般販売が同日17:00（CET）に始まったことを伝えています（在庫次第）。現在の残数は公式サイトでご確認ください。ほかのツアー日程は未発表で、Arminは「今後数か月のうちに」追加を発表すると述べています（<a href="https://djmag.com/news/armin-van-buuren-teases-first-armin-only-world-tour-ten-years" target="_blank" rel="noopener">DJ Mag</a>）。ゲストの名前も出ておらず、「彼の楽曲に参加したアーティストによる特別なライブ出演」があるとだけ伝えられています（<a href="https://edmhousenetwork.com/armin-van-buuren-announces-armin-only-world-tour-awake-album/" target="_blank" rel="noopener">EDM House Network</a>）。</p>`,
+        },
+        {
+          heading: '週末の計画を立てるなら',
+          body: `<p>9月に発表された第1弾ラインナップには、この金曜日のArminの5時間セットがすでに載っていました。そのセットとArmin Onlyが同じものかどうかは、私が確認した情報源には書かれていません。運営の進行表が出るまで、どちらも前提にした予定は組まないでください。曜日別のラインナップとチケットの種類は、<a href="/blog/asot-rotterdam-2027-guide">ASOT Rotterdam 2027ガイド</a>をご覧ください。</p>`,
+        },
+      ],
+    },
+  }
 ];
