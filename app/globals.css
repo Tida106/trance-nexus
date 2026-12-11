@@ -538,8 +538,8 @@ body:has(#radio-page)::before,body:has(#radio-page)::after{background:none!impor
 #radio-page button[class*="accent-peach"]{color:#5B2FD6!important}
 #radio-page div[class*="rounded-xl"][class*="border"]{background-color:#0A1738!important}
 
-/* About page: light aqua waves */
-html:has(#about-page){background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='200'%3E%3Cg fill='none' stroke='%2300A89A' stroke-opacity='.15' stroke-width='2'%3E%3Cpath d='M0 40Q100 10 200 40T400 40'/%3E%3Cpath d='M0 68Q100 38 200 68T400 68'/%3E%3Cpath d='M0 96Q100 66 200 96T400 96'/%3E%3Cpath d='M0 124Q100 94 200 124T400 124'/%3E%3Cpath d='M0 152Q100 122 200 152T400 152'/%3E%3Cpath d='M0 180Q100 150 200 180T400 180'/%3E%3C/g%3E%3C/svg%3E") bottom left/400px 200px repeat-x fixed,radial-gradient(800px 420px at 90% 0%,rgba(0,230,210,.35),transparent 65%),linear-gradient(180deg,#EAFFFB,#C9F4EE)!important}
+/* About page: light aqua */
+html:has(#about-page){background:radial-gradient(800px 420px at 90% 0%,rgba(0,230,210,.35),transparent 65%),linear-gradient(180deg,#EAFFFB,#C9F4EE)!important}
 body:has(#about-page)::before,body:has(#about-page)::after{background:none!important}
 #about-page h1{background:linear-gradient(180deg,#007A6E,#00C4B0)!important;-webkit-background-clip:text!important;background-clip:text!important;-webkit-text-fill-color:transparent!important;color:transparent!important;filter:drop-shadow(0 2px 0 #fff)}
 #about-page h2{color:#0B7A75!important}
