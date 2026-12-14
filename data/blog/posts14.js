@@ -2188,6 +2188,10 @@ export const posts14 = [
       excerpt: 'Tomorrowland Thailand, 11–13 December: where to find the trance acts, and what is still unconfirmed.',
       content: [
         {
+          heading: 'Update: opening day',
+          body: `<p>Tomorrowland Thailand opened on 11 December with more than 50,000 people at Wisdom Valley (<a href="https://weraveyou.com/2026/12/tomorrowland-thailand-day-one-martin-garrix/" target="_blank" rel="noopener">We Rave You</a>). On the Crystal Garden by Anker stage, Eli &amp; Fur and Yotto played back-to-back, followed by Cosmic Gate and Aly &amp; Fila. Ferry Corsten and Marsh then played back-to-back before Corsten closed the night (<a href="https://edmlife.com/tomorrowland-thailand-makes-its-historic-asian-debut-with-martin-garrix-closing-the-first-mainstage-night/" target="_blank" rel="noopener">EDMLIFE</a>). Martin Garrix closed the Mainstage. I could only find reports of day one so far, so I have nothing yet on Saturday or Sunday.</p>`,
+        },
+        {
           heading: 'The short version',
           body: `<p><a href="/events/tomorrowland-thailand">Tomorrowland Thailand</a> is the first full-scale Tomorrowland festival in Asia. It runs <b>11–13 December 2026 at Wisdom Valley near Pattaya</b> (<a href="https://www.nationthailand.com/news/tourism/40060874" target="_blank" rel="noopener">The Nation Thailand</a>), with more than 50,000 people expected each day (<a href="https://www.timeout.com/bangkok/news/confirmed-tomorrowland-thailand-officially-debuts-on-december-11-13-010626" target="_blank" rel="noopener">Time Out Bangkok</a>) across seven stages (<a href="https://routenote.com/radar/?p=5936" target="_blank" rel="noopener">RouteNote</a>). The three trance names on the bill are <a href="/artists/ferry-corsten">Ferry Corsten</a>, <a href="/artists/cosmic-gate">Cosmic Gate</a> and <a href="/artists/aly-and-fila">Aly &amp; Fila</a> (<a href="https://edm.com/events/tomorrowland-thailand-lineup-2026/" target="_blank" rel="noopener">EDM.com</a>). All three play on the same day, <b>Friday 11 December</b>.</p>`,
         },
@@ -2210,6 +2214,10 @@ export const posts14 = [
       description: 'Tomorrowland Thailandは2026年12月11〜13日にパタヤ近郊で開催。Ferry Corsten、Cosmic Gate、Aly & Filaは12月11日（金）のCrystal Gardenステージに出演します。',
       excerpt: 'Tomorrowland Thailand（12月11〜13日）のトランス勢の出演日と、まだ確認できていない点。',
       content: [
+        {
+          heading: '更新：初日の様子',
+          body: `<p>Tomorrowland Thailandは12月11日、Wisdom Valleyに5万人以上を集めて開幕しました（<a href="https://weraveyou.com/2026/12/tomorrowland-thailand-day-one-martin-garrix/" target="_blank" rel="noopener">We Rave You</a>）。Crystal Garden by Anker ステージでは、Eli &amp; FurとYottoのb2bに続いてCosmic GateとAly &amp; Filaが登場。そのあとFerry CorstenとMarshがb2bで演奏し、最後はCorstenが締めくくりました（<a href="https://edmlife.com/tomorrowland-thailand-makes-its-historic-asian-debut-with-martin-garrix-closing-the-first-mainstage-night/" target="_blank" rel="noopener">EDMLIFE</a>）。Mainstageのトリはマーティン・ギャリックスです。確認できたのは今のところ初日の報道だけで、土曜・日曜の様子はまだ分かっていません。</p>`,
+        },
         {
           heading: '要点',
           body: `<p><a href="/events/tomorrowland-thailand">Tomorrowland Thailand</a>は、アジア初の本格的なTomorrowlandです。<b>2026年12月11〜13日、パタヤ近郊のWisdom Valley</b>で開催されます（<a href="https://www.nationthailand.com/news/tourism/40060874" target="_blank" rel="noopener">The Nation Thailand</a>）。1日5万人以上の来場が見込まれ（<a href="https://www.timeout.com/bangkok/news/confirmed-tomorrowland-thailand-officially-debuts-on-december-11-13-010626" target="_blank" rel="noopener">Time Out Bangkok</a>）、ステージは7つです（<a href="https://routenote.com/radar/?p=5936" target="_blank" rel="noopener">RouteNote</a>）。ラインナップのトランス勢は<a href="/artists/ferry-corsten">Ferry Corsten</a>、<a href="/artists/cosmic-gate">Cosmic Gate</a>、<a href="/artists/aly-and-fila">Aly &amp; Fila</a>の3組です（<a href="https://edm.com/events/tomorrowland-thailand-lineup-2026/" target="_blank" rel="noopener">EDM.com</a>）。3組とも<b>12月11日（金）</b>の同じ日に出演します。</p>`,
