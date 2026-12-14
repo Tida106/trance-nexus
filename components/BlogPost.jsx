@@ -47,6 +47,18 @@ function ArticleCard({ post, isJA }) {
   );
 }
 
+const GUIDE_TAGS = ['guide', 'what-is', 'analysis', 'tutorial', 'production', 'subgenres'];
+const CULTURE_TAGS = ['culture', 'history', 'classics', 'artists', 'all-time-best'];
+const NEWS_TAGS = ['events', 'festival', 'asot', 'dreamstate', 'rotterdam', 'tomorrowland'];
+
+// Page colour theme by article type (news is the default)
+function themeForTags(tags = []) {
+  if (tags.some(x => NEWS_TAGS.includes(x))) return 'news';
+  if (tags.some(x => GUIDE_TAGS.includes(x))) return 'guide';
+  if (tags.some(x => CULTURE_TAGS.includes(x))) return 'culture';
+  return 'news';
+}
+
 export default function BlogPost({ post, prevPost, nextPost, related }) {
   const { language } = useTranslation();
   const isJA = language === 'ja';
@@ -61,7 +73,7 @@ export default function BlogPost({ post, prevPost, nextPost, related }) {
   return (
     <>
       <Navigation />
-      <main id="blog-post" className="relative z-10 min-h-screen pt-[84px] pb-20 px-12">
+      <main id="blog-post" data-theme={themeForTags(post.tags)} className="relative z-10 min-h-screen pt-[84px] pb-20 px-12">
         <div className="max-w-3xl lg:max-w-5xl mx-auto">
 
           {/* Breadcrumb */}
