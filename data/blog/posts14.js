@@ -1872,43 +1872,51 @@ export const posts14 = [
   {
     slug: 'asot-year-mix-2026-december-11',
     date: '2026-11-19',
-    readTime: 2,
+    readTime: 3,
     tags: ['armin-van-buuren', 'asot', 'releases'],
     en: {
-      title: 'A State of Trance Year Mix 2026: 120 Tracks in 120 Minutes Arrives December 11',
-      description: 'Armin van Buuren’s A State of Trance Year Mix 2026 arrives on 11 December with 120 tracks in two hours and an intro voiced by Pete Tong. Here is what we know.',
-      excerpt: 'Armin van Buuren’s A State of Trance Year Mix 2026 lands on 11 December: 120 tracks in two hours, opened by a Pete Tong intro.',
+      title: 'A State of Trance Year Mix 2026 Is Out: 120 Tracks and the Full Artist List',
+      description: 'Armin van Buuren’s A State of Trance Year Mix 2026 is out: 120 tracks in about two hours, the 23rd edition, with a Pete Tong intro. Who is on it and what Armin included.',
+      excerpt: 'The A State of Trance Year Mix 2026 is out: 120 tracks, the 23rd edition, opened by a Pete Tong intro.',
       content: [
         {
-          heading: 'What to expect',
-          body: `<p>Armin van Buuren has confirmed <strong>A State of Trance Year Mix 2026</strong> for <strong>11 December 2026</strong>. According to <a href="https://tranceattack.net/asot-year-mix-2026/" target="_blank" rel="noopener">Trance Attack</a>, it packs <strong>120 tracks into 120 minutes</strong>, looks back over Armin’s 2026 using listener Tune of the Year votes and his own favourites, and is the 23rd edition of the series, closing ASOT’s 25th anniversary year.</p>`,
+          heading: 'Out now',
+          body: `<p><a href="/artists/armin-van-buuren">Armin van Buuren</a> released <strong>A State of Trance Year Mix 2026</strong> on 11 December. According to <a href="https://djmag.com/news/armin-van-buuren-releases-120-track-state-of-trance-year-mix-2026" target="_blank" rel="noopener">DJ Mag</a>, it is the 23rd edition of his annual year-end mix, with <strong>120 tracks in about two hours</strong>, and it was made for episode 1310 of A State of Trance. It closes a year of 25th-anniversary events that, per DJ Mag, included the anniversary mix album, the Rotterdam festival and shows in Hong Kong and Vietnam.</p>`,
         },
         {
           heading: 'The Pete Tong intro',
-          body: `<p>The mix opens with an intro voiced by Pete Tong. If you were at Drumsheds, you may remember it: Armin opened his London set with the same intro, as covered in our <a href="/blog/asot-london-drumsheds-2026-recap">ASOT London recap</a>.</p>`,
+          body: `<p>The mix opens with a spoken-word piece voiced by Pete Tong, “Twenty-five years ago. It started with a feeling,” made for the anniversary (<a href="https://djmag.com/news/armin-van-buuren-releases-120-track-state-of-trance-year-mix-2026" target="_blank" rel="noopener">DJ Mag</a>). If you were at Drumsheds, you may remember it: Armin opened his London set with the same intro, as covered in our <a href="/blog/asot-london-drumsheds-2026-recap">ASOT London recap</a>.</p>`,
         },
         {
-          heading: 'Artists announced so far',
-          body: `<p>The first names confirmed are Above &amp; Beyond, Adam Beyer, Ferry Corsten, Paul van Dyk and Hannah Laing. The full tracklist has not been published yet, so we will not guess at the rest. It is a good one to save for a long listen once it is out, since a year of trance in two hours rewards starting from the first track.</p>`,
+          heading: 'Who is on it',
+          body: `<p><a href="https://djmag.com/news/armin-van-buuren-releases-120-track-state-of-trance-year-mix-2026" target="_blank" rel="noopener">DJ Mag</a> lists Above &amp; Beyond, Adam Beyer, Joris Voorn, Ferry Corsten, Paul van Dyk, Giuseppe Ottaviani, Hannah Laing, Layton Giordani, Grum, Argy and Funk Tribu among the featured artists. Armin’s own tracks include “Always You” with Richard Durand and Dicosis, and his Rising Star remix of “Everlasting” with SACHA. The article does not publish a full tracklist, so we will not guess at the other 100-odd tracks.</p>`,
+        },
+        {
+          heading: 'What comes next',
+          body: `<p>Armin says the mix is the best way to close the 25-year celebrations and looks ahead to the next chapter, AWAKE (<a href="https://djmag.com/news/armin-van-buuren-releases-120-track-state-of-trance-year-mix-2026" target="_blank" rel="noopener">DJ Mag</a>). That chapter starts on 26 February 2027 in Rotterdam: see our <a href="/blog/armin-only-awake-rotterdam-2027-new-album">Armin Only: AWAKE article</a>.</p>`,
         },
       ],
     },
     ja: {
-      title: 'A State of Trance Year Mix 2026：120分に120曲、12月11日リリース',
-      description: 'Armin van BuurenのA State of Trance Year Mix 2026は12月11日リリース。2時間に120曲を収録し、Pete Tongの声のイントロで始まります。現時点でわかっている情報をまとめました。',
-      excerpt: 'Armin van BuurenのA State of Trance Year Mix 2026が12月11日に登場。2時間に120曲、Pete Tongのイントロで幕を開けます。',
+      title: 'A State of Trance Year Mix 2026が公開：120曲と参加アーティスト一覧',
+      description: 'Armin van BuurenのA State of Trance Year Mix 2026が公開。約2時間に120曲を収録した23作目で、Pete Tongのイントロで始まります。参加アーティストとArmin自身の曲を紹介。',
+      excerpt: 'A State of Trance Year Mix 2026が公開。120曲、シリーズ23作目、Pete Tongのイントロで幕を開けます。',
       content: [
         {
-          heading: '内容について',
-          body: `<p>Armin van Buurenが<strong>A State of Trance Year Mix 2026</strong>を<strong>2026年12月11日</strong>にリリースすると発表しました。<a href="https://tranceattack.net/asot-year-mix-2026/" target="_blank" rel="noopener">Trance Attack</a>によると、<strong>120分に120曲</strong>を収録し、リスナー投票のTune of the Yearと本人のお気に入りを軸にArminの2026年を振り返る内容です。シリーズ23作目で、ASOT 25周年の締めくくりになります。</p>`,
+          heading: '公開されました',
+          body: `<p><a href="/artists/armin-van-buuren">Armin van Buuren</a>が12月11日に<strong>A State of Trance Year Mix 2026</strong>を公開しました。<a href="https://djmag.com/news/armin-van-buuren-releases-120-track-state-of-trance-year-mix-2026" target="_blank" rel="noopener">DJ Mag</a>によると、毎年恒例の年間ミックスの23作目で、<strong>約2時間に120曲</strong>を収録しています。A State of Trance第1310回のために作られたミックスです。DJ Magによれば、アニバーサリーのミックスアルバム、Rotterdamのフェス、香港とベトナムでの公演など、25周年イヤーの締めくくりにあたります。</p>`,
         },
         {
           heading: 'Pete Tongのイントロ',
-          body: `<p>ミックスはPete Tongの声によるイントロで始まります。Drumshedsにいた方は覚えているかもしれません。Arminはロンドンのセットをこのイントロでスタートしています。詳しくは<a href="/blog/asot-london-drumsheds-2026-recap">ASOT Londonレポート</a>をご覧ください。</p>`,
+          body: `<p>ミックスは、Pete Tongの声による朗読「Twenty-five years ago. It started with a feeling」で始まります。周年のために作られたものです（<a href="https://djmag.com/news/armin-van-buuren-releases-120-track-state-of-trance-year-mix-2026" target="_blank" rel="noopener">DJ Mag</a>）。Drumshedsにいた方は覚えているかもしれません。Arminはロンドンのセットをこのイントロでスタートしています。詳しくは<a href="/blog/asot-london-drumsheds-2026-recap">ASOT Londonレポート</a>をご覧ください。</p>`,
         },
         {
-          heading: '発表済みのアーティスト',
-          body: `<p>現時点で発表されているのは、Above &amp; Beyond、Adam Beyer、Ferry Corsten、Paul van Dyk、Hannah Laingです。トラックリストはまだ公開されていないため、それ以上は推測しません。2時間で1年分のトランスを聴けるミックスなので、公開されたら最初の1曲目からじっくり聴くのがおすすめです。</p>`,
+          heading: '参加アーティスト',
+          body: `<p><a href="https://djmag.com/news/armin-van-buuren-releases-120-track-state-of-trance-year-mix-2026" target="_blank" rel="noopener">DJ Mag</a>が挙げている参加アーティストは、Above &amp; Beyond、Adam Beyer、Joris Voorn、Ferry Corsten、Paul van Dyk、Giuseppe Ottaviani、Hannah Laing、Layton Giordani、Grum、Argy、Funk Tribuです。Arminの自作では、Richard DurandとDicosisとの「Always You」、SACHAとの「Everlasting」のRising Starリミックスが入っています。記事に完全なトラックリストはなく、残りの約100曲は推測しません。</p>`,
+        },
+        {
+          heading: 'この先の予定',
+          body: `<p>Arminは、このミックスが25周年の祝祭を締めくくる最良の方法だとし、次の章であるAWAKEを楽しみにしていると語っています（<a href="https://djmag.com/news/armin-van-buuren-releases-120-track-state-of-trance-year-mix-2026" target="_blank" rel="noopener">DJ Mag</a>）。その幕開けは2027年2月26日のRotterdamです。詳しくは<a href="/blog/armin-only-awake-rotterdam-2027-new-album">Armin Only: AWAKE の記事</a>をご覧ください。</p>`,
         },
       ],
     },
