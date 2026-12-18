@@ -583,7 +583,6 @@ html:has(#blog-post[data-theme="culture"]){background:radial-gradient(900px 420p
 #radio-now .rn-dj{color:#4C6F6D}
 
 /* Fresh Episodes: 3D buttons/text + watery caustics background (colour unchanged) */
-#radio-now{background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22900%22%20height%3D%22420%22%3E%3Cfilter%20id%3D%22f%22%20x%3D%220%22%20y%3D%220%22%20width%3D%22100%25%22%20height%3D%22100%25%22%3E%3CfeTurbulence%20type%3D%22fractalNoise%22%20baseFrequency%3D%220.009%200.022%22%20numOctaves%3D%222%22%20seed%3D%227%22%20stitchTiles%3D%22stitch%22%20result%3D%22n%22/%3E%3CfeColorMatrix%20in%3D%22n%22%20type%3D%22matrix%22%20values%3D%220%200%200%200%200.0%20%200%200%200%200%200.66%20%200%200%200%200%200.62%20%200%200%200%20-5.2%202.45%22/%3E%3C/filter%3E%3Crect%20width%3D%22900%22%20height%3D%22420%22%20filter%3D%22url%28%23f%29%22%20opacity%3D%22.26%22/%3E%3C/svg%3E") 0 0/900px 420px repeat,radial-gradient(700px 260px at 80% 0%,rgba(255,255,255,.7),transparent 70%),linear-gradient(180deg,#E8FFFB,#C9F4EE)!important}
 #radio-now h2{text-shadow:0 1px 0 #6FCFC7,0 2px 0 #4DB8AF,0 3px 0 #2D9A92,0 6px 8px rgba(0,100,95,.28)!important}
 #radio-now .rn-card{background:linear-gradient(180deg,#FFFFFF,#E2FAF6)!important;border:1px solid #fff!important;box-shadow:0 6px 0 #8FD6CE,0 14px 22px rgba(0,120,115,.28),inset 0 2px 0 #fff!important;transition:transform .15s,box-shadow .15s}
 #radio-now .rn-card:hover{transform:translateY(-3px)!important;box-shadow:0 9px 0 #8FD6CE,0 18px 28px rgba(0,120,115,.35),inset 0 2px 0 #fff!important}
@@ -599,3 +598,15 @@ html:has(#blog-post[data-theme="culture"]){background:radial-gradient(900px 420p
 @keyframes ndBlink{0%,100%{opacity:.12}50%{opacity:1}}
 @keyframes ndHue{to{filter:hue-rotate(360deg)}}
 @media (prefers-reduced-motion:reduce){#neon-dots,#neon-dots i{animation:none}#neon-dots i{opacity:.45}}
+
+/* Fresh Episodes: flowing water (two texture layers drifting + swaying; transform/translate/scale only = GPU-composited) */
+#radio-now{position:relative;overflow:hidden;background:radial-gradient(700px 260px at 80% 0%,rgba(255,255,255,.7),transparent 70%),linear-gradient(180deg,#E8FFFB,#C9F4EE)!important}
+#radio-now::before,#radio-now::after{content:"";position:absolute;top:-40px;bottom:-40px;left:0;width:calc(100% + 900px);pointer-events:none;will-change:transform}
+#radio-now::before{background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22900%22%20height%3D%22420%22%3E%3Cfilter%20id%3D%22f%22%20x%3D%220%22%20y%3D%220%22%20width%3D%22100%25%22%20height%3D%22100%25%22%3E%3CfeTurbulence%20type%3D%22fractalNoise%22%20baseFrequency%3D%220.009%200.022%22%20numOctaves%3D%222%22%20seed%3D%227%22%20stitchTiles%3D%22stitch%22%20result%3D%22n%22/%3E%3CfeColorMatrix%20in%3D%22n%22%20type%3D%22matrix%22%20values%3D%220%200%200%200%200.0%20%200%200%200%200%200.66%20%200%200%200%200%200.62%20%200%200%200%20-5.2%202.45%22/%3E%3C/filter%3E%3Crect%20width%3D%22900%22%20height%3D%22420%22%20filter%3D%22url%28%23f%29%22%20opacity%3D%22.16%22/%3E%3C/svg%3E") 0 0/900px 420px repeat;animation:rnA 24s linear infinite,swayA 7s ease-in-out infinite alternate}
+#radio-now::after{background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22900%22%20height%3D%22420%22%3E%3Cfilter%20id%3D%22f%22%20x%3D%220%22%20y%3D%220%22%20width%3D%22100%25%22%20height%3D%22100%25%22%3E%3CfeTurbulence%20type%3D%22fractalNoise%22%20baseFrequency%3D%220.009%200.022%22%20numOctaves%3D%222%22%20seed%3D%2219%22%20stitchTiles%3D%22stitch%22%20result%3D%22n%22/%3E%3CfeColorMatrix%20in%3D%22n%22%20type%3D%22matrix%22%20values%3D%220%200%200%200%200.0%20%200%200%200%200%200.66%20%200%200%200%200%200.62%20%200%200%200%20-5.2%202.45%22/%3E%3C/filter%3E%3Crect%20width%3D%22900%22%20height%3D%22420%22%20filter%3D%22url%28%23f%29%22%20opacity%3D%22.12%22/%3E%3C/svg%3E") 0 0/900px 420px repeat;animation:rnB 36s linear infinite,swayB 10s ease-in-out infinite alternate;transform:translateX(-900px)}
+@keyframes rnA{to{transform:translateX(-900px)}}
+@keyframes rnB{from{transform:translateX(-900px)}to{transform:translateX(0)}}
+@keyframes swayA{from{translate:0 -22px;scale:1}to{translate:0 22px;scale:1.08}}
+@keyframes swayB{from{translate:0 26px;scale:1.1}to{translate:0 -26px;scale:1}}
+#radio-now>div{position:relative;z-index:1}
+@media (prefers-reduced-motion:reduce){#radio-now::before,#radio-now::after{animation:none}}
