@@ -161,7 +161,7 @@ export default function Home() {
           ───────────────────────────────────────────────────────── */}
       <section
         id="top"
-        className="relative z-10 min-h-screen flex flex-col items-center justify-center text-center overflow-hidden pt-[84px] pb-28"
+        className="relative z-10 min-h-screen flex flex-col items-center justify-center text-center overflow-hidden pt-24 pb-16"
       >
         <HeroStage />
 
@@ -170,17 +170,17 @@ export default function Home() {
             {t('home.tagline')}
           </div>
 
-          <h1 className="font-bebas text-5xl md:text-7xl lg:text-8xl mb-1 animate-in fade-in slide-in-from-bottom-10 duration-700 delay-100">
+          <h1 className="font-bebas text-5xl md:text-7xl lg:text-8xl mb-3 animate-in fade-in slide-in-from-bottom-10 duration-700 delay-100">
             {/* Holographic wordmark — see .holo-title in app/globals.css. */}
             <span className="holo-title" data-text="TRANCE NEXUS">TRANCE NEXUS</span>
           </h1>
-          <h2 className="font-bebas text-2xl md:text-3xl tracking-[0.25em] mb-2 animate-in fade-in slide-in-from-bottom-10 duration-700 delay-150">
+          <h2 className="font-bebas text-2xl md:text-3xl tracking-[0.25em] mb-3 animate-in fade-in slide-in-from-bottom-10 duration-700 delay-150">
             <span className="gold-metallic">{t('home.subtitle')}</span>
           </h2>
 
-          <div className="w-20 h-1 bg-gradient-to-r from-transparent via-accent-orange to-transparent mx-auto my-6" />
+          <div className="w-20 h-1 bg-gradient-to-r from-transparent via-accent-orange to-transparent mx-auto my-7" />
 
-          <p className="text-lg md:text-xl tracking-wide text-white max-w-2xl mx-auto mb-10 animate-in fade-in slide-in-from-bottom-10 duration-700 delay-200">
+          <p className="text-lg md:text-xl leading-[1.65] tracking-wide text-white max-w-2xl mx-auto mb-10 animate-in fade-in slide-in-from-bottom-10 duration-700 delay-200">
             {t('home.description')}
           </p>
 
