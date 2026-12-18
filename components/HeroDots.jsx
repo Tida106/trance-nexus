@@ -17,7 +17,7 @@ const rand = mulberry32(5);
 const pick = (arr) => arr[Math.floor(rand() * arr.length)];
 const range = (a, b) => a + rand() * (b - a);
 
-const DOTS = Array.from({ length: 64 }, (_, i) => {
+const DOTS = Array.from({ length: 130 }, (_, i) => {
   const side = pick(['L', 'R', 'L', 'R', 'C', 'C']);
   const x = side === 'L' ? range(1, 28) : side === 'R' ? range(72, 99) : range(28, 72);
   return {
