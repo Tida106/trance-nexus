@@ -581,3 +581,14 @@ html:has(#blog-post[data-theme="culture"]){background:radial-gradient(900px 420p
 #radio-now .rn-when{color:#00A99D}
 #radio-now .rn-name{color:#0B3B3A}
 #radio-now .rn-dj{color:#4C6F6D}
+
+/* Fresh Episodes: 3D buttons/text + watery caustics background (colour unchanged) */
+#radio-now{background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22900%22%20height%3D%22420%22%3E%3Cfilter%20id%3D%22f%22%20x%3D%220%22%20y%3D%220%22%20width%3D%22100%25%22%20height%3D%22100%25%22%3E%3CfeTurbulence%20type%3D%22fractalNoise%22%20baseFrequency%3D%220.009%200.022%22%20numOctaves%3D%222%22%20seed%3D%227%22%20stitchTiles%3D%22stitch%22%20result%3D%22n%22/%3E%3CfeColorMatrix%20in%3D%22n%22%20type%3D%22matrix%22%20values%3D%220%200%200%200%200.0%20%200%200%200%200%200.66%20%200%200%200%200%200.62%20%200%200%200%20-5.2%202.45%22/%3E%3C/filter%3E%3Crect%20width%3D%22900%22%20height%3D%22420%22%20filter%3D%22url%28%23f%29%22%20opacity%3D%22.26%22/%3E%3C/svg%3E") 0 0/900px 420px repeat,radial-gradient(700px 260px at 80% 0%,rgba(255,255,255,.7),transparent 70%),linear-gradient(180deg,#E8FFFB,#C9F4EE)!important}
+#radio-now h2{text-shadow:0 1px 0 #6FCFC7,0 2px 0 #4DB8AF,0 3px 0 #2D9A92,0 6px 8px rgba(0,100,95,.28)!important}
+#radio-now .rn-card{background:linear-gradient(180deg,#FFFFFF,#E2FAF6)!important;border:1px solid #fff!important;box-shadow:0 6px 0 #8FD6CE,0 14px 22px rgba(0,120,115,.28),inset 0 2px 0 #fff!important;transition:transform .15s,box-shadow .15s}
+#radio-now .rn-card:hover{transform:translateY(-3px)!important;box-shadow:0 9px 0 #8FD6CE,0 18px 28px rgba(0,120,115,.35),inset 0 2px 0 #fff!important}
+#radio-now .rn-card:active{transform:translateY(3px)!important;box-shadow:0 2px 0 #8FD6CE,0 4px 8px rgba(0,120,115,.25),inset 0 2px 0 #fff!important}
+#radio-now .rn-play{background:linear-gradient(180deg,#6FE8DB,#00A99D 55%,#008A80)!important;box-shadow:0 4px 0 #006B63,0 8px 12px rgba(0,100,95,.4),inset 0 2px 0 rgba(255,255,255,.75),inset 0 -3px 5px rgba(0,0,0,.18)!important;text-shadow:0 2px 2px rgba(0,60,55,.5)}
+#radio-now .rn-name{text-shadow:0 1px 0 #fff,0 2px 0 rgba(0,169,157,.35),0 5px 6px rgba(0,100,95,.28)!important}
+#radio-now .rn-when{text-shadow:0 1px 0 #fff}
+#radio-now .rn-all{background:linear-gradient(180deg,#fff,#D8F6F2)!important;border:1px solid #fff;border-radius:999px;padding:6px 20px;box-shadow:0 4px 0 #8FD6CE,0 8px 14px rgba(0,120,115,.25)!important;text-shadow:0 1px 0 #fff}
