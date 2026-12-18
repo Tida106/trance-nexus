@@ -161,26 +161,26 @@ export default function Home() {
           ───────────────────────────────────────────────────────── */}
       <section
         id="top"
-        className="relative z-10 min-h-screen flex flex-col items-center justify-center text-center overflow-hidden pt-24 pb-16"
+        className="relative z-10 min-h-screen flex flex-col items-center justify-center text-center overflow-hidden pt-[6.5rem] pb-16"
       >
         <HeroStage />
 
         <div className="relative z-10 px-6 md:px-10 w-full">
-          <div className="font-bebas text-sm tracking-widest text-accent-peach mb-6 animate-in fade-in duration-700">
+          <div className="font-bebas text-sm tracking-widest text-accent-peach mb-9 animate-in fade-in duration-700">
             {t('home.tagline')}
           </div>
 
-          <h1 className="font-bebas text-5xl md:text-7xl lg:text-8xl mb-3 animate-in fade-in slide-in-from-bottom-10 duration-700 delay-100">
+          <h1 className="font-bebas text-5xl md:text-7xl lg:text-8xl mb-6 animate-in fade-in slide-in-from-bottom-10 duration-700 delay-100">
             {/* Holographic wordmark — see .holo-title in app/globals.css. */}
             <span className="holo-title" data-text="TRANCE NEXUS">TRANCE NEXUS</span>
           </h1>
-          <h2 className="font-bebas text-2xl md:text-3xl tracking-[0.25em] mb-3 animate-in fade-in slide-in-from-bottom-10 duration-700 delay-150">
+          <h2 className="font-bebas text-2xl md:text-3xl tracking-[0.25em] mb-6 animate-in fade-in slide-in-from-bottom-10 duration-700 delay-150">
             <span className="gold-metallic">{t('home.subtitle')}</span>
           </h2>
 
-          <div className="w-20 h-1 bg-gradient-to-r from-transparent via-accent-orange to-transparent mx-auto my-7" />
+          <div className="w-20 h-1 bg-gradient-to-r from-transparent via-accent-orange to-transparent mx-auto my-10" />
 
-          <p className="text-lg md:text-xl leading-[1.65] tracking-wide text-white max-w-2xl mx-auto mb-10 animate-in fade-in slide-in-from-bottom-10 duration-700 delay-200">
+          <p className="text-lg md:text-xl leading-[1.85] tracking-wide text-white max-w-2xl mx-auto mb-12 animate-in fade-in slide-in-from-bottom-10 duration-700 delay-200">
             {t('home.description')}
           </p>
 
@@ -189,7 +189,7 @@ export default function Home() {
               SearchModal as the navbar trigger; the modal chunk is
               dynamic-imported so it doesn't ship in the home-page
               first paint. */}
-          <div className="mb-10 animate-in fade-in slide-in-from-bottom-10 duration-700 delay-[250ms]">
+          <div className="mb-12 animate-in fade-in slide-in-from-bottom-10 duration-700 delay-[250ms]">
             <HeroSearchBar />
           </div>
 
