@@ -4,55 +4,66 @@ import Link from 'next/link';
 import { useEffect, useState } from 'react';
 import radioData from '@/data/radio.json';
 
-// Featured shows in priority order, with the release slot in JST
-// (day 0 = Sunday). Statement! Radio's slot is based on its observed
-// release (Friday morning JST); the other slots follow data/radio.json.
+// Featured shows in priority order. The weekly release slot is given in
+// Amsterdam local time (day 0 = Sunday), which is how the shows are
+// scheduled. Statement! Radio has no published time in data/radio.json;
+// its slot follows its observed release (Thursday evening in Europe).
 const FEATURED = [
-  { name: 'A State of Trance', day: 5, hour: 4 },
-  { name: 'Group Therapy Radio', day: 6, hour: 4 },
-  { name: 'Statement! Radio', day: 5, hour: 5 },
-  { name: 'Resonation Radio', day: 4, hour: 4 },
-  { name: 'Future Sound of Egypt', day: 4, hour: 6 },
-  { name: 'GO On Air', day: 2, hour: 2 },
+  { name: 'A State of Trance', day: 4, hour: 20 },
+  { name: 'Group Therapy Radio', day: 5, hour: 20 },
+  { name: 'Statement! Radio', day: 4, hour: 21 },
+  { name: 'Resonation Radio', day: 3, hour: 20 },
+  { name: 'Future Sound of Egypt', day: 3, hour: 22 },
+  { name: 'GO On Air', day: 1, hour: 18 },
 ];
 
-const DAYS_EN = ['SUN', 'MON', 'TUE', 'WED', 'THU', 'FRI', 'SAT'];
+const SRC_TZ = 'Europe/Amsterdam';
+const WD = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
 const DAYS_JA = ['日曜', '月曜', '火曜', '水曜', '木曜', '金曜', '土曜'];
 
-// Hours since the show's most recent release slot, in JST.
-function hoursSinceRelease(nowMs, day, hour) {
-  const jst = new Date(nowMs + 9 * 3600 * 1000);
-  const nowHours = jst.getUTCDay() * 24 + jst.getUTCHours() + jst.getUTCMinutes() / 60;
-  let diff = nowHours - (day * 24 + hour);
-  if (diff < 0) diff += 7 * 24;
-  return diff;
+// Calendar parts of an instant in a given time zone.
+function partsIn(ms, tz) {
+  const o = {};
+  new Intl.DateTimeFormat('en-US', {
+    timeZone: tz, weekday: 'short', year: 'numeric', month: 'numeric',
+    day: 'numeric', hour: 'numeric', minute: 'numeric', hourCycle: 'h23',
+  }).formatToParts(new Date(ms)).forEach(p => { o[p.type] = p.value; });
+  return {
+    wd: WD.indexOf(o.weekday),
+    hour: Number(o.hour) + Number(o.minute) / 60,
+    dayNum: Math.floor(Date.UTC(o.year, o.month - 1, o.day) / 86400000),
+  };
 }
 
 export default function RadioNow({ isJA }) {
   const [items, setItems] = useState(null);
 
   useEffect(() => {
+    // Japanese page counts days in Japan time, English page in Dutch time.
+    const displayTz = isJA ? 'Asia/Tokyo' : SRC_TZ;
     const now = Date.now();
-    const jstToday = new Date(now + 9 * 3600 * 1000).getUTCDay();
+    const nowDisplay = partsIn(now, displayTz);
+    const nowSrc = partsIn(now, SRC_TZ);
+
     const list = FEATURED.map((f, i) => {
       const show = radioData.find(s => s.name === f.name);
       if (!show) return null;
-      const since = hoursSinceRelease(now, f.day, f.hour);
-      // Calendar-day distance in JST; a slot later today counts as last week's.
-      const dayAgo = (jstToday - f.day + 7) % 7;
-      const daysAgo = dayAgo === 0 && since > 24 ? 7 : dayAgo;
-      return { show, f, since, priority: i, daysAgo };
-    })
-      .filter(Boolean);
-    // Most recent first (calendar distance in JST), then priority order.
+      // Hours since the most recent release slot (slot not reached yet = last week's).
+      let since = (nowSrc.wd * 24 + nowSrc.hour) - (f.day * 24 + f.hour);
+      if (since < 0) since += 7 * 24;
+      const releaseMs = now - since * 3600 * 1000;
+      const rel = partsIn(releaseMs, displayTz);
+      return { show, priority: i, daysAgo: nowDisplay.dayNum - rel.dayNum, relWd: rel.wd };
+    }).filter(Boolean);
+
     list.sort((a, b) => a.daysAgo - b.daysAgo || a.priority - b.priority);
     setItems(list.slice(0, 3));
-  }, []);
+  }, [isJA]);
 
   const label = (it) => {
-    if (it.daysAgo === 0) return isJA ? '今日の新着' : 'NEW TODAY';
+    if (it.daysAgo <= 0) return isJA ? '今日の新着' : 'NEW TODAY';
     if (it.daysAgo === 1) return isJA ? '昨日' : 'YESTERDAY';
-    return isJA ? DAYS_JA[it.f.day] : DAYS_EN[it.f.day];
+    return isJA ? DAYS_JA[it.relWd] : WD[it.relWd].toUpperCase();
   };
 
   return (
