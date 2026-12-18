@@ -15,6 +15,7 @@ import radioData from '@/data/radio.json';
 import { events as eventsData } from '@/data/events/index';
 import ArtistCard from '@/components/ArtistCard';
 import HeroSearchBar from '@/components/HeroSearchBar';
+import RadioNow from '@/components/RadioNow';
 
 // Robust array length for the JSON feeds — radio/events JSON files have
 // alternated between bare arrays and object-wrapped exports across
@@ -214,6 +215,9 @@ export default function Home() {
       </section>
 
       <AdeBanner />
+
+      {/* Fresh radio episodes: links the home page to /radio */}
+      <RadioNow isJA={isJA} />
 
       {/* ─────────────────────────────────────────────────────────────
           NEWSLETTER CTA — under the hero. Conversion priority #1; the

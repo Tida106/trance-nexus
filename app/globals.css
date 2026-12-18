@@ -569,3 +569,15 @@ html:has(#blog-post[data-theme="culture"]){background:radial-gradient(900px 420p
 #blog-post[data-theme="culture"] article a,#blog-post[data-theme="culture"] p a{color:#D6336C!important;text-decoration:underline;text-underline-offset:3px}
 #blog-post[data-theme="culture"] [class*="border-t"]{border-color:rgba(214,51,108,.4)!important}
 #blog-post .font-bebas.text-white,#blog-post [class*="text-white"]{color:inherit!important}
+
+/* Home: Fresh radio episodes strip (mint cards) */
+#radio-now{background:linear-gradient(180deg,#E8FFFB,#C9F4EE)}
+#radio-now h2{color:#0B7A75}
+#radio-now .rn-sub{color:#12403D}
+#radio-now .rn-all{color:#0B7A75}
+#radio-now .rn-card{background:#fff;border:1px solid rgba(0,169,157,.35);border-radius:14px;padding:14px 18px;box-shadow:0 6px 18px rgba(0,169,157,.2);transition:transform .2s,box-shadow .2s;text-decoration:none}
+#radio-now .rn-card:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(0,169,157,.35)}
+#radio-now .rn-play{width:46px;height:46px;flex:none;border-radius:12px;background:linear-gradient(135deg,#00A99D,#00B8A9);display:grid;place-items:center;color:#fff;font-size:20px}
+#radio-now .rn-when{color:#00A99D}
+#radio-now .rn-name{color:#0B3B3A}
+#radio-now .rn-dj{color:#4C6F6D}
