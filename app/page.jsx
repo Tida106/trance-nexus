@@ -16,6 +16,7 @@ import { events as eventsData } from '@/data/events/index';
 import ArtistCard from '@/components/ArtistCard';
 import HeroSearchBar from '@/components/HeroSearchBar';
 import RadioNow from '@/components/RadioNow';
+import HeroDots from '@/components/HeroDots';
 
 // Robust array length for the JSON feeds — radio/events JSON files have
 // alternated between bare arrays and object-wrapped exports across
@@ -163,6 +164,7 @@ export default function Home() {
         id="top"
         className="relative z-10 min-h-screen flex flex-col items-center justify-center text-center overflow-hidden pt-[6.5rem] pb-16"
       >
+        <HeroDots />
         <HeroStage />
 
         <div className="relative z-10 px-6 md:px-10 w-full">
