@@ -2318,6 +2318,10 @@ export const posts14 = [
           body: `<p><a href="/artists/tiesto">Tiësto</a> closes his 2026 residency at LIV in Fontainebleau Las Vegas on New Year's Eve (<a href="https://www.livnightclub.com/tiesto-livlasvegas/" target="_blank" rel="noopener">LIV</a>). A Las Vegas listings site gives the time as 22:30 (<a href="https://nocovervegas.com/events/liv-december-2026" target="_blank" rel="noopener">NoCoverVegas</a>). I have no information on how trance-heavy the set will be, so go for the name and the room rather than a specific sound.</p>`,
         },
         {
+          heading: 'In Tokyo: Psychedelic Countdown to 2027',
+          body: `<p>For readers in Japan, the one trance countdown I could confirm is <b>Psychedelic Countdown to 2027</b> at R Lounge in Shibuya on <b>31 December</b>, from 21:00 to 05:00. It is a Goa and psychedelic trance night headlined by Tsuyoshi Suzuki, with live sets from CYLON and Funky Gong, and entry is 20+ with photo ID (<a href="https://ra.co/events/2589082" target="_blank" rel="noopener">Resident Advisor</a>).</p>`,
+        },
+        {
           heading: 'If you are staying home: Year Mix on video',
           body: `<p>Armin van Buuren's <a href="/blog/asot-year-mix-2026-december-11">A State of Trance Year Mix 2026</a> gets its full video mix on his YouTube channel on 31 December (<a href="https://edmhousenetwork.com/armin-van-buuren-celebrates-25-years-of-asot-with-year-mix/" target="_blank" rel="noopener">EDM House Network</a>). It is a free way to spend the evening before midnight, and the full track list is in our article.</p>`,
         },
@@ -2349,12 +2353,85 @@ export const posts14 = [
           body: `<p><a href="/artists/tiesto">Tiësto</a>は、2026年のレジデンシーをFontainebleau Las VegasのLIVで大晦日に締めくくります（<a href="https://www.livnightclub.com/tiesto-livlasvegas/" target="_blank" rel="noopener">LIV</a>）。ラスベガスの情報サイトは開始を22:30としています（<a href="https://nocovervegas.com/events/liv-december-2026" target="_blank" rel="noopener">NoCoverVegas</a>）。日本時間では1月1日の15:30ごろです。セットがどのくらいトランス寄りになるかは確認できませんでした。特定の音を期待するより、名前と会場の雰囲気で選ぶのがよさそうです。</p>`,
         },
         {
+          heading: '日本では：Psychedelic Countdown to 2027',
+          body: `<p>日本で確認できたトランス系のカウントダウンは、12月31日の21:00〜翌5:00に渋谷のR Loungeで開かれる<b>Psychedelic Countdown to 2027</b>です。ゴアトランス／サイケデリックトランスの夜で、Tsuyoshi Suzukiが出演し、CYLONとFunky Gongがライブセットを行います。入場は20歳以上で、写真付きIDの確認があります（<a href="https://ra.co/events/2589082" target="_blank" rel="noopener">Resident Advisor</a>）。</p>`,
+        },
+        {
           heading: '家で過ごすなら：Year Mixの動画',
           body: `<p>Armin van Buurenの<a href="/blog/asot-year-mix-2026-december-11">A State of Trance Year Mix 2026</a>は、12月31日に彼のYouTubeチャンネルでフル動画が公開されます（<a href="https://edmhousenetwork.com/armin-van-buuren-celebrates-25-years-of-asot-with-year-mix/" target="_blank" rel="noopener">EDM House Network</a>）。年越し前に無料で楽しめます。トラックリストは当サイトの記事にあります。</p>`,
         },
         {
           heading: '確認できなかったこと',
           body: `<p>サウサンプトンのEngineRoomsでは12月26日にボクシングデーの公演がありますが、会場自身のページには「シークレットヘッドライナー」とだけ書かれています（<a href="https://www.skiddle.com/whats-on/Southampton/EngineRooms/EngineRooms-Southampton-Secret-Boxing-Day-Headliner/42424548/" target="_blank" rel="noopener">Skiddle</a>）。あるまとめサイトは大物の名前を挙げていますが、会場が発表するまでは未確認として扱ってください。また、12月26日にハンブルクでCosmic GateとGiuseppe Ottavianiが出演する夜が、あるトランス系カレンダーに載っていましたが、2つ目の情報源は見つかりませんでした。どちらも、予約の前に主催者のページを確認してください。</p>`,
+        },
+      ],
+    },
+  }
+  ,
+  {
+    slug: 'trance-events-january-2027-uk-paul-van-dyk-tiesto',
+    date: '2026-12-24',
+    readTime: 4,
+    tags: ['events', 'uk', 'paul-van-dyk', 'tiesto'],
+    en: {
+      title: 'Trance in January 2027: New Year\'s Day Raves, Paul van Dyk in Rotherham and Tiësto\'s Trance Set',
+      description: 'Confirmed trance events for January 2027: New Year\'s Day raves in England, PaSSion Trance ClaSSics on 9 January, Paul van Dyk at Trancemitta on 30 January, and Tiësto at Dreamstate Australia.',
+      excerpt: 'New Year\'s Day raves, a classics night on 9 January, Paul van Dyk on 30 January, and Tiësto\'s trance set in early February.',
+      content: [
+        {
+          heading: 'The short version',
+          body: `<p>January is busier than Christmas week. The UK has three trance days on New Year's Day, a classics night on 9 January, and a Paul van Dyk headline show on 30 January. Elsewhere, Universo Paralello runs until 4 January, and Tiësto plays a trance set in Australia in early February. I only list what I could confirm; where a listing was unclear I say so.</p>`,
+        },
+        {
+          heading: '1 January: three New Year\'s Day raves in England',
+          body: `<p>A UK trance guide lists three New Year's Day events: <b>Euphoria NYD</b> at The Steel Yard in London (14:00–22:00), <b>Insomniacz Mission:NYD2027</b> at NG ONE in Nottingham (15:00–02:00), and <b>The Church of Trance</b> launch party at St Mary's Parish Church in Stockport from 16:00 (<a href="https://euphoriafm.co.uk/guides/nye-raves-2026-new-years-day-january-trance-events-uk" target="_blank" rel="noopener">Euphoria FM</a>). I could not settle the line-ups: that guide and other listings attach different names to different events, so check the ticket page of the one you want before you travel.</p>`,
+        },
+        {
+          heading: '9 January: PaSSion Trance ClaSSics, Nottingham',
+          body: `<p><b>PaSSion Trance ClaSSics</b> moves to a new venue, The Nest in Nottingham, on <b>Saturday 9 January</b>. Doors are at 18:30, it runs until 02:00, last entry is midnight, and it is 18+ (<a href="https://www.skiddle.com/whats-on/Nottingham/Nottingham%27s-The-Nest-%28Notts-County-FC%29/PaSSion-Trance-ClaSSics/42485842/" target="_blank" rel="noopener">Skiddle</a>). Euphoria FM's guide lists Lange, The Space Brothers, Rank 1, JFK, Agnelli & Nelson and Factor B (<a href="https://euphoriafm.co.uk/guides/nye-raves-2026-new-years-day-january-trance-events-uk" target="_blank" rel="noopener">Euphoria FM</a>). The idea is 90s-and-beyond trance classics, so this is the night for singing along.</p>`,
+        },
+        {
+          heading: '30 January: Paul van Dyk headlines Trancemitta: First Contact',
+          body: `<p>The new Trancemitta brand opens with <b>First Contact</b> at Magna Science Adventure Centre in Rotherham on <b>Saturday 30 January</b>, from 15:00 to 23:00 with last entry at 19:00. <a href="/artists/paul-van-dyk">Paul van Dyk</a> headlines with an exclusive three-hour set, joined by Sander van Doorn, Craig Connelly, David Forbes, Amy Wiles and Leonie (<a href="https://www.skiddle.com/news/all/Trancemitta-First-Contact-brings-Paul-van-Dyk-and-more-to-Magna-in-2027/62073/" target="_blank" rel="noopener">Skiddle</a>). Skiddle's page does not state an age limit, so check before you bring anyone younger. The same listing guide also has In Search of Sunrise London (Markus Schulz, Richard Durand) on the same Saturday, which I could not verify from a second source (<a href="https://euphoriafm.co.uk/guides/nye-raves-2026-new-years-day-january-trance-events-uk" target="_blank" rel="noopener">Euphoria FM</a>).</p>`,
+        },
+        {
+          heading: 'Outside the UK',
+          body: `<p>Universo Paralello, the Brazilian psytrance festival, runs from 27 December to 4 January at Praia de Pratigi (<a href="https://www.technoairlines.com/festival/universo-paralello-festival-pratigi-beach-itubera-brazil-2026" target="_blank" rel="noopener">Techno Airlines</a>); our <a href="/blog/universo-paralello-2026-guide">UP19 guide</a> has the details. UnKonscious Festival in Pattaya, Thailand, is listed for 28 to 31 January (<a href="https://ravestreams.com/festivals/genre/trance-and-psy/" target="_blank" rel="noopener">Ravestreams</a>). Just after the month ends, <a href="/artists/tiesto">Tiësto</a> plays an exclusive two-hour trance set at Dreamstate Australia: Sydney Showground on 6 February and Flemington Racecourse in Melbourne on 7 February (<a href="https://www.noise11.com/news/tiesto-dreamstate-australia-2027-trance-set-20260615" target="_blank" rel="noopener">Noise11</a>). <a href="/artists/ferry-corsten">Ferry Corsten</a> is also on that line-up (<a href="https://routenote.com/radar/?p=4656" target="_blank" rel="noopener">RouteNote</a>).</p>`,
+        },
+        {
+          heading: 'In Japan',
+          body: `<p>I could not find a trance-specific show in Japan in January 2027. The one trance countdown I confirmed is on 31 December in Shibuya: see our <a href="/blog/trance-christmas-new-years-eve-2026-where-to-go">Christmas and New Year's Eve guide</a>. If you know of a January night, tell us and we will add it.</p>`,
+        },
+      ],
+    },
+    ja: {
+      title: '2027年1月のトランス：元日レイブ、Paul van Dyk、Tiëstoのトランスセット',
+      description: '2027年1月に確認できたトランスイベント：イングランドの元日レイブ、1月9日のPaSSion Trance ClaSSics、1月30日のPaul van Dyk、Dreamstate AustraliaでのTiësto。',
+      excerpt: '元日レイブ、1月9日のクラシックス、1月30日のPaul van Dyk、2月初めのTiëstoのトランスセット。',
+      content: [
+        {
+          heading: '結論',
+          body: `<p>1月はクリスマス週より動きがあります。イギリスでは元日に3つのトランスイベント、9日にクラシックスの夜、30日にPaul van Dykのヘッドライナー公演があります。海外ではUniverso Paralelloが1月4日まで続き、2月初めにはTiëstoがオーストラリアでトランスセットを披露します。確認できたものだけを載せ、はっきりしなかった点はそう書いています。</p>`,
+        },
+        {
+          heading: '1月1日：イングランドの元日レイブ3本',
+          body: `<p>イギリスのトランス情報サイトは、元日に3つのイベントを載せています。ロンドンのThe Steel Yardで開かれる<b>Euphoria NYD</b>（14:00〜22:00）、ノッティンガムのNG ONEでの<b>Insomniacz Mission:NYD2027</b>（15:00〜翌2:00）、ストックポートのSt Mary's Parish Churchで16:00から始まる<b>The Church of Trance</b>のローンチパーティーです（<a href="https://euphoriafm.co.uk/guides/nye-raves-2026-new-years-day-january-trance-events-uk" target="_blank" rel="noopener">Euphoria FM</a>）。ラインナップは確定できませんでした。同じ情報サイトでも他のサイトでも、イベントと出演者の組み合わせが食い違っているため、行くイベントのチケットページで確認してください。</p>`,
+        },
+        {
+          heading: '1月9日：PaSSion Trance ClaSSics（ノッティンガム）',
+          body: `<p><b>PaSSion Trance ClaSSics</b>は、ノッティンガムのThe Nestに会場を移して、<b>1月9日（土）</b>に開かれます。開場18:30、終了は翌2:00、最終入場は24:00、18歳以上です（<a href="https://www.skiddle.com/whats-on/Nottingham/Nottingham%27s-The-Nest-%28Notts-County-FC%29/PaSSion-Trance-ClaSSics/42485842/" target="_blank" rel="noopener">Skiddle</a>）。Euphoria FMのガイドでは、Lange、The Space Brothers、Rank 1、JFK、Agnelli & Nelson、Factor Bが載っています（<a href="https://euphoriafm.co.uk/guides/nye-raves-2026-new-years-day-january-trance-events-uk" target="_blank" rel="noopener">Euphoria FM</a>）。90年代以降のトランスクラシックスを楽しむ夜で、一緒に歌いたい人向けです。</p>`,
+        },
+        {
+          heading: '1月30日：Paul van Dykが出演するTrancemitta: First Contact',
+          body: `<p>新ブランドTrancemittaの初回<b>First Contact</b>が、ロザラムのMagna Science Adventure Centreで<b>1月30日（土）</b>の15:00〜23:00（最終入場19:00）に開かれます。<a href="/artists/paul-van-dyk">Paul van Dyk</a>が3時間の特別セットで出演し、Sander van Doorn、Craig Connelly、David Forbes、Amy Wiles、Leonieが加わります（<a href="https://www.skiddle.com/news/all/Trancemitta-First-Contact-brings-Paul-van-Dyk-and-more-to-Magna-in-2027/62073/" target="_blank" rel="noopener">Skiddle</a>）。Skiddleのページには年齢制限の記載がないので、未成年の方は事前に確認してください。同じ土曜には、In Search of Sunrise London（Markus Schulz、Richard Durand）も同じガイドに載っていますが、2つ目の情報源は確認できませんでした（<a href="https://euphoriafm.co.uk/guides/nye-raves-2026-new-years-day-january-trance-events-uk" target="_blank" rel="noopener">Euphoria FM</a>）。</p>`,
+        },
+        {
+          heading: '海外のその他',
+          body: `<p>ブラジルのサイトランスフェスUniverso Paralelloは、12月27日から1月4日までPraia de Pratigiで開催中です（<a href="https://www.technoairlines.com/festival/universo-paralello-festival-pratigi-beach-itubera-brazil-2026" target="_blank" rel="noopener">Techno Airlines</a>）。詳細は<a href="/blog/universo-paralello-2026-guide">UP19ガイド</a>をご覧ください。タイ・パタヤのUnKonscious Festivalは1月28日〜31日の予定と載っています（<a href="https://ravestreams.com/festivals/genre/trance-and-psy/" target="_blank" rel="noopener">Ravestreams</a>）。月が明けてすぐの2月には、<a href="/artists/tiesto">Tiësto</a>がDreamstate Australiaで2時間の特別トランスセットを披露します。日程は2月6日にシドニーのSydney Showground、7日にメルボルンのFlemington Racecourseです（<a href="https://www.noise11.com/news/tiesto-dreamstate-australia-2027-trance-set-20260615" target="_blank" rel="noopener">Noise11</a>）。<a href="/artists/ferry-corsten">Ferry Corsten</a>も同じラインナップに入っています（<a href="https://routenote.com/radar/?p=4656" target="_blank" rel="noopener">RouteNote</a>）。</p>`,
+        },
+        {
+          heading: '日本では',
+          body: `<p>2027年1月の日本で、トランスに絞った公演は見つかりませんでした。確認できたトランス系のカウントダウンは、12月31日の渋谷の1件です。<a href="/blog/trance-christmas-new-years-eve-2026-where-to-go">クリスマス〜大晦日のガイド</a>をご覧ください。1月の開催をご存じの方は、教えていただければ追記します。</p>`,
         },
       ],
     },

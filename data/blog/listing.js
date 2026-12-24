@@ -1,6 +1,9 @@
 // Lightweight listing data — no article body content.
 // Newest first. Keep in sync with data/blog/posts.js when adding articles.
 export const listing = [
+  { slug: 'trance-events-january-2027-uk-paul-van-dyk-tiesto', date: '2026-12-24', readTime: 4, tags: ['events', 'uk', 'paul-van-dyk', 'tiesto'],
+    en: { title: 'Trance in January 2027: New Year\u2019s Day Raves, Paul van Dyk in Rotherham and Tiësto\u2019s Trance Set', excerpt: 'New Year\u2019s Day raves, a classics night on 9 January, Paul van Dyk on 30 January, and Tiësto\u2019s trance set in early February.' },
+    ja: { title: '2027年1月のトランス：元日レイブ、Paul van Dyk、Tiëstoのトランスセット', excerpt: '元日レイブ、1月9日のクラシックス、1月30日のPaul van Dyk、2月初めのTiëstoのトランスセット。' } },
   { slug: 'trance-christmas-new-years-eve-2026-where-to-go', date: '2026-12-24', readTime: 3, tags: ['events', 'new-years-eve', 'above-and-beyond', 'tiesto'],
     en: { title: 'Trance Over Christmas and New Year\u2019s Eve 2026: What Is Actually On', excerpt: 'Gatecrasher Immersive on 27 December, Above & Beyond and Tiësto on New Year\u2019s Eve, and what we could not confirm.' },
     ja: { title: '2026年のクリスマス〜大晦日、トランスで確認できた公演', excerpt: '12月27日のGatecrasher Immersive、大晦日のAbove & BeyondとTiësto、確認できなかったこと。' } },
