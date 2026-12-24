@@ -1,6 +1,9 @@
 // Lightweight listing data — no article body content.
 // Newest first. Keep in sync with data/blog/posts.js when adding articles.
 export const listing = [
+  { slug: 'trance-events-february-2027-asot-rotterdam-dreamstate-australia', date: '2026-12-24', readTime: 3, tags: ['events', 'asot', 'tiesto', 'armin-van-buuren'],
+    en: { title: 'Trance in February 2027: Tiësto in Australia, then A State of Trance Rotterdam', excerpt: 'Tiësto\u2019s trance set at Dreamstate Australia on 6\u20137 February, then A State of Trance Rotterdam on 26\u201327 February.' },
+    ja: { title: '2027年2月のトランス：オーストラリアのTiësto、そしてA State of Trance Rotterdam', excerpt: '2月6〜7日のDreamstate AustraliaでのTiëstoのトランスセット、2月26〜27日のA State of Trance Rotterdam。' } },
   { slug: 'trance-events-january-2027-uk-paul-van-dyk-tiesto', date: '2026-12-24', readTime: 4, tags: ['events', 'uk', 'paul-van-dyk', 'tiesto'],
     en: { title: 'Trance in January 2027: New Year\u2019s Day Raves, Paul van Dyk in Rotherham and Tiësto\u2019s Trance Set', excerpt: 'New Year\u2019s Day raves, a classics night on 9 January, Paul van Dyk on 30 January, and Tiësto\u2019s trance set in early February.' },
     ja: { title: '2027年1月のトランス：元日レイブ、Paul van Dyk、Tiëstoのトランスセット', excerpt: '元日レイブ、1月9日のクラシックス、1月30日のPaul van Dyk、2月初めのTiëstoのトランスセット。' } },

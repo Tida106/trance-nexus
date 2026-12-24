@@ -751,11 +751,15 @@ export const posts14 = [
       content: [
         {
           heading: 'The Event at a Glance',
-          body: `<p><em>Update, 1 December 2026: the lineup below is still the one listed by ticketing partner <a href="https://festivalfans.nl/event/a-state-trance-festival/" target="_blank" rel="noopener">FestivalFans</a>, which says the timetable will follow soon.</em></p><p><strong>A State of Trance Rotterdam 2027</strong> takes place on <strong>Friday 26 and Saturday 27 February 2027</strong> at <strong>Rotterdam Ahoy</strong> in the Netherlands. It is an 18+ event. This is the festival&rsquo;s fourth year at Ahoy, following the 2024, 2025 and 2026 editions; the 2026 edition marked 25 years of A State of Trance.</p><p>Ticket options listed on the official site are weekend tickets and two- and three-night hotel packages. Weekend VIP tickets are sold out, with a waiting list open. Check <a href="https://festival.astateoftrance.com/rotterdam/" target="_blank" rel="noopener">festival.astateoftrance.com/rotterdam</a> for current availability.</p>`,
+          body: `<p><em>Update, 24 December 2026: a second wave of artists was reported on 10 December; see "Second Wave" below. The first-wave lineup is still the one listed by ticketing partner <a href="https://festivalfans.nl/event/a-state-trance-festival/" target="_blank" rel="noopener">FestivalFans</a>.</em></p><p><strong>A State of Trance Rotterdam 2027</strong> takes place on <strong>Friday 26 and Saturday 27 February 2027</strong> at <strong>Rotterdam Ahoy</strong> in the Netherlands. It is an 18+ event. This is the festival&rsquo;s fourth year at Ahoy, following the 2024, 2025 and 2026 editions; the 2026 edition marked 25 years of A State of Trance.</p><p>Ticket options listed on the official site are weekend tickets and two- and three-night hotel packages. Weekend VIP tickets are sold out, with a waiting list open. Check <a href="https://festival.astateoftrance.com/rotterdam/" target="_blank" rel="noopener">festival.astateoftrance.com/rotterdam</a> for current availability.</p>`,
         },
         {
           heading: 'Lineup: First Wave',
           body: `<p>The first wave of artists was announced in late September 2026. Reported by <a href="https://edmidentity.com/2026/09/28/a-state-of-trance-rotterdam-2027-lineup/" target="_blank" rel="noopener">EDM Identity</a> and <a href="https://www.ibiza1radio.com/news/a-state-of-trance-2027-lineup-revealed-for-rotterdam-ahoy" target="_blank" rel="noopener">Ibiza 1 Radio</a>, it includes:</p><ul><li><strong>Friday 26 February:</strong> <a href="/artists/armin-van-buuren">Armin van Buuren</a> (five-hour set), <a href="/artists/aly-and-fila">Aly &amp; Fila</a> b2b <a href="/artists/john-ocallaghan">John O&rsquo;Callaghan</a>, Alex M.O.R.P.H., <a href="/artists/ben-gold">Ben Gold</a>, <a href="/artists/dash-berlin">Dash Berlin</a>, <a href="/artists/richard-durand">Richard Durand</a>, Billy Gillies, Ciaran McAuley, <a href="/artists/david-forbes">David Forbes</a> and <a href="/artists/orjan-nilsen">&Oslash;rjan Nilsen</a>.</li><li><strong>Saturday 27 February:</strong> <a href="/artists/vini-vici">Vini Vici</a> b2b Space 92, <a href="/artists/giuseppe-ottaviani">Giuseppe Ottaviani</a> b2b Hypaton, <a href="/artists/ferry-corsten">Ferry Corsten</a> (with a partner still to be announced), <a href="/artists/ruben-de-ronde">Ruben de Ronde</a>, <a href="/artists/factor-b">Factor B</a>, Talla 2XLC, <a href="/artists/xijaro-and-pitch">XiJaro &amp; Pitch</a>, <a href="/artists/driftmoon">Driftmoon</a>, <a href="/artists/mark-sixma">Mark Sixma</a>, Sarah de Warren and Youna.</li></ul><p>Reports describe the venue as using four areas on Friday and five on Saturday. More artists are expected to be added, so check the official channels for the full timetable.</p>`,
+        },
+        {
+          heading: 'Second Wave',
+          body: `<p>A second wave was reported on 10 December by <a href="https://trance-family.com/a-state-of-trance-rotterdam-2027-reveals-new-lineup-additions/" target="_blank" rel="noopener">Trance Family</a>. It adds Sara Landry, Argy, Dan Harrison, S3PPA, Angie, CIElll, DIVASI, DJ WIFI, DON, GIA, MDDLTN, Portex, SIKOTI and Volkoder. By that site's day split, <b>Friday 26 February</b> gets CIElll, Dan Harrison, DON, GIA, MDDLTN and SIKOTI, and <b>Saturday 27 February</b> gets Angie, Argy, DIVASI, DJ WIFI, Portex, S3PPA, Sara Landry and Volkoder. The same site names <a href="/artists/ferry-corsten">Ferry Corsten</a>'s Saturday back-to-back partner as Marsh (<a href="https://trance-family.com/a-state-of-trance-rotterdam-2027-reveals-new-lineup-additions/" target="_blank" rel="noopener">Trance Family</a>). I could not find the official announcement, so check astateoftrance.com before you plan around a specific set.</p>`,
         },
         {
           heading: 'Armin van Buuren&rsquo;s Sets',
@@ -778,11 +782,15 @@ export const posts14 = [
       content: [
         {
           heading: 'イベント概要',
-          body: `<p><em>2026年12月1日更新：以下のラインナップは、チケット販売パートナーの<a href="https://festivalfans.nl/event/a-state-trance-festival/" target="_blank" rel="noopener">FestivalFans</a>に掲載されているものと同じです。タイムテーブルは近日公開予定とされています。</em></p><p><strong>A State of Trance Rotterdam 2027</strong>は<strong>2027年2月26日（金）・27日（土）</strong>、オランダの<strong>Rotterdam Ahoy</strong>で開催されます。18歳以上限定。2024年・2025年・2026年に続く、Ahoyでの4回目の開催で、2026年はA State of Trance 25周年を記念した回でした。</p><p>公式サイトに掲載されているチケットは、週末通し券と2泊・3泊のホテルパッケージです。週末VIPは完売で、キャンセル待ちを受け付けています。最新の販売状況は<a href="https://festival.astateoftrance.com/rotterdam/" target="_blank" rel="noopener">festival.astateoftrance.com/rotterdam</a>でご確認ください。</p>`,
+          body: `<p><em>2026年12月24日更新：12月10日に第2弾の出演者が報じられました。下の「第2弾」をご覧ください。第1弾のラインナップは、チケット販売パートナーの<a href="https://festivalfans.nl/event/a-state-trance-festival/" target="_blank" rel="noopener">FestivalFans</a>に掲載されているものです。</em></p><p><strong>A State of Trance Rotterdam 2027</strong>は<strong>2027年2月26日（金）・27日（土）</strong>、オランダの<strong>Rotterdam Ahoy</strong>で開催されます。18歳以上限定。2024年・2025年・2026年に続く、Ahoyでの4回目の開催で、2026年はA State of Trance 25周年を記念した回でした。</p><p>公式サイトに掲載されているチケットは、週末通し券と2泊・3泊のホテルパッケージです。週末VIPは完売で、キャンセル待ちを受け付けています。最新の販売状況は<a href="https://festival.astateoftrance.com/rotterdam/" target="_blank" rel="noopener">festival.astateoftrance.com/rotterdam</a>でご確認ください。</p>`,
         },
         {
           heading: 'ラインナップ（第1弾）',
           body: `<p>第1弾ラインナップは2026年9月下旬に発表されました。<a href="https://edmidentity.com/2026/09/28/a-state-of-trance-rotterdam-2027-lineup/" target="_blank" rel="noopener">EDM Identity</a>と<a href="https://www.ibiza1radio.com/news/a-state-of-trance-2027-lineup-revealed-for-rotterdam-ahoy" target="_blank" rel="noopener">Ibiza 1 Radio</a>の報道によると、出演者は次のとおりです。</p><ul><li><strong>2月26日（金）：</strong><a href="/artists/armin-van-buuren">Armin van Buuren</a> （5時間セット）、<a href="/artists/aly-and-fila">Aly &amp; Fila</a> b2b <a href="/artists/john-ocallaghan">John O&rsquo;Callaghan</a>、Alex M.O.R.P.H.、<a href="/artists/ben-gold">Ben Gold</a>、<a href="/artists/dash-berlin">Dash Berlin</a>、<a href="/artists/richard-durand">Richard Durand</a>、Billy Gillies、Ciaran McAuley、<a href="/artists/david-forbes">David Forbes</a>、<a href="/artists/orjan-nilsen">&Oslash;rjan Nilsen</a>。</li><li><strong>2月27日（土）：</strong><a href="/artists/vini-vici">Vini Vici</a> b2b Space 92、<a href="/artists/giuseppe-ottaviani">Giuseppe Ottaviani</a> b2b Hypaton、<a href="/artists/ferry-corsten">Ferry Corsten</a> （共演者は後日発表）、<a href="/artists/ruben-de-ronde">Ruben de Ronde</a>、<a href="/artists/factor-b">Factor B</a>、Talla 2XLC、<a href="/artists/xijaro-and-pitch">XiJaro &amp; Pitch</a>、<a href="/artists/driftmoon">Driftmoon</a>、<a href="/artists/mark-sixma">Mark Sixma</a>、Sarah de Warren、Youna。</li></ul><p>報道では、金曜は4エリア、土曜は5エリアで行われるとされています。今後も追加発表が予定されているので、タイムテーブルは公式で確認してください。</p>`,
+        },
+        {
+          heading: '第2弾',
+          body: `<p>12月10日に<a href="https://trance-family.com/a-state-of-trance-rotterdam-2027-reveals-new-lineup-additions/" target="_blank" rel="noopener">Trance Family</a>が第2弾を報じました。追加はSara Landry、Argy、Dan Harrison、S3PPA、Angie、CIElll、DIVASI、DJ WIFI、DON、GIA、MDDLTN、Portex、SIKOTI、Volkoderです。同サイトの日別の内訳では、<b>2月26日（金）</b>がCIElll、Dan Harrison、DON、GIA、MDDLTN、SIKOTI、<b>2月27日（土）</b>がAngie、Argy、DIVASI、DJ WIFI、Portex、S3PPA、Sara Landry、Volkoderです。<a href="/artists/ferry-corsten">Ferry Corsten</a>の土曜のb2bの相手はMarshと伝えています（<a href="https://trance-family.com/a-state-of-trance-rotterdam-2027-reveals-new-lineup-additions/" target="_blank" rel="noopener">Trance Family</a>）。公式の発表は見つけられませんでした。特定のセットを目当てに予定を組む前に、astateoftrance.comで確認してください。</p>`,
         },
         {
           heading: 'Armin van Buurenのセット',
@@ -2432,6 +2440,67 @@ export const posts14 = [
         {
           heading: '日本では',
           body: `<p>2027年1月の日本で、トランスに絞った公演は見つかりませんでした。確認できたトランス系のカウントダウンは、12月31日の渋谷の1件です。<a href="/blog/trance-christmas-new-years-eve-2026-where-to-go">クリスマス〜大晦日のガイド</a>をご覧ください。1月の開催をご存じの方は、教えていただければ追記します。</p>`,
+        },
+      ],
+    },
+  }
+  ,
+  {
+    slug: 'trance-events-february-2027-asot-rotterdam-dreamstate-australia',
+    date: '2026-12-24',
+    readTime: 3,
+    tags: ['events', 'asot', 'tiesto', 'armin-van-buuren'],
+    en: {
+      title: 'Trance in February 2027: Tiësto in Australia, then A State of Trance Rotterdam',
+      description: 'Confirmed trance events for February 2027: Dreamstate Australia with Tiësto\'s trance set on 6–7 February, and A State of Trance Rotterdam with Armin Only: AWAKE on 26–27 February.',
+      excerpt: 'Tiësto\'s trance set at Dreamstate Australia on 6–7 February, then A State of Trance Rotterdam on 26–27 February.',
+      content: [
+        {
+          heading: 'The short version',
+          body: `<p>February is the big month. <a href="/artists/tiesto">Tiësto</a> plays a trance set in Australia on 6 and 7 February, and <a href="/events/a-state-of-trance-festival">A State of Trance</a> Rotterdam follows on 26 and 27 February with the premiere of Armin Only: AWAKE. Here is what is confirmed and where to go for details.</p>`,
+        },
+        {
+          heading: '6–7 February: Dreamstate Australia',
+          body: `<p><b>Dreamstate Australia</b> is at Sydney Showground on Saturday 6 February and Flemington Racecourse in Melbourne on Sunday 7 February. Tiësto headlines with an exclusive two-hour trance set (<a href="https://www.noise11.com/news/tiesto-dreamstate-australia-2027-trance-set-20260615" target="_blank" rel="noopener">Noise11</a>). The completed line-up also lists <a href="/artists/ferry-corsten">Ferry Corsten</a>, MaRLo, XiJaro & Pitch, Billy Gillies, Infected Mushroom and Reinier Zonneveld, and it mixes in techno and harder styles alongside trance (<a href="https://routenote.com/radar/?p=4656" target="_blank" rel="noopener">RouteNote</a>).</p>`,
+        },
+        {
+          heading: '5–8 February: Dimension Festival, New Zealand',
+          body: `<p>If you prefer psytrance, Dimension Festival in Northland, New Zealand runs from 5 to 8 February (<a href="https://ravestreams.com/calendar/2027/february/" target="_blank" rel="noopener">Ravestreams</a>).</p>`,
+        },
+        {
+          heading: '26–27 February: A State of Trance Rotterdam',
+          body: `<p>The main event is at Rotterdam Ahoy and is 18+. <a href="/artists/armin-van-buuren">Armin van Buuren</a> plays a five-hour set on Friday, and Friday is also the premiere of <a href="/blog/armin-only-awake-rotterdam-2027-new-album">Armin Only: AWAKE</a>, his first solo show in about a decade (<a href="https://djmag.com/news/armin-van-buuren-teases-first-armin-only-world-tour-ten-years" target="_blank" rel="noopener">DJ Mag</a>). Saturday has five areas. A second wave of artists was reported on 10 December, including Sara Landry and Argy, and Ferry Corsten's Saturday b2b partner is reported as Marsh. For the full day-by-day line-up, the second wave and tickets, see our <a href="/blog/asot-rotterdam-2027-guide">ASOT Rotterdam 2027 guide</a>.</p>`,
+        },
+        {
+          heading: 'In Japan',
+          body: `<p>I could not find a trance-specific show in Japan in February 2027.</p>`,
+        },
+      ],
+    },
+    ja: {
+      title: '2027年2月のトランス：オーストラリアのTiësto、そしてA State of Trance Rotterdam',
+      description: '2027年2月に確認できたトランスイベント：2月6〜7日のDreamstate AustraliaでのTiëstoのトランスセット、2月26〜27日のA State of Trance RotterdamとArmin Only: AWAKE。',
+      excerpt: '2月6〜7日のDreamstate AustraliaでのTiëstoのトランスセット、2月26〜27日のA State of Trance Rotterdam。',
+      content: [
+        {
+          heading: '結論',
+          body: `<p>2月は大型の月です。2月6〜7日には<a href="/artists/tiesto">Tiësto</a>がオーストラリアでトランスセットを披露し、2月26〜27日には<a href="/events/a-state-of-trance-festival">A State of Trance</a> Rotterdamが開かれ、Armin Only: AWAKEが初演されます。確認できた内容と、詳細の見方をまとめます。</p>`,
+        },
+        {
+          heading: '2月6〜7日：Dreamstate Australia',
+          body: `<p><b>Dreamstate Australia</b>は、2月6日（土）がシドニーのSydney Showground、7日（日）がメルボルンのFlemington Racecourseです。Tiëstoが2時間の特別トランスセットでヘッドライナーを務めます（<a href="https://www.noise11.com/news/tiesto-dreamstate-australia-2027-trance-set-20260615" target="_blank" rel="noopener">Noise11</a>）。確定したラインナップには<a href="/artists/ferry-corsten">Ferry Corsten</a>、MaRLo、XiJaro & Pitch、Billy Gillies、Infected Mushroom、Reinier Zonneveldも入っていて、トランスのほかにテクノやハード系も含まれます（<a href="https://routenote.com/radar/?p=4656" target="_blank" rel="noopener">RouteNote</a>）。</p>`,
+        },
+        {
+          heading: '2月5〜8日：Dimension Festival（ニュージーランド）',
+          body: `<p>サイケデリックトランスなら、ニュージーランド・ノースランドのDimension Festivalが2月5日から8日まで開かれます（<a href="https://ravestreams.com/calendar/2027/february/" target="_blank" rel="noopener">Ravestreams</a>）。</p>`,
+        },
+        {
+          heading: '2月26〜27日：A State of Trance Rotterdam',
+          body: `<p>主役はRotterdam Ahoyでの開催で、18歳以上です。<a href="/artists/armin-van-buuren">Armin van Buuren</a>は金曜に5時間セットを披露し、同じ金曜に、約10年ぶりのソロショーとなる<a href="/blog/armin-only-awake-rotterdam-2027-new-album">Armin Only: AWAKE</a>が初演されます（<a href="https://djmag.com/news/armin-van-buuren-teases-first-armin-only-world-tour-ten-years" target="_blank" rel="noopener">DJ Mag</a>）。土曜は5つのエリアで行われます。12月10日には第2弾が報じられ、Sara LandryやArgyが加わりました。Ferry Corstenの土曜のb2bの相手はMarshと伝えられています。日別の全ラインナップ、第2弾、チケットは、<a href="/blog/asot-rotterdam-2027-guide">ASOT Rotterdam 2027ガイド</a>をご覧ください。</p>`,
+        },
+        {
+          heading: '日本では',
+          body: `<p>2027年2月の日本で、トランスに絞った公演は見つかりませんでした。</p>`,
         },
       ],
     },
