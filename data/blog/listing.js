@@ -1,6 +1,9 @@
 // Lightweight listing data — no article body content.
 // Newest first. Keep in sync with data/blog/posts.js when adding articles.
 export const listing = [
+  { slug: 'trance-christmas-new-years-eve-2026-where-to-go', date: '2026-12-24', readTime: 3, tags: ['events', 'new-years-eve', 'above-and-beyond', 'tiesto'],
+    en: { title: 'Trance Over Christmas and New Year\u2019s Eve 2026: What Is Actually On', excerpt: 'Gatecrasher Immersive on 27 December, Above & Beyond and Tiësto on New Year\u2019s Eve, and what we could not confirm.' },
+    ja: { title: '2026年のクリスマス〜大晦日、トランスで確認できた公演', excerpt: '12月27日のGatecrasher Immersive、大晦日のAbove & BeyondとTiësto、確認できなかったこと。' } },
   { slug: 'armin-only-awake-rotterdam-2027-new-album', date: '2026-12-08', readTime: 3, tags: ['armin-van-buuren', 'asot', 'rotterdam', 'album'],
     en: { title: 'Armin Only: AWAKE — Armin van Buuren’s First Solo Show in a Decade, With a 36-Track Album', excerpt: 'Armin Only returns on 26 February 2027 in Rotterdam, with the new album AWAKE out the same day.' },
     ja: { title: 'Armin Only: AWAKE：Armin van Buurenが約10年ぶりのソロショーと全36曲の新作を発表', excerpt: '2027年2月26日にRotterdamでArmin Onlyが復活。新作『AWAKE』も同日リリース。' } },

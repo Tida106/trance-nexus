@@ -2290,4 +2290,73 @@ export const posts14 = [
       ],
     },
   }
+  ,
+  {
+    slug: 'trance-christmas-new-years-eve-2026-where-to-go',
+    date: '2026-12-24',
+    readTime: 3,
+    tags: ['events', 'new-years-eve', 'above-and-beyond', 'tiesto'],
+    en: {
+      title: 'Trance Over Christmas and New Year\'s Eve 2026: What Is Actually On',
+      description: 'Confirmed trance shows from 27 December to New Year\'s Eve 2026: Gatecrasher Immersive in Coventry, Above & Beyond in San Francisco, Tiësto in Las Vegas, plus what we could not confirm.',
+      excerpt: 'Gatecrasher Immersive on 27 December, Above & Beyond and Tiësto on New Year\'s Eve, and what we could not confirm.',
+      content: [
+        {
+          heading: 'The short version',
+          body: `<p>Christmas week is quiet for trance, but not empty. Nothing is listed for 24 or 25 December in the sources I checked. The shows I could confirm start on 27 December in Coventry and end on New Year's Eve with <a href="/artists/above-and-beyond">Above & Beyond</a> in San Francisco and <a href="/artists/tiesto">Tiësto</a> in Las Vegas. If you cannot travel, there is also a video to watch on 31 December.</p>`,
+        },
+        {
+          heading: '27 December: Gatecrasher Immersive, Coventry',
+          body: `<p>The one full trance day in the UK is <b>Gatecrasher Immersive</b> on <b>Sunday 27 December</b> at the Kasbah in Coventry. The listing runs from 15:00 to 03:00, with last entry at 18:00, and the event is 18+ (<a href="https://www.skiddle.com/e/42620756" target="_blank" rel="noopener">Skiddle</a>). The line-up on that page is <a href="/artists/john-ocallaghan">John O'Callaghan</a>, Alex M.O.R.P.H., <a href="/artists/solarstone">Solarstone</a>, Anne Savage, BK, Sam Mitcham, Lostly, Farius and MODEA, plus a special guest (<a href="https://www.skiddle.com/e/42620756" target="_blank" rel="noopener">Skiddle</a>). The promoter says the 2025 edition sold out, so check availability before you plan a trip.</p>`,
+        },
+        {
+          heading: '31 December: Above & Beyond at 1015 Folsom, San Francisco',
+          body: `<p>Above & Beyond play New Year's Eve at <b>1015 Folsom</b> in San Francisco, billed as a celebration of 40 years of the club. Doors and start are listed at 20:00, finishing at 02:00, and it is 21+ (<a href="https://de.ra.co/events/2552124" target="_blank" rel="noopener">Resident Advisor</a>). Resident Advisor lists only Above & Beyond on the bill, so I cannot tell you about support acts or set length. It is a small club room, so expect it to be tight.</p>`,
+        },
+        {
+          heading: '31 December: Tiësto at LIV, Las Vegas',
+          body: `<p><a href="/artists/tiesto">Tiësto</a> closes his 2026 residency at LIV in Fontainebleau Las Vegas on New Year's Eve (<a href="https://www.livnightclub.com/tiesto-livlasvegas/" target="_blank" rel="noopener">LIV</a>). A Las Vegas listings site gives the time as 22:30 (<a href="https://nocovervegas.com/events/liv-december-2026" target="_blank" rel="noopener">NoCoverVegas</a>). I have no information on how trance-heavy the set will be, so go for the name and the room rather than a specific sound.</p>`,
+        },
+        {
+          heading: 'If you are staying home: Year Mix on video',
+          body: `<p>Armin van Buuren's <a href="/blog/asot-year-mix-2026-december-11">A State of Trance Year Mix 2026</a> gets its full video mix on his YouTube channel on 31 December (<a href="https://edmhousenetwork.com/armin-van-buuren-celebrates-25-years-of-asot-with-year-mix/" target="_blank" rel="noopener">EDM House Network</a>). It is a free way to spend the evening before midnight, and the full track list is in our article.</p>`,
+        },
+        {
+          heading: 'What I could not confirm',
+          body: `<p>EngineRooms in Southampton has a Boxing Day show on 26 December, but the venue's own listing says only "secret headliner" (<a href="https://www.skiddle.com/whats-on/Southampton/EngineRooms/EngineRooms-Southampton-Secret-Boxing-Day-Headliner/42424548/" target="_blank" rel="noopener">Skiddle</a>). One aggregator names a trance veteran for it, so treat that name as unconfirmed until the venue says so. A 26 December Hamburg night with Cosmic Gate and Giuseppe Ottaviani appears on one trance calendar, and I could not find a second source. Check the promoter's page before booking anything for either.</p>`,
+        },
+      ],
+    },
+    ja: {
+      title: '2026年のクリスマス〜大晦日、トランスで確認できた公演',
+      description: '12月27日〜大晦日に確認できたトランス公演：コベントリーのGatecrasher Immersive、サンフランシスコのAbove & Beyond、ラスベガスのTiësto。未確認の情報も正直に整理。',
+      excerpt: '12月27日のGatecrasher Immersive、大晦日のAbove & BeyondとTiësto、確認できなかったこと。',
+      content: [
+        {
+          heading: '結論',
+          body: `<p>クリスマス週のトランスは静かですが、ゼロではありません。確認できた範囲では、12月24日と25日の公演は見つかりませんでした。確かめられたのは、12月27日のコベントリーから始まり、大晦日の<a href="/artists/above-and-beyond">Above & Beyond</a>（サンフランシスコ）と<a href="/artists/tiesto">Tiësto</a>（ラスベガス）で締まる流れです。遠征できない方向けに、12月31日には動画の公開もあります。</p>`,
+        },
+        {
+          heading: '12月27日：Gatecrasher Immersive（コベントリー）',
+          body: `<p>イギリスで丸一日トランスを聴ける公演は、12月27日（日）にコベントリーのKasbahで開かれる<b>Gatecrasher Immersive</b>です。時間は15:00〜翌3:00、最終入場は18:00、18歳以上です（<a href="https://www.skiddle.com/e/42620756" target="_blank" rel="noopener">Skiddle</a>）。同ページのラインナップは、<a href="/artists/john-ocallaghan">John O'Callaghan</a>、Alex M.O.R.P.H.、<a href="/artists/solarstone">Solarstone</a>、Anne Savage、BK、Sam Mitcham、Lostly、Farius、MODEAで、ほかにスペシャルゲストがいます（<a href="https://www.skiddle.com/e/42620756" target="_blank" rel="noopener">Skiddle</a>）。主催者は2025年版が完売したと書いているので、遠征の前に空きを確認してください。</p>`,
+        },
+        {
+          heading: '12月31日：Above & Beyond（サンフランシスコ 1015 Folsom）',
+          body: `<p>Above & Beyondは大晦日に、サンフランシスコの<b>1015 Folsom</b>で出演します。クラブ開業40周年を祝う催しとして告知されています。時間は20:00〜翌2:00、21歳以上です（<a href="https://de.ra.co/events/2552124" target="_blank" rel="noopener">Resident Advisor</a>）。日本時間では1月1日の13:00ごろからです。Resident Advisorに載っている出演者はAbove & Beyondだけで、サポートの顔ぶれやセットの長さは確認できませんでした。小さなクラブなので、混み合うことは覚悟しておいてください。</p>`,
+        },
+        {
+          heading: '12月31日：Tiësto（ラスベガス LIV）',
+          body: `<p><a href="/artists/tiesto">Tiësto</a>は、2026年のレジデンシーをFontainebleau Las VegasのLIVで大晦日に締めくくります（<a href="https://www.livnightclub.com/tiesto-livlasvegas/" target="_blank" rel="noopener">LIV</a>）。ラスベガスの情報サイトは開始を22:30としています（<a href="https://nocovervegas.com/events/liv-december-2026" target="_blank" rel="noopener">NoCoverVegas</a>）。日本時間では1月1日の15:30ごろです。セットがどのくらいトランス寄りになるかは確認できませんでした。特定の音を期待するより、名前と会場の雰囲気で選ぶのがよさそうです。</p>`,
+        },
+        {
+          heading: '家で過ごすなら：Year Mixの動画',
+          body: `<p>Armin van Buurenの<a href="/blog/asot-year-mix-2026-december-11">A State of Trance Year Mix 2026</a>は、12月31日に彼のYouTubeチャンネルでフル動画が公開されます（<a href="https://edmhousenetwork.com/armin-van-buuren-celebrates-25-years-of-asot-with-year-mix/" target="_blank" rel="noopener">EDM House Network</a>）。年越し前に無料で楽しめます。トラックリストは当サイトの記事にあります。</p>`,
+        },
+        {
+          heading: '確認できなかったこと',
+          body: `<p>サウサンプトンのEngineRoomsでは12月26日にボクシングデーの公演がありますが、会場自身のページには「シークレットヘッドライナー」とだけ書かれています（<a href="https://www.skiddle.com/whats-on/Southampton/EngineRooms/EngineRooms-Southampton-Secret-Boxing-Day-Headliner/42424548/" target="_blank" rel="noopener">Skiddle</a>）。あるまとめサイトは大物の名前を挙げていますが、会場が発表するまでは未確認として扱ってください。また、12月26日にハンブルクでCosmic GateとGiuseppe Ottavianiが出演する夜が、あるトランス系カレンダーに載っていましたが、2つ目の情報源は見つかりませんでした。どちらも、予約の前に主催者のページを確認してください。</p>`,
+        },
+      ],
+    },
+  }
 ];
