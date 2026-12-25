@@ -2509,43 +2509,51 @@ export const posts14 = [
   {
     slug: 'asot-top-50-2026-countdown',
     date: '2026-12-25',
-    readTime: 1,
+    readTime: 4,
     tags: ['asot', 'armin-van-buuren', 'radio'],
     en: {
-      title: 'ASOT Top 50 of 2026: The Christmas Eve Countdown',
-      description: 'A State of Trance counted down the listeners\' Top 50 of 2026 on 24 December. Here is what the episode is and where to find the tracklist.',
-      excerpt: 'A State of Trance counted down the listeners\' Top 50 of 2026 on Christmas Eve, ending with the Tune of the Year.',
+      title: 'ASOT Top 50 of 2026: Full Ranking and Tune of the Year',
+      description: 'The full A State of Trance Top 50 of 2026 from the Christmas Eve countdown, from No. 50 to No. 1, with the Tune of the Year.',
+      excerpt: 'The complete Top 50 of 2026 from the Christmas Eve ASOT countdown, No. 50 to No. 1.',
       content: [
         {
-          heading: 'What it is',
-          body: `<p>On 24 December, A State of Trance counted down the listeners' Top 50 of 2026, finishing with the Tune of the Year. It is listed as episode 1309 (<a href="https://tranceattack.net/a-state-of-trance-1309/" target="_blank" rel="noopener">Trance Attack</a>).</p>`,
+          heading: 'The episode',
+          body: `<p>On 24 December, A State of Trance counted down the listeners' Top 50 of 2026, listed as episode 1309 (<a href="https://tranceattack.net/a-state-of-trance-1309/" target="_blank" rel="noopener">Trance Attack</a>). <a href="/artists/richard-durand">Richard Durand</a>, <a href="/artists/armin-van-buuren">Armin van Buuren</a> and Dicosis won Tune of the Year 2026 with "Always You", the anthem for ASOT 2026 ELEVATION (<a href="https://tranceattack.net/asot-tune-of-the-year-2026/" target="_blank" rel="noopener">Trance Attack</a>). The tracklist page also credits <a href="/artists/ruben-de-ronde">Ruben de Ronde</a> and <a href="/artists/ferry-corsten">Ferry Corsten</a> (<a href="https://www.1001tracklists.com/tracklist/1dfdn5r1/armin-van-buuren-ruben-de-ronde-ferry-corsten-a-state-of-trance-1309-top-50-of-2026-special-2026-12-24.html" target="_blank" rel="noopener">1001Tracklists</a>).</p>`,
         },
         {
-          heading: 'Who is on the episode',
-          body: `<p>The tracklist page credits <a href="/artists/armin-van-buuren">Armin van Buuren</a> together with <a href="/artists/ruben-de-ronde">Ruben de Ronde</a> and <a href="/artists/ferry-corsten">Ferry Corsten</a> (<a href="https://www.1001tracklists.com/tracklist/1dfdn5r1/armin-van-buuren-ruben-de-ronde-ferry-corsten-a-state-of-trance-1309-top-50-of-2026-special-2026-12-24.html" target="_blank" rel="noopener">1001Tracklists</a>). Armin also plays his own personal Top 5 of 2026 (<a href="https://tranceattack.net/a-state-of-trance-1309/" target="_blank" rel="noopener">Trance Attack</a>).</p>`,
+          heading: 'The full Top 50 of 2026',
+          body: `<p>Counted down from No. 50 to No. 1. Source: <a href="https://www.1001tracklists.com/tracklist/1dfdn5r1/armin-van-buuren-ruben-de-ronde-ferry-corsten-a-state-of-trance-1309-top-50-of-2026-special-2026-12-24.html" target="_blank" rel="noopener">1001Tracklists</a>; the order of No. 24 to No. 2 matches <a href="https://tranceattack.net/a-state-of-trance-1309/" target="_blank" rel="noopener">Trance Attack</a>.</p><ol reversed><li>Aly &amp; Fila with Ferry Tayle – Napoleon (Ciaran McAuley Remix)</li><li>Ben Gold – My Path Leads To You</li><li>BiXX – Yes I Can (Mark Sherry Remix)</li><li>SEVEK – Dark Love (XiJaro &amp; Pitch Remix)</li><li>Paul van Dyk &amp; Ciaran McAuley – When I Found You</li><li>Ronski Speed – Nuru Mpya</li><li>Armin van Buuren – Fathers and Sons (OTTAGON Remix)</li><li>R3HAB &amp; ARTBAT – Dramma</li><li>Daxson &amp; JKult – Resilience</li><li>Ginchy – Who Do You Love</li><li>Richard Durand &amp; Brittany Egbert – Move</li><li>Ruben de Ronde &amp; Amber Revival – River In Me</li><li>Bryan Kearney &amp; Out Of The Dust ft. Plumb – Take This (Paul Webster Remix)</li><li>Ferry Corsten – Persiste</li><li>Armin van Buuren x Douwe Bob – What If I Told You (Rising Star Remix)</li><li>Factor B &amp; Lostly pres. Lost Minds – Echoes Of A Past Life</li><li>KI/KI – 5AM</li><li>XiJaro &amp; Pitch – Wide Awake (Without You)</li><li>Above &amp; Beyond – Nights Like This</li><li>Armin van Buuren &amp; Silver Panda – Here In My Arms (Enjoy The Silence)</li><li>John O'Callaghan – Music Takes Me Higher (Allen Watts Remix)</li><li>Aly &amp; Fila with Ferry Tayle – Take Me Higher (Mirage Remix)</li><li>Gareth Emery ft. Maria Lynn – We'll Be OK</li><li>Armin van Buuren ft. Poppy Baskcomb – Take Me Home (Rising Star Remix)</li><li>Ruben de Ronde &amp; York &amp; Angel City &amp; NRG2000 – Slip Away</li><li>David Forbes &amp; Sue McLaren – Satellite</li><li>Above &amp; Beyond – Sun In Your Eyes (Marsh Remix)</li><li>Ferry Corsten &amp; Leon Bolier &amp; Mostly Cloudy – Bring Me Back To Life</li><li>Giuseppe Ottaviani &amp; Billy Gillies – Doves</li><li>onTune pres. Ontra ft. Syamel – Father's Love</li><li>Armin van Buuren – I Live For That Energy (ASOT 800 Theme) (Dan Harrison Remix)</li><li>Ferry Corsten &amp; Ruben de Ronde pres. NRG2000 &amp; AVIRA – Rise Up</li><li>Bryan Kearney – Forevermore</li><li>Giuseppe Ottaviani ft. Diana Goldberg – Hold On</li><li>Tiësto &amp; Brieanna Grace – Beautiful Places</li><li>Armin van Buuren &amp; Adam Beyer – No Mercy</li><li>Giuseppe Ottaviani &amp; Dicosis – Run Away</li><li>Above &amp; Beyond &amp; Justine Suissa – When I Look In Your Eyes</li><li>Armin van Buuren – Sonic Samba (Rising Star Remix)</li><li>Giuseppe Ottaviani &amp; Andrew Rayel ft. Alessia Labate – How Do We Know</li><li>Ferry Tayle &amp; Tonks pres. Mirage – Remember The Future</li><li>Above &amp; Beyond ft. Zoë Johnston – Quicksand (Don't Go) (Ben Nicky Remix)</li><li>Armin van Buuren &amp; Argy ft. Marlo Rex – Like A Child</li><li>Bryan Kearney &amp; Modeā – Ready To Fly</li><li>Armin van Buuren &amp; Alle Farben ft. ROSY – Lost In Time</li><li>Giuseppe Ottaviani &amp; Ilan Bluestone – Together Again</li><li>Richard Durand &amp; RinatNevo – Goodbye My Love</li><li>Armin van Buuren ft. SACHA – Everlasting (Rising Star Remix)</li><li>Key4050 &amp; Bo Bruce – Empty Space</li><li><b>Armin van Buuren &amp; Richard Durand &amp; Dicosis – Always You (ASOT 2026 ELEVATION Anthem)</b></li></ol>`,
         },
         {
-          heading: 'Listen without spoilers',
-          body: `<p>The Tune of the Year is saved for the end, so the episode is best heard from the start. The full results are on the tracklist pages above if you want them. For more year-end listening, see <a href="/blog/asot-year-mix-2026-december-11">A State of Trance Year Mix 2026</a>; its full video mix is due on YouTube on 31 December.</p>`,
+          heading: 'Armin's Top 5 of 2026',
+          body: `<p>Armin also played his own Top 5: Mirage – Remember The Future, Jon Mangan – Aether, Armin van Buuren ft. SACHA – Everlasting (Rising Star Remix), SEVEK – Dark Love and Ginchy – Who Do You Love (<a href="https://tranceattack.net/a-state-of-trance-1309/" target="_blank" rel="noopener">Trance Attack</a>).</p>`,
+        },
+        {
+          heading: 'More year-end listening',
+          body: `<p>See <a href="/blog/asot-year-mix-2026-december-11">A State of Trance Year Mix 2026</a>, built partly from the same Tune of the Year vote. Its full video mix is due on YouTube on 31 December.</p>`,
         },
       ],
     },
     ja: {
-      title: 'ASOT Top 50 of 2026：クリスマスイブのカウントダウン',
-      description: 'A State of Trance が12月24日に2026年のリスナー投票Top 50をカウントダウン。エピソードの紹介とトラックリストの場所をまとめました。',
-      excerpt: 'クリスマスイブに、2026年のリスナー投票Top 50がカウントダウンされ、最後にTune of the Yearが発表されました。',
+      title: 'ASOT Top 50 of 2026：全50曲ランキングとTune of the Year',
+      description: 'クリスマスイブのA State of Trance Top 50カウントダウンの全順位を、50位から1位まで掲載。Tune of the Yearも紹介します。',
+      excerpt: 'クリスマスイブのASOTカウントダウン、2026年Top 50の全順位です。',
       content: [
         {
-          heading: 'どんな回？',
-          body: `<p>12月24日、A State of Tranceは2026年のリスナー投票Top 50をカウントダウンし、最後にTune of the Yearを発表しました。エピソード番号は1309と記載されています（<a href="https://tranceattack.net/a-state-of-trance-1309/" target="_blank" rel="noopener">Trance Attack</a>）。</p>`,
+          heading: 'エピソードについて',
+          body: `<p>12月24日、A State of Tranceは2026年のリスナー投票Top 50をカウントダウンしました。エピソード番号は1309と記載されています（<a href="https://tranceattack.net/a-state-of-trance-1309/" target="_blank" rel="noopener">Trance Attack</a>）。<a href="/artists/richard-durand">Richard Durand</a>、<a href="/artists/armin-van-buuren">Armin van Buuren</a>、Dicosisの「Always You」がTune of the Year 2026に選ばれました。ASOT 2026 ELEVATIONのアンセムです（<a href="https://tranceattack.net/asot-tune-of-the-year-2026/" target="_blank" rel="noopener">Trance Attack</a>）。トラックリストのページには、<a href="/artists/ruben-de-ronde">Ruben de Ronde</a>と<a href="/artists/ferry-corsten">Ferry Corsten</a>の名前もあります（<a href="https://www.1001tracklists.com/tracklist/1dfdn5r1/armin-van-buuren-ruben-de-ronde-ferry-corsten-a-state-of-trance-1309-top-50-of-2026-special-2026-12-24.html" target="_blank" rel="noopener">1001Tracklists</a>）。</p>`,
         },
         {
-          heading: '出演',
-          body: `<p>トラックリストのページには、<a href="/artists/armin-van-buuren">Armin van Buuren</a>に加えて<a href="/artists/ruben-de-ronde">Ruben de Ronde</a>と<a href="/artists/ferry-corsten">Ferry Corsten</a>の名前があります（<a href="https://www.1001tracklists.com/tracklist/1dfdn5r1/armin-van-buuren-ruben-de-ronde-ferry-corsten-a-state-of-trance-1309-top-50-of-2026-special-2026-12-24.html" target="_blank" rel="noopener">1001Tracklists</a>）。Armin自身の2026年Top 5もプレイされています（<a href="https://tranceattack.net/a-state-of-trance-1309/" target="_blank" rel="noopener">Trance Attack</a>）。</p>`,
+          heading: '2026年 Top 50 全順位',
+          body: `<p>50位から1位までのカウントダウン順です。出典は<a href="https://www.1001tracklists.com/tracklist/1dfdn5r1/armin-van-buuren-ruben-de-ronde-ferry-corsten-a-state-of-trance-1309-top-50-of-2026-special-2026-12-24.html" target="_blank" rel="noopener">1001Tracklists</a>で、24位〜2位の並びは<a href="https://tranceattack.net/a-state-of-trance-1309/" target="_blank" rel="noopener">Trance Attack</a>とも一致しています。</p><ol reversed><li>Aly &amp; Fila with Ferry Tayle – Napoleon (Ciaran McAuley Remix)</li><li>Ben Gold – My Path Leads To You</li><li>BiXX – Yes I Can (Mark Sherry Remix)</li><li>SEVEK – Dark Love (XiJaro &amp; Pitch Remix)</li><li>Paul van Dyk &amp; Ciaran McAuley – When I Found You</li><li>Ronski Speed – Nuru Mpya</li><li>Armin van Buuren – Fathers and Sons (OTTAGON Remix)</li><li>R3HAB &amp; ARTBAT – Dramma</li><li>Daxson &amp; JKult – Resilience</li><li>Ginchy – Who Do You Love</li><li>Richard Durand &amp; Brittany Egbert – Move</li><li>Ruben de Ronde &amp; Amber Revival – River In Me</li><li>Bryan Kearney &amp; Out Of The Dust ft. Plumb – Take This (Paul Webster Remix)</li><li>Ferry Corsten – Persiste</li><li>Armin van Buuren x Douwe Bob – What If I Told You (Rising Star Remix)</li><li>Factor B &amp; Lostly pres. Lost Minds – Echoes Of A Past Life</li><li>KI/KI – 5AM</li><li>XiJaro &amp; Pitch – Wide Awake (Without You)</li><li>Above &amp; Beyond – Nights Like This</li><li>Armin van Buuren &amp; Silver Panda – Here In My Arms (Enjoy The Silence)</li><li>John O'Callaghan – Music Takes Me Higher (Allen Watts Remix)</li><li>Aly &amp; Fila with Ferry Tayle – Take Me Higher (Mirage Remix)</li><li>Gareth Emery ft. Maria Lynn – We'll Be OK</li><li>Armin van Buuren ft. Poppy Baskcomb – Take Me Home (Rising Star Remix)</li><li>Ruben de Ronde &amp; York &amp; Angel City &amp; NRG2000 – Slip Away</li><li>David Forbes &amp; Sue McLaren – Satellite</li><li>Above &amp; Beyond – Sun In Your Eyes (Marsh Remix)</li><li>Ferry Corsten &amp; Leon Bolier &amp; Mostly Cloudy – Bring Me Back To Life</li><li>Giuseppe Ottaviani &amp; Billy Gillies – Doves</li><li>onTune pres. Ontra ft. Syamel – Father's Love</li><li>Armin van Buuren – I Live For That Energy (ASOT 800 Theme) (Dan Harrison Remix)</li><li>Ferry Corsten &amp; Ruben de Ronde pres. NRG2000 &amp; AVIRA – Rise Up</li><li>Bryan Kearney – Forevermore</li><li>Giuseppe Ottaviani ft. Diana Goldberg – Hold On</li><li>Tiësto &amp; Brieanna Grace – Beautiful Places</li><li>Armin van Buuren &amp; Adam Beyer – No Mercy</li><li>Giuseppe Ottaviani &amp; Dicosis – Run Away</li><li>Above &amp; Beyond &amp; Justine Suissa – When I Look In Your Eyes</li><li>Armin van Buuren – Sonic Samba (Rising Star Remix)</li><li>Giuseppe Ottaviani &amp; Andrew Rayel ft. Alessia Labate – How Do We Know</li><li>Ferry Tayle &amp; Tonks pres. Mirage – Remember The Future</li><li>Above &amp; Beyond ft. Zoë Johnston – Quicksand (Don't Go) (Ben Nicky Remix)</li><li>Armin van Buuren &amp; Argy ft. Marlo Rex – Like A Child</li><li>Bryan Kearney &amp; Modeā – Ready To Fly</li><li>Armin van Buuren &amp; Alle Farben ft. ROSY – Lost In Time</li><li>Giuseppe Ottaviani &amp; Ilan Bluestone – Together Again</li><li>Richard Durand &amp; RinatNevo – Goodbye My Love</li><li>Armin van Buuren ft. SACHA – Everlasting (Rising Star Remix)</li><li>Key4050 &amp; Bo Bruce – Empty Space</li><li><b>Armin van Buuren &amp; Richard Durand &amp; Dicosis – Always You (ASOT 2026 ELEVATION Anthem)</b></li></ol>`,
         },
         {
-          heading: 'ネタばれなしで楽しむ',
-          body: `<p>Tune of the Yearは最後に発表されるので、頭から通して聴くのがおすすめです。結果を先に知りたい方は、上のトラックリストのページで確認できます。年末の続きは<a href="/blog/asot-year-mix-2026-december-11">A State of Trance Year Mix 2026</a>もどうぞ。フル動画は12月31日にYouTubeで公開予定です。</p>`,
+          heading: 'Armin自身の2026年Top 5',
+          body: `<p>Armin本人のTop 5は、Mirage「Remember The Future」、Jon Mangan「Aether」、Armin van Buuren ft. SACHA「Everlasting (Rising Star Remix)」、SEVEK「Dark Love」、Ginchy「Who Do You Love」です（<a href="https://tranceattack.net/a-state-of-trance-1309/" target="_blank" rel="noopener">Trance Attack</a>）。</p>`,
+        },
+        {
+          heading: '年末の続き',
+          body: `<p><a href="/blog/asot-year-mix-2026-december-11">A State of Trance Year Mix 2026</a>もどうぞ。同じTune of the Yearの投票を一部の元にして作られました。フル動画は12月31日にYouTubeで公開予定です。</p>`,
         },
       ],
     },

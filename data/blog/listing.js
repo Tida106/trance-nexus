@@ -1,9 +1,9 @@
 // Lightweight listing data — no article body content.
 // Newest first. Keep in sync with data/blog/posts.js when adding articles.
 export const listing = [
-  { slug: 'asot-top-50-2026-countdown', date: '2026-12-25', readTime: 1, tags: ['asot', 'armin-van-buuren', 'radio'],
-    en: { title: 'ASOT Top 50 of 2026: The Christmas Eve Countdown', excerpt: 'A State of Trance counted down the listeners\u2019 Top 50 of 2026 on Christmas Eve, ending with the Tune of the Year.' },
-    ja: { title: 'ASOT Top 50 of 2026：クリスマスイブのカウントダウン', excerpt: 'クリスマスイブに、2026年のリスナー投票Top 50がカウントダウンされ、最後にTune of the Yearが発表されました。' } },
+  { slug: 'asot-top-50-2026-countdown', date: '2026-12-25', readTime: 4, tags: ['asot', 'armin-van-buuren', 'radio'],
+    en: { title: 'ASOT Top 50 of 2026: Full Ranking and Tune of the Year', excerpt: 'The complete Top 50 of 2026 from the Christmas Eve ASOT countdown, No. 50 to No. 1.' },
+    ja: { title: 'ASOT Top 50 of 2026：全50曲ランキングとTune of the Year', excerpt: 'クリスマスイブのASOTカウントダウン、2026年Top 50の全順位です。' } },
   { slug: 'trance-events-february-2027-asot-rotterdam-dreamstate-australia', date: '2026-12-24', readTime: 3, tags: ['events', 'asot', 'tiesto', 'armin-van-buuren'],
     en: { title: 'Trance in February 2027: Tiësto in Australia, then A State of Trance Rotterdam', excerpt: 'Tiësto\u2019s trance set at Dreamstate Australia on 6\u20137 February, then A State of Trance Rotterdam on 26\u201327 February.' },
     ja: { title: '2027年2月のトランス：オーストラリアのTiësto、そしてA State of Trance Rotterdam', excerpt: '2月6〜7日のDreamstate AustraliaでのTiëstoのトランスセット、2月26〜27日のA State of Trance Rotterdam。' } },
