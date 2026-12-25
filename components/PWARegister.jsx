@@ -107,33 +107,31 @@ export default function PWARegister() {
     <div
       role="dialog"
       aria-label={isJA ? 'アプリとしてインストール' : 'Install as app'}
-      className={`fixed ${cookieOpen ? 'bottom-28' : 'bottom-4'} right-4 z-50 w-64 rounded-xl border border-white/70 p-3 flex flex-col gap-1.5 backdrop-blur-xl shadow-[0_10px_40px_rgba(30,60,140,0.35),0_0_24px_rgba(91,168,255,0.45)] bg-[linear-gradient(135deg,rgba(255,255,255,0.92),rgba(226,234,248,0.88))]`}
+      className={`fixed ${cookieOpen ? 'bottom-28' : 'bottom-4'} right-4 z-50 w-[15rem] max-w-[calc(100vw-2rem)] rounded-xl border border-white/70 py-2 pl-3 pr-2 flex items-center gap-2.5 backdrop-blur-xl shadow-[0_6px_24px_rgba(30,60,140,0.30),0_0_16px_rgba(91,168,255,0.40)] bg-[linear-gradient(135deg,rgba(255,255,255,0.92),rgba(226,234,248,0.88))]`}
     >
-      <div className="font-bebas text-base tracking-widest text-[#1E2A4A]">
-        {isJA ? 'アプリとして追加' : 'INSTALL TRANCE NEXUS'}
+      <div className="flex-1 min-w-0">
+        <div className="font-bebas text-sm tracking-widest text-[#1E2A4A] leading-tight">
+          {isJA ? 'アプリを追加' : 'INSTALL APP'}
+        </div>
+        <p className="text-[11px] text-[#2B3A66] leading-tight mt-0.5">
+          {isJA ? 'オフライン閲覧＆高速起動' : 'Read offline & launch faster.'}
+        </p>
       </div>
-      <p className="text-sm text-[#2B3A66] leading-snug">
-        {isJA
-          ? 'ホーム画面に追加してオフラインでも記事を読めるようにします。'
-          : 'Add to your home screen to read articles offline and launch faster.'}
-      </p>
-      <div className="flex gap-2 mt-0.5">
-        <button
-          type="button"
-          onClick={handleInstall}
-          className="font-bebas text-sm tracking-widest px-4 py-1.5 rounded-lg border border-white/60 bg-gradient-to-r from-[#2B7EE0] to-[#5BA8FF] text-white shadow-[0_0_16px_rgba(91,168,255,0.6)] hover:brightness-110 transition-all"
-        >
-          {isJA ? 'インストール' : 'INSTALL'}
-        </button>
-        <button
-          type="button"
-          onClick={handleDismiss}
-          className="font-bebas text-sm tracking-widest px-4 py-1.5 rounded-lg border border-[#2B7EE0]/40 text-[#1E2A4A] hover:bg-[#2B7EE0]/10 transition-all"
-          aria-label={isJA ? '閉じる' : 'Dismiss'}
-        >
-          {isJA ? 'あとで' : 'NOT NOW'}
-        </button>
-      </div>
+      <button
+        type="button"
+        onClick={handleInstall}
+        className="font-bebas text-sm tracking-widest px-3 py-1 rounded-lg border border-white/60 bg-gradient-to-r from-[#2B7EE0] to-[#5BA8FF] text-white shadow-[0_0_12px_rgba(91,168,255,0.6)] hover:brightness-110 transition-all"
+      >
+        {isJA ? '追加' : 'INSTALL'}
+      </button>
+      <button
+        type="button"
+        onClick={handleDismiss}
+        className="w-6 h-6 flex items-center justify-center rounded-full text-[#2B3A66] hover:bg-[#2B7EE0]/10 transition-all text-base leading-none"
+        aria-label={isJA ? '閉じる' : 'Dismiss'}
+      >
+        ×
+      </button>
     </div>
   );
 }
