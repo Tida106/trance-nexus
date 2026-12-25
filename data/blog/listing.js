@@ -1,6 +1,9 @@
 // Lightweight listing data — no article body content.
 // Newest first. Keep in sync with data/blog/posts.js when adding articles.
 export const listing = [
+  { slug: 'asot-top-50-2026-tune-of-the-year-always-you', date: '2026-12-25', readTime: 2, tags: ['asot', 'armin-van-buuren', 'radio'],
+    en: { title: 'ASOT Top 50 of 2026: \u201cAlways You\u201d Wins Tune of the Year', excerpt: '\u201cAlways You\u201d by Armin van Buuren, Richard Durand and Dicosis topped the listeners\u2019 vote in the Christmas Eve Top 50 countdown.' },
+    ja: { title: 'ASOT Top 50 of 2026：「Always You」がTune of the Yearに', excerpt: 'クリスマスイブのTop 50カウントダウンで、「Always You」がリスナー投票1位になりました。' } },
   { slug: 'trance-events-february-2027-asot-rotterdam-dreamstate-australia', date: '2026-12-24', readTime: 3, tags: ['events', 'asot', 'tiesto', 'armin-van-buuren'],
     en: { title: 'Trance in February 2027: Tiësto in Australia, then A State of Trance Rotterdam', excerpt: 'Tiësto\u2019s trance set at Dreamstate Australia on 6\u20137 February, then A State of Trance Rotterdam on 26\u201327 February.' },
     ja: { title: '2027年2月のトランス：オーストラリアのTiësto、そしてA State of Trance Rotterdam', excerpt: '2月6〜7日のDreamstate AustraliaでのTiëstoのトランスセット、2月26〜27日のA State of Trance Rotterdam。' } },
