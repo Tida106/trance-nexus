@@ -380,9 +380,9 @@ body::before {
    blue (#2B7EE0 / #5BA8FF) accents. Gold title keeps its shine with a deep
    navy outline; lasers stay as coloured beams. */
 #top{background:
-  repeating-linear-gradient(0deg,rgba(255,255,255,.0) 0 3px,rgba(60,80,120,.035) 3px 4px),
-  linear-gradient(115deg,rgba(255,255,255,0) 30%,rgba(255,255,255,.9) 42%,rgba(255,255,255,0) 54%),
-  linear-gradient(180deg,#FFFFFF 0%,#F3F6FC 40%,#E3E9F4 75%,#D3DBEA 100%)}
+  repeating-linear-gradient(0deg,rgba(255,255,255,.0) 0 3px,rgba(60,80,120,.02) 3px 4px),
+  linear-gradient(115deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.95) 42%,rgba(255,255,255,0) 56%),
+  linear-gradient(180deg,#FFFFFF 0%,#FAFBFE 45%,#F0F3FA 80%,#E6EBF5 100%)}
 #top .text-accent-peach{color:#2B7EE0!important}
 #top p,#top .text-white{color:#1E2A4A!important}
 #top .gold-metallic{

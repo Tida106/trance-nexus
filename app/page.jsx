@@ -162,27 +162,27 @@ export default function Home() {
           ───────────────────────────────────────────────────────── */}
       <section
         id="top"
-        className="relative z-10 flex flex-col items-center justify-center text-center overflow-hidden pt-[6.5rem] pb-10"
+        className="relative z-10 flex flex-col items-center justify-center text-center overflow-hidden pt-[5.5rem] pb-5"
       >
         <HeroDots />
         <HeroStage />
 
         <div className="relative z-10 px-6 md:px-10 w-full">
-          <div className="font-bebas text-sm tracking-widest text-accent-peach mb-9 animate-in fade-in duration-700">
+          <div className="font-bebas text-sm tracking-widest text-accent-peach mb-4 animate-in fade-in duration-700">
             {t('home.tagline')}
           </div>
 
-          <h1 className="font-bebas text-5xl md:text-7xl lg:text-8xl mb-6 animate-in fade-in slide-in-from-bottom-10 duration-700 delay-100">
+          <h1 className="font-bebas text-5xl md:text-6xl lg:text-7xl mb-2 animate-in fade-in slide-in-from-bottom-10 duration-700 delay-100">
             {/* Holographic wordmark — see .holo-title in app/globals.css. */}
             <span className="holo-title" data-text="TRANCE NEXUS">TRANCE NEXUS</span>
           </h1>
-          <h2 className="font-bebas text-2xl md:text-3xl tracking-[0.25em] mb-6 animate-in fade-in slide-in-from-bottom-10 duration-700 delay-150">
+          <h2 className="font-bebas text-xl md:text-2xl tracking-[0.25em] mb-2 animate-in fade-in slide-in-from-bottom-10 duration-700 delay-150">
             <span className="gold-metallic">{t('home.subtitle')}</span>
           </h2>
 
-          <div className="w-20 h-1 bg-gradient-to-r from-transparent via-accent-orange to-transparent mx-auto my-10" />
+          <div className="w-20 h-1 bg-gradient-to-r from-transparent via-accent-orange to-transparent mx-auto my-4" />
 
-          <p className="text-lg md:text-xl leading-[1.85] tracking-wide text-white max-w-2xl mx-auto mb-12 animate-in fade-in slide-in-from-bottom-10 duration-700 delay-200">
+          <p className="text-base md:text-lg leading-[1.7] tracking-wide text-white max-w-2xl mx-auto mb-5 animate-in fade-in slide-in-from-bottom-10 duration-700 delay-200">
             {t('home.description')}
           </p>
 
@@ -195,7 +195,7 @@ export default function Home() {
               entries with a count of zero are filtered upstream so
               a half-built surface can't accidentally land in the
               hero. */}
-          <div className="flex flex-wrap gap-6 md:gap-9 justify-center mb-5 animate-in fade-in slide-in-from-bottom-10 duration-700 delay-300">
+          <div className="flex flex-wrap gap-6 md:gap-9 justify-center mb-3 animate-in fade-in slide-in-from-bottom-10 duration-700 delay-300">
             {stats.map((stat, i) => (
               <div key={i} className="text-center">
                 <div className="font-bebas text-xl md:text-2xl text-[#F4E5A8] drop-shadow-lg mb-0.5">
@@ -208,7 +208,7 @@ export default function Home() {
             ))}
           </div>
 
-          <div className="mb-4 animate-in fade-in slide-in-from-bottom-10 duration-700 delay-[250ms]">
+          <div className="mb-1 animate-in fade-in slide-in-from-bottom-10 duration-700 delay-[250ms]">
             <HeroSearchBar />
           </div>
 

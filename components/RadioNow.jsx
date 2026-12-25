@@ -82,7 +82,7 @@ export default function RadioNow({ isJA }) {
   };
 
   return (
-    <section id="radio-now" className="relative z-10 px-6 md:px-12 py-8" aria-label={isJA ? '最新のラジオ配信' : 'Fresh radio episodes'}>
+    <section id="radio-now" className="relative z-10 px-6 md:px-12 py-5" aria-label={isJA ? '最新のラジオ配信' : 'Fresh radio episodes'}>
       <div className="max-w-7xl mx-auto" style={{ minHeight: 150 }}>
         {items && (
           <>
