@@ -162,7 +162,7 @@ export default function Home() {
           ───────────────────────────────────────────────────────── */}
       <section
         id="top"
-        className="relative z-10 min-h-screen flex flex-col items-center justify-center text-center overflow-hidden pt-[6.5rem] pb-16"
+        className="relative z-10 flex flex-col items-center justify-center text-center overflow-hidden pt-[6.5rem] pb-10"
       >
         <HeroDots />
         <HeroStage />
@@ -191,26 +191,27 @@ export default function Home() {
               SearchModal as the navbar trigger; the modal chunk is
               dynamic-imported so it doesn't ship in the home-page
               first paint. */}
-          <div className="mb-12 animate-in fade-in slide-in-from-bottom-10 duration-700 delay-[250ms]">
-            <HeroSearchBar />
-          </div>
-
           {/* Stats counter — already real, never fabricated. Stat
               entries with a count of zero are filtered upstream so
               a half-built surface can't accidentally land in the
               hero. */}
-          <div className="flex flex-wrap gap-8 md:gap-12 justify-center animate-in fade-in slide-in-from-bottom-10 duration-700 delay-300">
+          <div className="flex flex-wrap gap-6 md:gap-9 justify-center mb-5 animate-in fade-in slide-in-from-bottom-10 duration-700 delay-300">
             {stats.map((stat, i) => (
               <div key={i} className="text-center">
-                <div className="font-bebas text-3xl md:text-4xl text-[#F4E5A8] drop-shadow-lg mb-2">
+                <div className="font-bebas text-xl md:text-2xl text-[#F4E5A8] drop-shadow-lg mb-0.5">
                   {stat.value}
                 </div>
-                <div className="text-xs md:text-sm tracking-widest text-white uppercase">
+                <div className="text-[10px] md:text-xs tracking-widest text-white uppercase">
                   {stat.label}
                 </div>
               </div>
             ))}
           </div>
+
+          <div className="mb-4 animate-in fade-in slide-in-from-bottom-10 duration-700 delay-[250ms]">
+            <HeroSearchBar />
+          </div>
+
 
         </div>
 
