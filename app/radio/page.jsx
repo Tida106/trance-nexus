@@ -6,6 +6,7 @@ import Footer from '@/components/Footer';
 import { useState } from 'react';
 import { useTranslation } from '@/lib/useTranslation';
 import radio from '@/data/radio.json';
+import radioLinks from '@/data/radio-links.json';
 
 // Neon accent per card (17 shows, no repeats). RGB triplets for rgba(var(--c), a).
 const CARD_THEMES = [
@@ -124,16 +125,24 @@ export default function RadioPage() {
                   ))}
                 </div>
 
-                {show.url && (
-                  <a
-                    href={show.url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="relative inline-block font-bebas text-sm tracking-widest mt-3 px-5 py-2 rounded-lg font-bold text-[#041424] bg-[rgb(var(--c))] shadow-[0_0_16px_rgba(var(--c),0.53)] transition-all duration-300 hover:brightness-110 hover:shadow-[0_0_26px_rgba(var(--c),0.8)]"
-                  >
-                    ▶ {t('radio.listen')}
-                  </a>
-                )}
+                {(() => {
+                  const L = radioLinks[show.name] || {};
+                  const yt = L.yt || `https://www.youtube.com/results?search_query=${encodeURIComponent(`${show.name} ${show.dj}`)}`;
+                  const web = 'web' in L ? L.web : show.url;
+                  const ja = language === 'ja';
+                  return (
+                    <div className="rb-row">
+                      <a href={yt} target="_blank" rel="noopener noreferrer" className="rb-yt">
+                        <span><span className="rb-eq" aria-hidden="true"><u /><u /><u /><u /></span>{ja ? 'YouTubeで聴く' : 'LISTEN ON YOUTUBE'}</span>
+                      </a>
+                      {web && (
+                        <a href={web} target="_blank" rel="noopener noreferrer" className="rb-web">
+                          <span>{ja ? '公式サイト' : 'WEBSITE'}</span>
+                        </a>
+                      )}
+                    </div>
+                  );
+                })()}
               </div>
               );
             })}
