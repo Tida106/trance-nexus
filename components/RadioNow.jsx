@@ -104,19 +104,22 @@ export default function RadioNow({ isJA }) {
                 const title = ep && ep.title ? (isJA ? ep.titleJa : ep.title) : it.show.genre;
                 const [, m, d] = ep ? ep.date.split('-') : [];
                 const when = ep ? (isJA ? `${Number(m)}/${Number(d)}` : `${Number(d)} ${MONTHS[Number(m) - 1]}`) : '';
+                const q = ep ? `${it.show.name} ${String(ep.ep).padStart(3, '0')}` : it.show.name;
+                const yt = `https://www.youtube.com/results?search_query=${encodeURIComponent(q)}`;
                 return (
-                  <Link key={it.show.name} href="/radio" className="rn-card rn-v" style={{ '--c': col.c, '--l': col.l, '--d': col.d }}>
+                  <a key={it.show.name} href={yt} target="_blank" rel="noopener" className="rn-card rn-v" style={{ '--c': col.c, '--l': col.l, '--d': col.d }}>
                     <span className="rn-tg">{tag}</span>
                     <span className="rn-nm block font-bebas">{it.show.name}</span>
                     <span className="rn-ti block">{title}</span>
                     <span className="rn-mt block">{it.show.dj}{when ? ` · ${when}` : ''}</span>
+                    <span className="rn-yt">▶ {isJA ? 'YouTubeで見る' : 'Watch on YouTube'}</span>
                     {ep && (
                       <>
                         <span className="rn-disc" aria-hidden="true" />
                         <span className="rn-dn font-bebas" aria-label={`Episode ${ep.ep}`}>#{String(ep.ep).padStart(3, '0')}</span>
                       </>
                     )}
-                  </Link>
+                  </a>
                 );
               })}
             </div>
