@@ -628,3 +628,5 @@ background:repeating-radial-gradient(circle,rgba(255,255,255,.3) 0 1.5px,rgba(25
 @keyframes rnSpin{to{transform:rotate(360deg)}}
 @media (prefers-reduced-motion:reduce){#radio-now .rn-disc{animation:none}}
 #radio-now .rn-yt{position:relative;z-index:1;display:inline-block;margin-top:10px;font-size:12px;font-weight:700;letter-spacing:.06em;color:var(--d);background:#fff;padding:3px 12px;border-radius:999px;box-shadow:0 2px 0 rgba(0,0,0,.12)}
+@media (min-width:1024px){#top{min-height:calc(100svh - var(--rn-h,291px))}}
+@media (min-width:1024px) and (max-width:1399px){#top{--rn-h:313px}}
