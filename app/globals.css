@@ -610,3 +610,20 @@ html:has(#blog-post[data-theme="culture"]){background:radial-gradient(900px 420p
 @keyframes swayB{from{translate:0 26px;scale:1.1}to{translate:0 -26px;scale:1}}
 #radio-now>div{position:relative;z-index:1}
 @media (prefers-reduced-motion:reduce){#radio-now::before,#radio-now::after{animation:none}}
+
+/* Fresh Episodes: per-show colour cards with spinning vinyl */
+#radio-now .rn-v{position:relative;display:block!important;overflow:hidden;min-height:158px;padding:16px 18px!important;border-radius:24px!important;color:#fff;border:0!important;
+background:radial-gradient(200px 180px at 90% 50%,rgba(255,255,255,.35),transparent 70%),linear-gradient(120deg,var(--c),var(--l))!important;
+box-shadow:0 10px 24px color-mix(in srgb,var(--c) 40%,transparent),inset 0 2px 0 rgba(255,255,255,.55)!important}
+#radio-now .rn-v:hover{transform:translateY(-3px)!important;box-shadow:0 14px 30px color-mix(in srgb,var(--c) 52%,transparent),inset 0 2px 0 rgba(255,255,255,.55)!important}
+#radio-now .rn-v:active{transform:translateY(1px)!important}
+#radio-now .rn-tg{display:inline-block;position:relative;z-index:1;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;background:rgba(255,255,255,.28);padding:2px 10px;border-radius:999px}
+#radio-now .rn-nm{position:relative;z-index:1;margin-top:12px;font-size:26px;line-height:1.05;letter-spacing:.05em;max-width:68%;color:#fff!important;text-shadow:0 2px 0 rgba(0,0,0,.16)!important}
+#radio-now .rn-ti{position:relative;z-index:1;margin-top:8px;font-weight:700;font-size:15px;max-width:64%;text-shadow:0 1px 0 rgba(0,0,0,.14)}
+#radio-now .rn-mt{position:relative;z-index:1;margin-top:3px;font-size:13px;max-width:64%;color:#fff;text-shadow:0 1px 0 rgba(0,0,0,.14)}
+#radio-now .rn-disc{position:absolute;right:-42px;top:50%;width:160px;height:160px;margin-top:-80px;border-radius:50%;border:3px solid rgba(255,255,255,.7);
+background:repeating-radial-gradient(circle,rgba(255,255,255,.3) 0 1.5px,rgba(255,255,255,.05) 1.5px 5px);animation:rnSpin 14s linear infinite;will-change:transform}
+#radio-now .rn-disc::after{content:"";position:absolute;left:50%;top:50%;width:58px;height:58px;margin:-29px 0 0 -29px;border-radius:50%;background:#fff}
+#radio-now .rn-dn{position:absolute;z-index:2;right:2px;top:50%;width:76px;margin-top:-15px;text-align:center;font-size:26px;line-height:1;letter-spacing:.04em;color:var(--d)}
+@keyframes rnSpin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){#radio-now .rn-disc{animation:none}}
