@@ -2507,53 +2507,45 @@ export const posts14 = [
   }
   ,
   {
-    slug: 'asot-top-50-2026-tune-of-the-year-always-you',
+    slug: 'asot-top-50-2026-countdown',
     date: '2026-12-25',
-    readTime: 2,
+    readTime: 1,
     tags: ['asot', 'armin-van-buuren', 'radio'],
     en: {
-      title: 'ASOT Top 50 of 2026: "Always You" Wins Tune of the Year',
-      description: 'Armin van Buuren, Richard Durand and Dicosis won A State of Trance Tune of the Year 2026 with "Always You" in the Christmas Eve Top 50 countdown.',
-      excerpt: '"Always You" by Armin van Buuren, Richard Durand and Dicosis topped the listeners\' vote in the Christmas Eve Top 50 countdown.',
+      title: 'ASOT Top 50 of 2026: The Christmas Eve Countdown',
+      description: 'A State of Trance counted down the listeners\' Top 50 of 2026 on 24 December. Here is what the episode is and where to find the tracklist.',
+      excerpt: 'A State of Trance counted down the listeners\' Top 50 of 2026 on Christmas Eve, ending with the Tune of the Year.',
       content: [
         {
-          heading: 'The winner',
-          body: `<p><a href="/artists/armin-van-buuren">Armin van Buuren</a>, <a href="/artists/richard-durand">Richard Durand</a> and Dicosis won <b>Tune of the Year 2026</b> with <b>"Always You"</b>, the anthem for A State of Trance 2026 ELEVATION. It topped the listeners' vote in the Christmas Eve countdown (<a href="https://tranceattack.net/asot-tune-of-the-year-2026/" target="_blank" rel="noopener">Trance Attack</a>).</p>`,
+          heading: 'What it is',
+          body: `<p>On 24 December, A State of Trance counted down the listeners' Top 50 of 2026, finishing with the Tune of the Year. It is listed as episode 1309 (<a href="https://tranceattack.net/a-state-of-trance-1309/" target="_blank" rel="noopener">Trance Attack</a>).</p>`,
         },
         {
-          heading: 'The countdown',
-          body: `<p>The Top 50 of 2026 was counted down in a special episode on 24 December, listed as A State of Trance 1309 (<a href="https://tranceattack.net/a-state-of-trance-1309/" target="_blank" rel="noopener">Trance Attack</a>). The tracklist page also credits <a href="/artists/ruben-de-ronde">Ruben de Ronde</a> and <a href="/artists/ferry-corsten">Ferry Corsten</a> alongside Armin (<a href="https://www.1001tracklists.com/tracklist/1dfdn5r1/armin-van-buuren-ruben-de-ronde-ferry-corsten-a-state-of-trance-1309-top-50-of-2026-special-2026-12-24.html" target="_blank" rel="noopener">1001Tracklists</a>). Armin's own No Mercy with Adam Beyer sits at number 15 (<a href="https://www.1001tracklists.com/tracklist/1dfdn5r1/armin-van-buuren-ruben-de-ronde-ferry-corsten-a-state-of-trance-1309-top-50-of-2026-special-2026-12-24.html" target="_blank" rel="noopener">1001Tracklists</a>). Armin's personal Top 5 of 2026 includes his Rising Star remix of Everlasting with SACHA (<a href="https://tranceattack.net/a-state-of-trance-1309/" target="_blank" rel="noopener">Trance Attack</a>).</p>`,
+          heading: 'Who is on the episode',
+          body: `<p>The tracklist page credits <a href="/artists/armin-van-buuren">Armin van Buuren</a> together with <a href="/artists/ruben-de-ronde">Ruben de Ronde</a> and <a href="/artists/ferry-corsten">Ferry Corsten</a> (<a href="https://www.1001tracklists.com/tracklist/1dfdn5r1/armin-van-buuren-ruben-de-ronde-ferry-corsten-a-state-of-trance-1309-top-50-of-2026-special-2026-12-24.html" target="_blank" rel="noopener">1001Tracklists</a>). Armin also plays his own personal Top 5 of 2026 (<a href="https://tranceattack.net/a-state-of-trance-1309/" target="_blank" rel="noopener">Trance Attack</a>).</p>`,
         },
         {
-          heading: 'How it fits with the Year Mix',
-          body: `<p>If "Always You" sounds familiar, it also appears in <a href="/blog/asot-year-mix-2026-december-11">A State of Trance Year Mix 2026</a>, which was built partly from the same Tune of the Year vote. The full video mix of the Year Mix is due on YouTube on 31 December.</p>`,
-        },
-        {
-          heading: 'Not confirmed yet',
-          body: `<p>Resonation Radio announced a Christmas Special for the week after 16 December, built around listeners' all-time favourite Ferry Corsten tracks, but I could not find its tracklist yet. I also could not find anything on a Statement! Radio year mix. I will add both here if they appear.</p>`,
+          heading: 'Listen without spoilers',
+          body: `<p>The Tune of the Year is saved for the end, so the episode is best heard from the start. The full results are on the tracklist pages above if you want them. For more year-end listening, see <a href="/blog/asot-year-mix-2026-december-11">A State of Trance Year Mix 2026</a>; its full video mix is due on YouTube on 31 December.</p>`,
         },
       ],
     },
     ja: {
-      title: 'ASOT Top 50 of 2026：「Always You」がTune of the Yearに',
-      description: 'Armin van Buuren、Richard Durand、Dicosisの「Always You」が、クリスマスイブのTop 50カウントダウンでA State of Trance Tune of the Year 2026に選ばれました。',
-      excerpt: 'クリスマスイブのTop 50カウントダウンで、「Always You」がリスナー投票1位になりました。',
+      title: 'ASOT Top 50 of 2026：クリスマスイブのカウントダウン',
+      description: 'A State of Trance が12月24日に2026年のリスナー投票Top 50をカウントダウン。エピソードの紹介とトラックリストの場所をまとめました。',
+      excerpt: 'クリスマスイブに、2026年のリスナー投票Top 50がカウントダウンされ、最後にTune of the Yearが発表されました。',
       content: [
         {
-          heading: '優勝曲',
-          body: `<p><a href="/artists/armin-van-buuren">Armin van Buuren</a>、<a href="/artists/richard-durand">Richard Durand</a>、Dicosisの「<b>Always You</b>」が<b>Tune of the Year 2026</b>に輝きました。A State of Trance 2026 ELEVATIONのアンセムで、クリスマスイブのカウントダウンでリスナー投票の1位になりました（<a href="https://tranceattack.net/asot-tune-of-the-year-2026/" target="_blank" rel="noopener">Trance Attack</a>）。</p>`,
+          heading: 'どんな回？',
+          body: `<p>12月24日、A State of Tranceは2026年のリスナー投票Top 50をカウントダウンし、最後にTune of the Yearを発表しました。エピソード番号は1309と記載されています（<a href="https://tranceattack.net/a-state-of-trance-1309/" target="_blank" rel="noopener">Trance Attack</a>）。</p>`,
         },
         {
-          heading: 'カウントダウンの内容',
-          body: `<p>2026年のTop 50は、12月24日の特別エピソードでカウントダウンされました。エピソード番号はA State of Trance 1309と記載されています（<a href="https://tranceattack.net/a-state-of-trance-1309/" target="_blank" rel="noopener">Trance Attack</a>）。トラックリストのページには、Armin van Buurenに加えて<a href="/artists/ruben-de-ronde">Ruben de Ronde</a>と<a href="/artists/ferry-corsten">Ferry Corsten</a>の名前も並んでいます（<a href="https://www.1001tracklists.com/tracklist/1dfdn5r1/armin-van-buuren-ruben-de-ronde-ferry-corsten-a-state-of-trance-1309-top-50-of-2026-special-2026-12-24.html" target="_blank" rel="noopener">1001Tracklists</a>）。ArminとAdam Beyerの「No Mercy」は15位です（<a href="https://www.1001tracklists.com/tracklist/1dfdn5r1/armin-van-buuren-ruben-de-ronde-ferry-corsten-a-state-of-trance-1309-top-50-of-2026-special-2026-12-24.html" target="_blank" rel="noopener">1001Tracklists</a>）。Armin本人の2026年Top 5には、SACHAとのEverlastingのRising Starリミックスが入っています（<a href="https://tranceattack.net/a-state-of-trance-1309/" target="_blank" rel="noopener">Trance Attack</a>）。</p>`,
+          heading: '出演',
+          body: `<p>トラックリストのページには、<a href="/artists/armin-van-buuren">Armin van Buuren</a>に加えて<a href="/artists/ruben-de-ronde">Ruben de Ronde</a>と<a href="/artists/ferry-corsten">Ferry Corsten</a>の名前があります（<a href="https://www.1001tracklists.com/tracklist/1dfdn5r1/armin-van-buuren-ruben-de-ronde-ferry-corsten-a-state-of-trance-1309-top-50-of-2026-special-2026-12-24.html" target="_blank" rel="noopener">1001Tracklists</a>）。Armin自身の2026年Top 5もプレイされています（<a href="https://tranceattack.net/a-state-of-trance-1309/" target="_blank" rel="noopener">Trance Attack</a>）。</p>`,
         },
         {
-          heading: 'Year Mixとのつながり',
-          body: `<p>「Always You」は、<a href="/blog/asot-year-mix-2026-december-11">A State of Trance Year Mix 2026</a>にも収録されています。Year Mixは、同じTune of the Yearの投票を一部の元にして作られました。Year Mixのフル動画は、12月31日にYouTubeで公開される予定です。</p>`,
-        },
-        {
-          heading: 'まだ確認できていないこと',
-          body: `<p>Resonation Radioは、12月16日の翌週にクリスマススペシャルを予定していると告知していました。内容はリスナーが選んだFerry Corstenのお気に入りの曲です。ただ、トラックリストはまだ見つかっていません。Statement! Radioのイヤーミックスについても、情報は見つかりませんでした。出てきたらこの記事に追記します。</p>`,
+          heading: 'ネタばれなしで楽しむ',
+          body: `<p>Tune of the Yearは最後に発表されるので、頭から通して聴くのがおすすめです。結果を先に知りたい方は、上のトラックリストのページで確認できます。年末の続きは<a href="/blog/asot-year-mix-2026-december-11">A State of Trance Year Mix 2026</a>もどうぞ。フル動画は12月31日にYouTubeで公開予定です。</p>`,
         },
       ],
     },
