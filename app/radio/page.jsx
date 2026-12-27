@@ -7,6 +7,16 @@ import { useState } from 'react';
 import { useTranslation } from '@/lib/useTranslation';
 import radio from '@/data/radio.json';
 import radioLinks from '@/data/radio-links.json';
+import radioEpisodes from '@/data/radio-episodes.json';
+
+// Latest known episode per show (manually maintained weekly). Shows with a
+// known latest episode float to the top, newest first; the rest keep the
+// original order after them.
+const latestEp = (name) => (radioEpisodes[name] || []).slice().sort((a, b) => b.date.localeCompare(a.date))[0] || null;
+const sortedRadio = radio
+  .map((r, i) => ({ r, i, ep: latestEp(r.name) }))
+  .sort((a, b) => (b.ep?.date || '').localeCompare(a.ep?.date || '') || a.i - b.i)
+  .map((x) => x.r);
 
 // Neon accent per card (17 shows, no repeats). RGB triplets for rgba(var(--c), a).
 const CARD_THEMES = [
@@ -34,8 +44,8 @@ export default function RadioPage() {
   const [selectedTab, setSelectedTab] = useState('all');
 
   const filteredRadio = selectedTab === 'all'
-    ? radio
-    : radio.filter(r => r.freq === selectedTab);
+    ? sortedRadio
+    : sortedRadio.filter(r => r.freq === selectedTab);
 
   return (
     <>
@@ -89,9 +99,18 @@ export default function RadioPage() {
                   className="absolute -right-12 -top-12 w-44 h-44 rounded-full pointer-events-none"
                   style={{ background: `radial-gradient(circle, rgba(${themeColor},0.45) 0%, transparent 70%)` }}
                 />
-                <div className="font-bebas text-xs tracking-widest text-white mb-1">
-                  {show.num}
-                </div>
+                {(() => {
+                  const ep = latestEp(show.name);
+                  if (!ep) return null;
+                  const [, m, d] = ep.date.split('-');
+                  const MON = ['JAN','FEB','MAR','APR','MAY','JUN','JUL','AUG','SEP','OCT','NOV','DEC'];
+                  const when = language === 'ja' ? `${Number(m)}/${Number(d)}` : `${Number(d)} ${MON[Number(m) - 1]}`;
+                  return (
+                    <div className="font-bebas text-[10px] md:text-xs tracking-widest text-white mb-1">
+                      {language === 'ja' ? '最新' : 'LATEST'} · EP #{ep.ep} · {when}
+                    </div>
+                  );
+                })()}
                 <h3 className="font-bebas text-base md:text-2xl tracking-wide md:tracking-widest text-[#F4E5A8] mb-0.5 md:mb-1 leading-tight">
                   {show.name}
                 </h3>
