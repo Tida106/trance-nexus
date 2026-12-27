@@ -127,7 +127,7 @@ export default function TimelineClient() {
         {/* Sticky era nav (jump links) */}
         <nav
           aria-label={isJA ? '年代ナビゲーション' : 'Era navigation'}
-          className="sticky top-[60px] z-20 backdrop-blur bg-dark-header/85 border-y border-[rgba(212,175,55,0.3)]"
+          className="sticky top-[112px] md:top-[60px] z-20 backdrop-blur bg-dark-header/85 border-y border-[rgba(212,175,55,0.3)]"
         >
           <div className="max-w-5xl mx-auto px-3 py-2 flex gap-1.5 overflow-x-auto no-scrollbar">
             {eras.map((era) => {

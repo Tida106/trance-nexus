@@ -630,3 +630,9 @@ background:repeating-radial-gradient(circle,rgba(255,255,255,.3) 0 1.5px,rgba(25
 #radio-now .rn-yt{position:relative;z-index:1;display:inline-block;margin-top:10px;font-size:12px;font-weight:700;letter-spacing:.06em;color:var(--d);background:#fff;padding:3px 12px;border-radius:999px;box-shadow:0 2px 0 rgba(0,0,0,.12)}
 @media (min-width:1024px){#top{min-height:calc(100svh - var(--rn-h,291px))}}
 @media (min-width:1024px) and (max-width:1399px){#top{--rn-h:313px}}
+
+/* Mobile nav is two rows (116px vs 64px): push page content down by the difference. */
+@media (max-width:767px){body{padding-top:52px}}
+@media (max-width:767px){
+html body:has(:is(#top,#artists-page,#events-page,#radio-page,#about-page,#blog-post)) nav[class*="fixed"][aria-label] a.tn-mtab{padding:.5rem 0!important;margin:0!important;border-radius:10px!important;box-shadow:0 2px 0 #9FB0CF,0 3px 6px rgba(30,60,140,.22)!important}
+}
