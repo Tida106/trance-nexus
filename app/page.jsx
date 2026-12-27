@@ -256,24 +256,24 @@ export default function Home() {
           (one card visible at a time, swipe horizontally for more).
           From md: it becomes a 2/3-column grid.
           ───────────────────────────────────────────────────────── */}
-      <section id="latest-posts" className="cv-auto relative z-10 py-20 px-6 md:px-12">
+      <section id="latest-posts" className="cv-auto relative z-10 py-8 md:py-20 px-4 md:px-12">
         <div className="max-w-7xl mx-auto">
-          <div className="mb-8 flex items-end justify-between gap-4 flex-wrap">
+          <div className="mb-4 md:mb-8 flex items-end justify-between gap-3 md:gap-4 flex-wrap">
             <div>
-              <h2 className="font-bebas text-4xl md:text-5xl tracking-wider text-[#F4E5A8] mb-2">
+              <h2 className="font-bebas text-2xl md:text-5xl tracking-wider text-[#F4E5A8] mb-1 md:mb-2">
                 {isJA ? '最新記事' : 'Latest Posts'}
               </h2>
               <div className="w-20 h-1 bg-gradient-to-r from-accent-red via-accent-orange to-transparent" />
             </div>
             <Link
               href="/blog"
-              className="inline-block font-bebas text-xl tracking-widest px-8 py-3.5 rounded-xl border !border-white/80 bg-gradient-to-r from-[#1F6FE0] to-[#4FA3FF] !text-white [&_span]:!text-white shadow-[0_6px_22px_rgba(31,111,224,0.45),inset_0_1px_0_rgba(255,255,255,0.6)] hover:brightness-110 hover:-translate-y-0.5 transition-all"
+              className="inline-block font-bebas text-base md:text-xl tracking-widest px-4 py-2 md:px-8 md:py-3.5 rounded-xl border !border-white/80 bg-gradient-to-r from-[#1F6FE0] to-[#4FA3FF] !text-white [&_span]:!text-white shadow-[0_6px_22px_rgba(31,111,224,0.45),inset_0_1px_0_rgba(255,255,255,0.6)] hover:brightness-110 hover:-translate-y-0.5 transition-all"
             >
               {isJA ? 'すべての記事' : 'All Posts'} →
             </Link>
           </div>
 
-          <div className="md:grid md:grid-cols-2 lg:grid-cols-3 md:gap-5 flex md:block gap-4 overflow-x-auto md:overflow-visible snap-x snap-mandatory pb-4 md:pb-0 -mx-6 md:mx-0 px-6 md:px-0">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3 md:gap-5">
             {latestPosts.map((post, i) => {
               const c = isJA ? post.ja : post.en;
               return (
@@ -281,10 +281,10 @@ export default function Home() {
                   key={post.slug}
                   href={`/blog/${post.slug}`}
                   prefetch={i < 3 ? undefined : false}
-                  className="group bg-white/[0.05] border border-[rgba(212,175,55,0.3)] rounded-sm overflow-hidden hover:border-accent-orange/50 hover:translate-y-[-4px] hover:shadow-xl transition-all block snap-start shrink-0 w-[80vw] sm:w-[60vw] md:w-auto"
+                  className={`group bg-white/[0.05] border border-[rgba(212,175,55,0.3)] rounded-sm overflow-hidden hover:border-accent-orange/50 hover:translate-y-[-4px] hover:shadow-xl transition-all ${i >= 3 ? 'hidden md:block' : 'block'}`}
                 >
                   <div className="h-1.5 bg-gradient-to-r from-accent-red via-accent-orange to-accent-amber" />
-                  <div className="p-7">
+                  <div className="p-4 md:p-7">
                     <div className="flex gap-1.5 flex-wrap mb-2">
                       {post.tags.slice(0, 2).map((tag) => (
                         <span
@@ -295,10 +295,10 @@ export default function Home() {
                         </span>
                       ))}
                     </div>
-                    <h3 className="font-bebas text-2xl tracking-widest text-[#F4E5A8] mb-2 leading-tight group-hover:text-yellow-200 transition-colors line-clamp-2 min-h-[3rem]">
+                    <h3 className="font-bebas text-lg md:text-2xl tracking-widest text-[#F4E5A8] mb-1 md:mb-2 leading-tight group-hover:text-yellow-200 transition-colors line-clamp-2 md:min-h-[3rem]">
                       {c.title}
                     </h3>
-                    <p className="text-lg text-text-light leading-relaxed mb-3 line-clamp-2">
+                    <p className="text-sm md:text-lg text-text-light leading-relaxed mb-2 md:mb-3 line-clamp-2">
                       {c.excerpt}
                     </p>
                     <div className="text-sm text-text-muted tracking-widest">
@@ -318,11 +318,11 @@ export default function Home() {
           editorial sections. Mobile horizontal-scroll snap row,
           desktop 3-column grid. Reuses ArtistCard.
           ───────────────────────────────────────────────────────── */}
-      <section id="artist" className="cv-auto relative z-10 py-20 px-6 md:px-12">
+      <section id="artist" className="cv-auto relative z-10 py-8 md:py-20 px-4 md:px-12">
         <div className="max-w-7xl mx-auto">
-          <div className="mb-8 flex items-end justify-between gap-4 flex-wrap">
+          <div className="mb-4 md:mb-8 flex items-end justify-between gap-3 md:gap-4 flex-wrap">
             <div>
-              <h2 className="font-bebas text-4xl md:text-5xl tracking-wider text-[#F4E5A8] mb-2 flex items-center gap-3 flex-wrap">
+              <h2 className="font-bebas text-2xl md:text-5xl tracking-wider text-[#F4E5A8] mb-1 md:mb-2 flex items-center gap-3 flex-wrap">
                 <span>{t('artists.title')}</span>
                 <span className="font-bebas text-xl tracking-widest px-2.5 py-0.5 rounded-md bg-accent-orange text-black">
                   {artists.length}
@@ -332,7 +332,7 @@ export default function Home() {
             </div>
             <Link
               href="/artists"
-              className="inline-flex items-center gap-3 font-bebas text-xl md:text-2xl tracking-widest px-8 py-3.5 rounded-xl border border-white/80 bg-gradient-to-r from-[#1F6FE0] to-[#4FA3FF] !text-white !border-white/80 [&_span]:!text-white shadow-[0_6px_22px_rgba(31,111,224,0.45),inset_0_1px_0_rgba(255,255,255,0.6)] hover:brightness-110 hover:-translate-y-0.5 transition-all"
+              className="inline-flex items-center gap-2 md:gap-3 font-bebas text-sm md:text-2xl tracking-widest px-4 py-2 md:px-8 md:py-3.5 rounded-xl border border-white/80 bg-gradient-to-r from-[#1F6FE0] to-[#4FA3FF] !text-white !border-white/80 [&_span]:!text-white shadow-[0_6px_22px_rgba(31,111,224,0.45),inset_0_1px_0_rgba(255,255,255,0.6)] hover:brightness-110 hover:-translate-y-0.5 transition-all"
             >
               <span>
                 {isJA
@@ -343,9 +343,9 @@ export default function Home() {
             </Link>
           </div>
 
-          <div className="md:grid md:grid-cols-2 lg:grid-cols-3 md:gap-5 flex md:block gap-4 overflow-x-auto md:overflow-visible snap-x snap-mandatory pb-4 md:pb-0 -mx-6 md:mx-0 px-6 md:px-0">
-            {featuredArtists.map((a) => (
-              <div key={a.slug} className="snap-start shrink-0 w-[80vw] sm:w-[60vw] md:w-auto">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3 md:gap-5">
+            {featuredArtists.map((a, i) => (
+              <div key={a.slug} className={i >= 3 ? 'hidden md:block' : ''}>
                 <ArtistCard artist={a} />
               </div>
             ))}
@@ -402,9 +402,9 @@ export default function Home() {
       {trending.length > 0 && (
         <section id="trending" className="cv-auto relative z-10 py-20 px-6 md:px-12 border-y border-[rgba(212,175,55,0.3)]">
           <div className="max-w-7xl mx-auto">
-            <div className="mb-8 flex items-end justify-between gap-4 flex-wrap">
+            <div className="mb-4 md:mb-8 flex items-end justify-between gap-3 md:gap-4 flex-wrap">
               <div>
-                <h2 className="font-bebas text-4xl md:text-5xl tracking-wider text-[#F4E5A8] mb-2 flex items-center gap-3 flex-wrap">
+                <h2 className="font-bebas text-2xl md:text-5xl tracking-wider text-[#F4E5A8] mb-1 md:mb-2 flex items-center gap-3 flex-wrap">
                   <span>{isJA ? '今週の注目' : 'Trending This Week'}</span>
                   <span className="text-xl">🔥</span>
                 </h2>
@@ -452,7 +452,7 @@ export default function Home() {
         <section id="top-pick" className="cv-auto relative z-10 py-16 px-6 md:px-12">
           <div className="max-w-5xl mx-auto">
             <div className="mb-6">
-              <h2 className="font-bebas text-4xl md:text-5xl tracking-wider text-[#F4E5A8] mb-2 flex items-center gap-3 flex-wrap">
+              <h2 className="font-bebas text-2xl md:text-5xl tracking-wider text-[#F4E5A8] mb-1 md:mb-2 flex items-center gap-3 flex-wrap">
                 <span>{isJA ? '今週のトップ・ピック' : 'Top Pick This Week'}</span>
                 <span className="text-2xl">⭐</span>
               </h2>
@@ -493,7 +493,7 @@ export default function Home() {
         >
           <div className="max-w-7xl mx-auto">
             <div className="mb-8">
-              <h2 className="font-bebas text-4xl md:text-5xl tracking-wider text-[#F4E5A8] mb-2 flex items-center gap-3 flex-wrap">
+              <h2 className="font-bebas text-2xl md:text-5xl tracking-wider text-[#F4E5A8] mb-1 md:mb-2 flex items-center gap-3 flex-wrap">
                 <span>{isJA ? '決定版ランキング' : 'The Definitive Lists'}</span>
                 <span className="text-2xl">🏆</span>
               </h2>
@@ -545,7 +545,7 @@ export default function Home() {
 
             <Link
               href="/category/all-time-best"
-              className="inline-block font-bebas text-xl tracking-widest px-8 py-3.5 rounded-xl border !border-white/80 bg-gradient-to-r from-[#1F6FE0] to-[#4FA3FF] !text-white [&_span]:!text-white shadow-[0_6px_22px_rgba(31,111,224,0.45),inset_0_1px_0_rgba(255,255,255,0.6)] hover:brightness-110 hover:-translate-y-0.5 transition-all"
+              className="inline-block font-bebas text-base md:text-xl tracking-widest px-4 py-2 md:px-8 md:py-3.5 rounded-xl border !border-white/80 bg-gradient-to-r from-[#1F6FE0] to-[#4FA3FF] !text-white [&_span]:!text-white shadow-[0_6px_22px_rgba(31,111,224,0.45),inset_0_1px_0_rgba(255,255,255,0.6)] hover:brightness-110 hover:-translate-y-0.5 transition-all"
             >
               🏆 {isJA ? 'すべての決定版' : 'All Definitive Lists'} →
             </Link>
@@ -563,7 +563,7 @@ export default function Home() {
         <section id="browse-genre" className="cv-auto relative z-10 py-20 px-6 md:px-12">
           <div className="max-w-7xl mx-auto">
             <div className="mb-8">
-              <h2 className="font-bebas text-4xl md:text-5xl tracking-wider text-[#F4E5A8] mb-2">
+              <h2 className="font-bebas text-2xl md:text-5xl tracking-wider text-[#F4E5A8] mb-1 md:mb-2">
                 {isJA ? 'ジャンル別に見る' : 'Browse by Genre'}
               </h2>
               <div className="w-20 h-1 bg-gradient-to-r from-accent-red via-accent-orange to-transparent" />
@@ -610,16 +610,16 @@ export default function Home() {
       {upcomingEvents.length > 0 && (
         <section id="events" className="cv-auto relative z-10 py-20 px-6 md:px-12">
           <div className="max-w-7xl mx-auto">
-            <div className="mb-8 flex items-end justify-between gap-4 flex-wrap">
+            <div className="mb-4 md:mb-8 flex items-end justify-between gap-3 md:gap-4 flex-wrap">
               <div>
-                <h2 className="font-bebas text-4xl md:text-5xl tracking-wider text-[#F4E5A8] mb-2">
+                <h2 className="font-bebas text-2xl md:text-5xl tracking-wider text-[#F4E5A8] mb-1 md:mb-2">
                   {t('events.title')}
                 </h2>
                 <div className="w-20 h-1 bg-gradient-to-r from-accent-red via-accent-orange to-transparent" />
               </div>
               <Link
                 href="/events"
-                className="inline-block font-bebas text-xl tracking-widest px-8 py-3.5 rounded-xl border !border-white/80 bg-gradient-to-r from-[#1F6FE0] to-[#4FA3FF] !text-white [&_span]:!text-white shadow-[0_6px_22px_rgba(31,111,224,0.45),inset_0_1px_0_rgba(255,255,255,0.6)] hover:brightness-110 hover:-translate-y-0.5 transition-all"
+                className="inline-block font-bebas text-base md:text-xl tracking-widest px-4 py-2 md:px-8 md:py-3.5 rounded-xl border !border-white/80 bg-gradient-to-r from-[#1F6FE0] to-[#4FA3FF] !text-white [&_span]:!text-white shadow-[0_6px_22px_rgba(31,111,224,0.45),inset_0_1px_0_rgba(255,255,255,0.6)] hover:brightness-110 hover:-translate-y-0.5 transition-all"
               >
                 🎉 {t('home.sections.events')} →
               </Link>
@@ -668,16 +668,16 @@ export default function Home() {
       {glossaryPicks.length > 0 && (
         <section id="glossary-picks" className="cv-auto relative z-10 py-20 px-6 md:px-12">
           <div className="max-w-7xl mx-auto">
-            <div className="mb-8 flex items-end justify-between gap-4 flex-wrap">
+            <div className="mb-4 md:mb-8 flex items-end justify-between gap-3 md:gap-4 flex-wrap">
               <div>
-                <h2 className="font-bebas text-4xl md:text-5xl tracking-wider text-[#F4E5A8] mb-2">
+                <h2 className="font-bebas text-2xl md:text-5xl tracking-wider text-[#F4E5A8] mb-1 md:mb-2">
                   {isJA ? '用語集から' : 'From the Glossary'}
                 </h2>
                 <div className="w-20 h-1 bg-gradient-to-r from-accent-red via-accent-orange to-transparent" />
               </div>
               <Link
                 href="/glossary"
-                className="inline-block font-bebas text-xl tracking-widest px-8 py-3.5 rounded-xl border !border-white/80 bg-gradient-to-r from-[#1F6FE0] to-[#4FA3FF] !text-white [&_span]:!text-white shadow-[0_6px_22px_rgba(31,111,224,0.45),inset_0_1px_0_rgba(255,255,255,0.6)] hover:brightness-110 hover:-translate-y-0.5 transition-all"
+                className="inline-block font-bebas text-base md:text-xl tracking-widest px-4 py-2 md:px-8 md:py-3.5 rounded-xl border !border-white/80 bg-gradient-to-r from-[#1F6FE0] to-[#4FA3FF] !text-white [&_span]:!text-white shadow-[0_6px_22px_rgba(31,111,224,0.45),inset_0_1px_0_rgba(255,255,255,0.6)] hover:brightness-110 hover:-translate-y-0.5 transition-all"
               >
                 📖 {isJA ? '用語集全体を見る' : 'Browse the glossary'} →
               </Link>

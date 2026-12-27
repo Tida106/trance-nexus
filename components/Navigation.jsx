@@ -1,5 +1,6 @@
 'use client';
 
+import { useState } from 'react';
 import Link from 'next/link';
 import { useTranslation } from '@/lib/useTranslation';
 import SearchTrigger from './SearchTrigger';
@@ -8,6 +9,13 @@ const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH || '';
 
 export default function Navigation() {
   const { t, language, switchLanguage } = useTranslation();
+  const [menuOpen, setMenuOpen] = useState(false);
+  const links = [
+    { label: t('nav.artists'), href: '/artists' },
+    { label: t('nav.radio'), href: '/radio' },
+    { label: t('nav.events'), href: '/events' },
+    { label: t('nav.about'), href: '/about' },
+  ];
 
   return (
     <nav
@@ -21,7 +29,7 @@ export default function Navigation() {
       <Link
         href="/"
         aria-label="TRANCE NEXUS — home"
-        className="flex items-center justify-center shrink-0 h-[56px] md:h-[84px] px-3 md:px-4 rounded-xl border border-[rgba(212,175,55,0.6)]"
+        className="flex items-center justify-center shrink-0 h-[44px] md:h-[84px] px-2 md:px-4 rounded-xl border border-[rgba(212,175,55,0.6)]"
         style={{ background: 'linear-gradient(145deg,#FFFFFF 0%,#F0F2F7 40%,#E2E6F0 100%)', boxShadow: '0 2px 12px rgba(180,186,200,0.4), inset 0 1px 0 rgba(255,255,255,0.9)' }}
       >
         <img
@@ -34,18 +42,14 @@ export default function Navigation() {
           style={{ height: '100%', width: 'auto', display: 'block', objectFit: 'contain' }}
         />
       </Link>
-      <div className="flex gap-0 items-center min-w-0 overflow-x-auto nav-scroll">
+      <div className="flex gap-0 items-center min-w-0 md:overflow-x-auto nav-scroll">
         {/* All primary nav items point at real Next.js routes (not
             in-page #hashes) so the bar works from every page, not just
             the homepage. The child <span> carries the gold gradient so
             the parent <Link>'s hover-bg utility doesn't conflict with
             the background-clip:text on the label. */}
-        {[
-          { label: t('nav.artists'), href: '/artists' },
-          { label: t('nav.radio'), href: '/radio' },
-          { label: t('nav.events'), href: '/events' },
-          { label: t('nav.about'), href: '/about' },
-        ].map((link) => (
+        <div className="hidden md:flex items-center">
+        {links.map((link) => (
           <Link
             key={link.href}
             href={link.href}
@@ -57,6 +61,7 @@ export default function Navigation() {
             <span className="absolute bottom-0 left-0 right-0 h-0.5 gold-metallic-underline scale-x-0 group-hover:scale-x-100 transition-transform origin-left"></span>
           </Link>
         ))}
+        </div>
         <SearchTrigger />
         <div className="shrink-0 border-l border-[rgba(212,175,55,0.3)] px-2 sm:px-2.5 md:px-5 h-[64px] leading-[64px] md:h-[84px] md:leading-[84px] flex gap-1.5 md:gap-2">
           <button
@@ -83,7 +88,30 @@ export default function Navigation() {
             JP
           </button>
         </div>
+        <button
+          type="button"
+          onClick={() => setMenuOpen((o) => !o)}
+          aria-label={language === 'ja' ? 'メニュー' : 'Menu'}
+          aria-expanded={menuOpen}
+          className="md:hidden shrink-0 ml-1 w-11 h-11 rounded-lg bg-[#2B7EE0] text-white flex items-center justify-center text-2xl leading-none"
+        >
+          {menuOpen ? '×' : '☰'}
+        </button>
       </div>
+      {menuOpen && (
+        <div className="md:hidden fixed top-[64px] left-0 right-0 z-50 bg-[#F6F8FD] border-b-2 border-accent-orange shadow-xl">
+          {links.map((link) => (
+            <Link
+              key={link.href}
+              href={link.href}
+              onClick={() => setMenuOpen(false)}
+              className="block px-6 py-4 border-b border-[rgba(212,175,55,0.3)] last:border-b-0"
+            >
+              <span className="font-bebas text-xl tracking-widest gold-metallic-nav">{link.label}</span>
+            </Link>
+          ))}
+        </div>
+      )}
     </nav>
   );
 }
