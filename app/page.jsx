@@ -250,6 +250,62 @@ export default function Home() {
       </section>
 
       {/* ─────────────────────────────────────────────────────────────
+          h) UPCOMING EVENTS — three featured upcoming events from the
+          curated catalogue. Same logic as the previous events
+          section: confirmed-next-date events first, annuals trailing.
+          ───────────────────────────────────────────────────────── */}
+      {upcomingEvents.length > 0 && (
+        <section id="events" className="cv-auto relative z-10 py-8 md:py-20 px-4 md:px-12">
+          <div className="max-w-7xl mx-auto">
+            <div className="mb-4 md:mb-8 flex items-end justify-between gap-3 md:gap-4 flex-wrap">
+              <div>
+                <h2 className="font-bebas text-2xl md:text-5xl tracking-wider text-[#F4E5A8] mb-1 md:mb-2">
+                  {t('events.title')}
+                </h2>
+                <div className="w-20 h-1 bg-gradient-to-r from-accent-red via-accent-orange to-transparent" />
+              </div>
+              <Link
+                href="/events"
+                className="inline-block font-bebas text-base md:text-xl tracking-widest px-4 py-2 md:px-8 md:py-3.5 rounded-xl border !border-white/80 bg-gradient-to-r from-[#1F6FE0] to-[#4FA3FF] !text-white [&_span]:!text-white shadow-[0_6px_22px_rgba(31,111,224,0.45),inset_0_1px_0_rgba(255,255,255,0.6)] hover:brightness-110 hover:-translate-y-0.5 transition-all"
+              >
+                🎉 {t('home.sections.events')} →
+              </Link>
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+              {upcomingEvents.map((e) => {
+                const dateLine = e.dates?.next?.start
+                  ? (e.dates.next.end && e.dates.next.end !== e.dates.next.start
+                      ? `${e.dates.next.start} → ${e.dates.next.end}`
+                      : e.dates.next.start)
+                  : e.dates?.typicalMonth
+                    ? (isJA ? `毎年 ${e.dates.typicalMonth}` : `Annually in ${e.dates.typicalMonth}`)
+                    : null;
+                return (
+                  <Link
+                    key={e.slug}
+                    href={`/events/${e.slug}`}
+                    prefetch={false}
+                    className="group block bg-white/[0.05] border border-[rgba(212,175,55,0.3)] rounded-sm p-5 hover:border-accent-orange/50 hover:translate-y-[-2px] hover:shadow-lg transition-all"
+                  >
+                    <div className="font-bebas text-lg md:text-xl tracking-widest text-white mb-1 truncate group-hover:text-accent-peach transition-colors">
+                      {e.name}
+                    </div>
+                    {dateLine && (
+                      <div className="text-accent-peach text-xs tracking-widest mb-2">{dateLine}</div>
+                    )}
+                    {e.venue?.name && (
+                      <div className="text-xs text-text-muted truncate">📍 {e.venue.name}</div>
+                    )}
+                  </Link>
+                );
+              })}
+            </div>
+          </div>
+        </section>
+      )}
+
+      {/* ─────────────────────────────────────────────────────────────
           a) LATEST POSTS (6) — moved to lead the content flow under
           the Hero. On mobile we present
           as a horizontal-scroll snap row to keep the section compact
@@ -594,62 +650,6 @@ export default function Home() {
                     <div className="font-bebas text-base md:text-lg tracking-widest text-white group-hover:text-accent-peach transition-colors leading-tight">
                       {genreName || c.title}
                     </div>
-                  </Link>
-                );
-              })}
-            </div>
-          </div>
-        </section>
-      )}
-
-      {/* ─────────────────────────────────────────────────────────────
-          h) UPCOMING EVENTS — three featured upcoming events from the
-          curated catalogue. Same logic as the previous events
-          section: confirmed-next-date events first, annuals trailing.
-          ───────────────────────────────────────────────────────── */}
-      {upcomingEvents.length > 0 && (
-        <section id="events" className="cv-auto relative z-10 py-20 px-6 md:px-12">
-          <div className="max-w-7xl mx-auto">
-            <div className="mb-4 md:mb-8 flex items-end justify-between gap-3 md:gap-4 flex-wrap">
-              <div>
-                <h2 className="font-bebas text-2xl md:text-5xl tracking-wider text-[#F4E5A8] mb-1 md:mb-2">
-                  {t('events.title')}
-                </h2>
-                <div className="w-20 h-1 bg-gradient-to-r from-accent-red via-accent-orange to-transparent" />
-              </div>
-              <Link
-                href="/events"
-                className="inline-block font-bebas text-base md:text-xl tracking-widest px-4 py-2 md:px-8 md:py-3.5 rounded-xl border !border-white/80 bg-gradient-to-r from-[#1F6FE0] to-[#4FA3FF] !text-white [&_span]:!text-white shadow-[0_6px_22px_rgba(31,111,224,0.45),inset_0_1px_0_rgba(255,255,255,0.6)] hover:brightness-110 hover:-translate-y-0.5 transition-all"
-              >
-                🎉 {t('home.sections.events')} →
-              </Link>
-            </div>
-
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-              {upcomingEvents.map((e) => {
-                const dateLine = e.dates?.next?.start
-                  ? (e.dates.next.end && e.dates.next.end !== e.dates.next.start
-                      ? `${e.dates.next.start} → ${e.dates.next.end}`
-                      : e.dates.next.start)
-                  : e.dates?.typicalMonth
-                    ? (isJA ? `毎年 ${e.dates.typicalMonth}` : `Annually in ${e.dates.typicalMonth}`)
-                    : null;
-                return (
-                  <Link
-                    key={e.slug}
-                    href={`/events/${e.slug}`}
-                    prefetch={false}
-                    className="group block bg-white/[0.05] border border-[rgba(212,175,55,0.3)] rounded-sm p-5 hover:border-accent-orange/50 hover:translate-y-[-2px] hover:shadow-lg transition-all"
-                  >
-                    <div className="font-bebas text-lg md:text-xl tracking-widest text-white mb-1 truncate group-hover:text-accent-peach transition-colors">
-                      {e.name}
-                    </div>
-                    {dateLine && (
-                      <div className="text-accent-peach text-xs tracking-widest mb-2">{dateLine}</div>
-                    )}
-                    {e.venue?.name && (
-                      <div className="text-xs text-text-muted truncate">📍 {e.venue.name}</div>
-                    )}
                   </Link>
                 );
               })}
