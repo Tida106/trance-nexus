@@ -40,22 +40,22 @@ export default function RadioPage() {
   return (
     <>
       <Navigation />
-      <main id="radio-page" className="relative z-10 min-h-screen pt-[84px] pb-20 px-12">
+      <main id="radio-page" className="relative z-10 min-h-screen pt-[84px] pb-10 md:pb-20 px-4 md:px-12">
         <div className="max-w-7xl mx-auto">
-          <div className="py-12">
-            <h1 className="font-bebas text-5xl tracking-wider text-[#F4E5A8] mb-2">
+          <div className="py-5 md:py-12">
+            <h1 className="font-bebas text-3xl md:text-5xl tracking-wider text-[#F4E5A8] mb-2">
               {t('radio.title')}
             </h1>
             <div className="w-20 h-1 bg-gradient-to-r from-accent-red via-accent-orange to-transparent" />
           </div>
 
           {/* Tabs */}
-          <div className="flex border-b border-[rgba(212,175,55,0.3)] mb-8">
+          <div className="flex border-b border-[rgba(212,175,55,0.3)] mb-4 md:mb-8 overflow-x-auto">
             {['all', 'weekly', 'biweekly', 'monthly'].map((tab) => (
               <button
                 key={tab}
                 onClick={() => setSelectedTab(tab)}
-                className={`font-bebas text-sm tracking-widest px-6 py-2 relative transition-colors ${
+                className={`font-bebas text-xs md:text-sm tracking-widest px-3 md:px-6 py-2 relative transition-colors ${
                   selectedTab === tab
                     ? 'text-accent-peach'
                     : 'text-text-muted hover:text-text-light'
@@ -70,7 +70,7 @@ export default function RadioPage() {
           </div>
 
           {/* Radio Grid */}
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-5">
+          <div className="grid grid-cols-2 lg:grid-cols-2 gap-2 md:gap-5">
             {filteredRadio.map((show, i) => {
               const themeIdx = radio.indexOf(show) % CARD_THEMES.length;
               const themeColor = CARD_THEMES[themeIdx];
@@ -83,7 +83,7 @@ export default function RadioPage() {
                   borderLeft: `6px solid rgb(${themeColor})`,
                   boxShadow: `0 0 22px rgba(${themeColor},0.33), inset 0 0 18px rgba(${themeColor},0.08)`,
                 }}
-                className="border border-[rgba(var(--c),0.85)] rounded-xl p-5 relative overflow-hidden transition-all duration-300 hover:translate-y-[-4px] hover:shadow-[0_0_42px_rgba(var(--c),0.70)]"
+                className="border border-[rgba(var(--c),0.85)] rounded-xl p-2.5 md:p-5 relative overflow-hidden min-w-0 transition-all duration-300 hover:translate-y-[-4px] hover:shadow-[0_0_42px_rgba(var(--c),0.70)]"
               >
                 <div
                   className="absolute -right-12 -top-12 w-44 h-44 rounded-full pointer-events-none"
@@ -92,14 +92,14 @@ export default function RadioPage() {
                 <div className="font-bebas text-xs tracking-widest text-white mb-1">
                   {show.num}
                 </div>
-                <h3 className="font-bebas text-2xl tracking-widest text-[#F4E5A8] mb-1">
+                <h3 className="font-bebas text-base md:text-2xl tracking-wide md:tracking-widest text-[#F4E5A8] mb-0.5 md:mb-1 leading-tight">
                   {show.name}
                 </h3>
-                <div className="text-white font-semibold text-sm tracking-widest mb-3">
+                <div className="text-white font-semibold text-[11px] md:text-sm tracking-wide md:tracking-widest mb-1.5 md:mb-3">
                   by {show.dj}
                 </div>
 
-                <div className="flex gap-3 flex-wrap text-xs text-text-light mb-3">
+                <div className="flex gap-x-3 gap-y-0.5 flex-wrap text-[11px] md:text-xs text-text-light mb-1.5 md:mb-3">
                   <div>🎵 {show.genre}</div>
                   {show.listeners && (
                     <div>👥 {show.listeners} {t('radio.listeners')}</div>
@@ -107,11 +107,11 @@ export default function RadioPage() {
                   <div>📅 {t(`radio.tabs.${show.freq}`)}</div>
                 </div>
 
-                <p className="text-sm text-text-light leading-relaxed mb-3">
+                <p className="hidden md:block text-sm text-text-light leading-relaxed mb-3">
                   {language === 'ja' ? show.descJa : show.descEn}
                 </p>
 
-                <div className="border-t border-white/5 pt-3 flex flex-col gap-1 text-xs">
+                <div className="border-t border-white/5 pt-1.5 md:pt-3 flex flex-col gap-1 text-[10px] md:text-xs">
                   {show.sched.map((s, j) => (
                     <div key={j} className="flex justify-between items-center gap-3">
                       <span className="font-bebas text-white tracking-widest">{language === 'ja' ? (s.dayJa || s.day) : s.day}</span>

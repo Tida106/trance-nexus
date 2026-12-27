@@ -46,5 +46,4 @@
 .rb-eq u:nth-child(1){height:6px}.rb-eq u:nth-child(2){height:14px;animation-delay:.15s}.rb-eq u:nth-child(3){height:9px;animation-delay:.3s}.rb-eq u:nth-child(4){height:12px;animation-delay:.45s}
 @keyframes rbEq{50%{transform:scaleY(.35)}}
 @media (prefers-reduced-motion:reduce){.rb-eq u{animation:none}}
-@media (max-width:520px){.rb-row{flex-wrap:wrap}.rb-row a{flex:1 1 100%}.rb-row{padding:0 6px}}
-@media (max-width:420px){.rb-row a{font-size:12px;padding:10px 8px;letter-spacing:.05em}.rb-row{padding:0 4px}}
+@media (max-width:520px){.rb-row{flex-direction:column;gap:7px;margin-top:8px;padding:0 3px}.rb-row a{font-size:10px;padding:7px 4px;letter-spacing:.03em;min-width:0}.rb-row a>span{gap:4px}.rb-yt,.rb-web{flex:none}.rb-eq{height:10px}.rb-eq u{width:2px}}
