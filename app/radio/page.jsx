@@ -9,13 +9,16 @@ import radio from '@/data/radio.json';
 import radioLinks from '@/data/radio-links.json';
 import radioEpisodes from '@/data/radio-episodes.json';
 
-// Latest known episode per show (manually maintained weekly). Shows with a
-// known latest episode float to the top, newest first; the rest keep the
-// original order after them.
+// Latest known episode per show (manually maintained weekly); shown as a label on the card.
 const latestEp = (name) => (radioEpisodes[name] || []).slice().sort((a, b) => b.date.localeCompare(a.date))[0] || null;
+// Display order: ASOT first, then the best-known long-running shows, then the
+// rest in catalogue order. (No comparable per-show audience figures exist, so
+// this is an editorial order, not a measured ranking.)
+const PRIORITY = ['A State of Trance', 'Group Therapy Radio', 'Future Sound of Egypt', 'Global DJ Broadcast', 'Find Your Harmony'];
+const rankOf = (name) => { const k = PRIORITY.indexOf(name); return k === -1 ? PRIORITY.length : k; };
 const sortedRadio = radio
-  .map((r, i) => ({ r, i, ep: latestEp(r.name) }))
-  .sort((a, b) => (b.ep?.date || '').localeCompare(a.ep?.date || '') || a.i - b.i)
+  .map((r, i) => ({ r, i }))
+  .sort((x, y) => rankOf(x.r.name) - rankOf(y.r.name) || x.i - y.i)
   .map((x) => x.r);
 
 // Neon accent per card (17 shows, no repeats). RGB triplets for rgba(var(--c), a).
