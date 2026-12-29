@@ -1,6 +1,9 @@
 // Lightweight listing data — no article body content.
 // Newest first. Keep in sync with data/blog/posts.js when adding articles.
 export const listing = [
+  { slug: 'luminosity-beach-festival-2027-20th-anniversary', date: '2026-12-29', readTime: 3, tags: ['luminosity', 'festival', 'netherlands', 'zandvoort', 'uplifting-trance'],
+    en: { title: 'Luminosity Beach Festival 2027: 20th Anniversary Week, Dates and First Lineup', excerpt: 'Luminosity turns 20 with a seven-day anniversary week, 21–27 June 2027. Here are the dates, venues, the first announced artists and the ticket status.' },
+    ja: { title: 'Luminosity Beach Festival 2027：20周年の1週間・日程・第1弾ラインナップ', excerpt: 'Luminosityが20周年を迎え、2027年6月21〜27日の7日間を開催。日程・会場・第1弾アーティスト・チケット状況をまとめました。' } },
   { slug: 'asot-top-50-2026-countdown', date: '2026-12-25', readTime: 4, tags: ['asot', 'armin-van-buuren', 'radio'],
     en: { title: 'ASOT Top 50 of 2026: Full Ranking and Tune of the Year', excerpt: 'The complete Top 50 of 2026 from the Christmas Eve ASOT countdown, No. 50 to No. 1.' },
     ja: { title: 'ASOT Top 50 of 2026：全50曲ランキングとTune of the Year', excerpt: 'クリスマスイブのASOTカウントダウン、2026年Top 50の全順位です。' } },

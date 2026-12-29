@@ -2557,5 +2557,65 @@ export const posts14 = [
         },
       ],
     },
-  }
+  },
+  {
+    slug: 'luminosity-beach-festival-2027-20th-anniversary',
+    date: '2026-12-29',
+    readTime: 3,
+    tags: ['luminosity', 'festival', 'netherlands', 'zandvoort', 'uplifting-trance'],
+    en: {
+      title: 'Luminosity Beach Festival 2027: 20th Anniversary Week, Dates and First Lineup',
+      description: 'Luminosity Beach Festival turns 20 in 2027 with a seven-day week, 21–27 June, in Amsterdam, Bloemendaal and Zandvoort. Dates, venues, the first announced artists and tickets.',
+      excerpt: 'Luminosity turns 20 with a seven-day anniversary week, 21–27 June 2027. Here are the dates, venues, the first announced artists and the ticket status.',
+      content: [
+        {
+          heading: 'A seven-day 20th anniversary',
+          body: `<p><a href="/events/luminosity-beach-festival">Luminosity Beach Festival</a> will celebrate its 20th anniversary in 2027 with a full week of events from 21 to 27 June, ending with the four-day festival on Zandvoort beach, Netherlands (<a href="https://weraveyou.com/2026/10/luminosity-beach-festival-2027-phase-1-lineup-20-years/" target="_blank" rel="noopener">We Rave You</a>).</p>`,
+        },
+        {
+          heading: 'The week, day by day',
+          body: `<ul><li><strong>Monday 21 June:</strong> opening event, still to be announced</li><li><strong>Tuesday 22 June:</strong> Paradiso, Amsterdam</li><li><strong>Wednesday 23 June:</strong> Beachclub Fuel, Bloemendaal</li><li><strong>Thursday 24 – Sunday 27 June:</strong> the main festival at Beachclub Bernie's, Zandvoort</li></ul><p>Source: <a href="https://www.edmtunes.com/2026/08/luminosity-beach-shares-2026-aftermovie-reveals-2027-dates/amp/" target="_blank" rel="noopener">EDMTunes</a>. The schedule may change, so check the organiser's site for the latest version.</p>`,
+        },
+        {
+          heading: 'First lineup announced',
+          body: `<p>The first phase includes <a href="/artists/john-ocallaghan">John O'Callaghan</a> (solo, Joint Operations Centre and Key4050 with <a href="/artists/bryan-kearney">Bryan Kearney</a>), Bryan Kearney (solo and Karney), The Thrillseekers (also a separate Hydra set), <a href="/artists/roger-shah">Roger Shah</a> (also Sunlounger), <a href="/artists/aly-and-fila">Aly &amp; Fila</a>, <a href="/artists/giuseppe-ottaviani">Giuseppe Ottaviani</a>, <a href="/artists/richard-durand">Richard Durand</a>, HI-LO, Yotto, Aaron Hibell, Andhim and Bassjackers (<a href="https://edmidentity.com/2026/10/31/luminosity-beach-festival-2027-phase-1-lineup/" target="_blank" rel="noopener">EDM Identity</a>). The full poster is an image, so more names may be on it. The organiser says more artists will follow, and that a schedule showing who plays at which event of the week is to come.</p>`,
+        },
+        {
+          heading: 'Tickets',
+          body: `<p>Four-day and single-day tickets for the festival were on sale at the time of the announcement (<a href="https://edmidentity.com/2026/10/31/luminosity-beach-festival-2027-phase-1-lineup/" target="_blank" rel="noopener">EDM Identity</a>). Prices and availability change, so check the official Luminosity site before you buy.</p>`,
+        },
+        {
+          heading: 'More on Luminosity',
+          body: `<p>See the <a href="/events/luminosity-beach-festival">festival page</a> for the history and venue, and <a href="/blog/luminosity-ade-2026">Luminosity at ADE 2026</a> for its autumn events.</p>`,
+        },
+      ],
+    },
+    ja: {
+      title: 'Luminosity Beach Festival 2027：20周年の1週間・日程・第1弾ラインナップ',
+      description: 'Luminosity Beach Festivalは2027年に20周年。6月21〜27日の7日間、アムステルダム・ブルーメンダール・ザントフォールトで開催。日程、会場、第1弾アーティスト、チケット。',
+      excerpt: 'Luminosityが20周年を迎え、2027年6月21〜27日の7日間を開催。日程・会場・第1弾アーティスト・チケット状況をまとめました。',
+      content: [
+        {
+          heading: '7日間の20周年',
+          body: `<p><a href="/events/luminosity-beach-festival">Luminosity Beach Festival</a>は2027年に20周年を迎え、6月21日から27日までの1週間、イベントを開催します。締めくくりは、オランダ・ザントフォールトのビーチでの4日間のフェスです（<a href="https://weraveyou.com/2026/10/luminosity-beach-festival-2027-phase-1-lineup-20-years/" target="_blank" rel="noopener">We Rave You</a>）。</p>`,
+        },
+        {
+          heading: '1週間の日程',
+          body: `<ul><li><strong>6月21日（月）：</strong>オープニングイベント（詳細は未発表）</li><li><strong>6月22日（火）：</strong>アムステルダム、Paradiso</li><li><strong>6月23日（水）：</strong>ブルーメンダール、Beachclub Fuel</li><li><strong>6月24日（木）〜27日（日）：</strong>ザントフォールト、Beachclub Bernie'sでのメインフェス</li></ul><p>出典：<a href="https://www.edmtunes.com/2026/08/luminosity-beach-shares-2026-aftermovie-reveals-2027-dates/amp/" target="_blank" rel="noopener">EDMTunes</a>。日程は変更される場合があるので、最新情報は主催者のサイトで確認してください。</p>`,
+        },
+        {
+          heading: '第1弾ラインナップ',
+          body: `<p>第1弾には、<a href="/artists/john-ocallaghan">John O'Callaghan</a>（ソロ、Joint Operations Centre、<a href="/artists/bryan-kearney">Bryan Kearney</a>とのKey4050）、Bryan Kearney（ソロとKarney）、The Thrillseekers（別枠のHydraセットも）、<a href="/artists/roger-shah">Roger Shah</a>（Sunloungerも）、<a href="/artists/aly-and-fila">Aly &amp; Fila</a>、<a href="/artists/giuseppe-ottaviani">Giuseppe Ottaviani</a>、<a href="/artists/richard-durand">Richard Durand</a>、HI-LO、Yotto、Aaron Hibell、Andhim、Bassjackersが含まれます（<a href="https://edmidentity.com/2026/10/31/luminosity-beach-festival-2027-phase-1-lineup/" target="_blank" rel="noopener">EDM Identity</a>）。ポスターは画像のため、ほかにも名前がある可能性があります。主催者は今後も出演者を追加し、週内のどのイベントに誰が出るかのスケジュールも公開するとしています。</p>`,
+        },
+        {
+          heading: 'チケット',
+          body: `<p>発表時点で、フェスの4日間券と1日券が販売中でした（<a href="https://edmidentity.com/2026/10/31/luminosity-beach-festival-2027-phase-1-lineup/" target="_blank" rel="noopener">EDM Identity</a>）。価格や残数は変わるため、購入前にLuminosity公式サイトで確認してください。</p>`,
+        },
+        {
+          heading: 'Luminosityをもっと',
+          body: `<p>歴史や会場は<a href="/events/luminosity-beach-festival">フェスのページ</a>、秋のイベントは<a href="/blog/luminosity-ade-2026">ADE 2026のLuminosity</a>をどうぞ。</p>`,
+        },
+      ],
+    },
+  },
 ];
