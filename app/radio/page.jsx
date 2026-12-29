@@ -14,7 +14,7 @@ const latestEp = (name) => (radioEpisodes[name] || []).slice().sort((a, b) => b.
 // Display order: ASOT first, then the best-known long-running shows, then the
 // rest in catalogue order. (No comparable per-show audience figures exist, so
 // this is an editorial order, not a measured ranking.)
-const PRIORITY = ['A State of Trance', 'Group Therapy Radio', 'Future Sound of Egypt', 'Global DJ Broadcast', 'Find Your Harmony'];
+const PRIORITY = ['A State of Trance', 'Group Therapy Radio', 'PRISMATIC', 'Future Sound of Egypt', 'Global DJ Broadcast', 'Find Your Harmony'];
 const rankOf = (name) => { const k = PRIORITY.indexOf(name); return k === -1 ? PRIORITY.length : k; };
 const sortedRadio = radio
   .map((r, i) => ({ r, i }))
