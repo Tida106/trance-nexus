@@ -1900,6 +1900,10 @@ export const posts14 = [
           body: `<p><a href="https://djmag.com/news/armin-van-buuren-releases-120-track-state-of-trance-year-mix-2026" target="_blank" rel="noopener">DJ Mag</a> lists Above &amp; Beyond, Adam Beyer, Joris Voorn, Ferry Corsten, Paul van Dyk, Giuseppe Ottaviani, Hannah Laing, Layton Giordani, Grum, Argy and Funk Tribu among the featured artists. Armin’s own tracks include “Always You” with Richard Durand and Dicosis, and his Rising Star remix of “Everlasting” with SACHA. The article does not publish a full tracklist, so we will not guess at the other 100-odd tracks.</p>`,
         },
         {
+          heading: 'Watch the full video',
+          body: `<p>The full video mix was announced for 31 December on Armin van Buuren's YouTube channel (<a href="https://edmidentity.com/2026/12/15/a-state-of-trance-year-end-mix-2026/" target="_blank" rel="noopener">EDM Identity</a>), and it is now up there.</p>`,
+        },
+        {
           heading: 'What comes next',
           body: `<p>Armin says the mix is the best way to close the 25-year celebrations and looks ahead to the next chapter, AWAKE (<a href="https://djmag.com/news/armin-van-buuren-releases-120-track-state-of-trance-year-mix-2026" target="_blank" rel="noopener">DJ Mag</a>). That chapter starts on 26 February 2027 in Rotterdam: see our <a href="/blog/armin-only-awake-rotterdam-2027-new-album">Armin Only: AWAKE article</a>.</p>`,
         },
@@ -1921,6 +1925,10 @@ export const posts14 = [
         {
           heading: '参加アーティスト',
           body: `<p><a href="https://djmag.com/news/armin-van-buuren-releases-120-track-state-of-trance-year-mix-2026" target="_blank" rel="noopener">DJ Mag</a>が挙げている参加アーティストは、Above &amp; Beyond、Adam Beyer、Joris Voorn、Ferry Corsten、Paul van Dyk、Giuseppe Ottaviani、Hannah Laing、Layton Giordani、Grum、Argy、Funk Tribuです。Arminの自作では、Richard DurandとDicosisとの「Always You」、SACHAとの「Everlasting」のRising Starリミックスが入っています。記事に完全なトラックリストはなく、残りの約100曲は推測しません。</p>`,
+        },
+        {
+          heading: 'フル動画',
+          body: `<p>フル動画は12月31日にArmin van BuurenのYouTubeチャンネルで公開予定と発表されていました（<a href="https://edmidentity.com/2026/12/15/a-state-of-trance-year-end-mix-2026/" target="_blank" rel="noopener">EDM Identity</a>）。現在は公開されています。</p>`,
         },
         {
           heading: 'この先の予定',
@@ -2530,7 +2538,7 @@ export const posts14 = [
         },
         {
           heading: 'More year-end listening',
-          body: `<p>See <a href="/blog/asot-year-mix-2026-december-11">A State of Trance Year Mix 2026</a>, built partly from the same Tune of the Year vote. Its full video mix is due on YouTube on 31 December.</p>`,
+          body: `<p>See <a href="/blog/asot-year-mix-2026-december-11">A State of Trance Year Mix 2026</a>, built partly from the same Tune of the Year vote. Its full video mix was due on YouTube on 31 December and is now up on Armin van Buuren's channel.</p>`,
         },
       ],
     },
@@ -2553,7 +2561,7 @@ export const posts14 = [
         },
         {
           heading: '年末の続き',
-          body: `<p><a href="/blog/asot-year-mix-2026-december-11">A State of Trance Year Mix 2026</a>もどうぞ。同じTune of the Yearの投票を一部の元にして作られました。フル動画は12月31日にYouTubeで公開予定です。</p>`,
+          body: `<p><a href="/blog/asot-year-mix-2026-december-11">A State of Trance Year Mix 2026</a>もどうぞ。同じTune of the Yearの投票を一部の元にして作られました。フル動画は12月31日にYouTubeで公開予定で、Armin van Buurenのチャンネルで公開されています。</p>`,
         },
       ],
     },
