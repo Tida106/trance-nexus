@@ -2626,4 +2626,204 @@ export const posts14 = [
       ],
     },
   },
+  {
+    slug: 'asot-malaysia-2027-kuala-lumpur-april-10',
+    date: '2027-01-02',
+    readTime: 3,
+    tags: ['asot', 'malaysia', 'kuala-lumpur', 'armin-van-buuren', 'festival'],
+    en: {
+      title: 'ASOT Malaysia 2027: A State of Trance Returns on 10 April After 13 Years',
+      description: 'A State of Trance returns to Malaysia on 10 April 2027 after 13 years. What is confirmed, what is still to come, and the last Malaysian ASOT shows.',
+      excerpt: 'ASOT returns to Malaysia on 10 April 2027 after 13 years. Date, age limit, pre-registration, and what is still to be announced.',
+      content: [
+        {
+          heading: 'A State of Trance returns to Malaysia',
+          body: `<p>A State of Trance (ASOT) will return to Malaysia on <strong>10 April 2027</strong>, after 13 years (<a href="https://says.com/my/entertainment/a-state-of-trance-returns-to-malaysia-in-april-2027-after-13-years" target="_blank" rel="noopener">SAYS</a>). <a href="https://says.com/my/entertainment/a-state-of-trance-returns-to-malaysia-in-april-2027-after-13-years" target="_blank" rel="noopener">SAYS</a> places it in Kuala Lumpur, while <a href="https://edmhousenetwork.com/armin-van-buuren-is-bringing-a-state-of-trance-to-malaysia/" target="_blank" rel="noopener">EDM House Network</a> does not name the city. <a href="https://edmhousenetwork.com/armin-van-buuren-is-bringing-a-state-of-trance-to-malaysia/" target="_blank" rel="noopener">EDM House Network</a> says it is currently the only ASOT show announced for Southeast Asia in 2027.</p>`,
+        },
+        {
+          heading: 'What is known and what is not',
+          body: `<ul><li><strong>Date:</strong> 10 April 2027</li><li><strong>Age limit:</strong> 21 and above (<a href="https://edmhousenetwork.com/armin-van-buuren-is-bringing-a-state-of-trance-to-malaysia/" target="_blank" rel="noopener">EDM House Network</a>)</li><li><strong>Pre-registration:</strong> open on ASOT's festival site (<a href="https://edmhousenetwork.com/armin-van-buuren-is-bringing-a-state-of-trance-to-malaysia/" target="_blank" rel="noopener">EDM House Network</a>)</li><li><strong>Venue, lineup and tickets:</strong> not announced yet. <a href="https://says.com/my/entertainment/a-state-of-trance-returns-to-malaysia-in-april-2027-after-13-years" target="_blank" rel="noopener">SAYS</a> says venue and ticket details are expected on 5 January 2027.</li></ul><p>We will update this page when the details are out.</p>`,
+        },
+        {
+          heading: 'The last time ASOT came to Malaysia',
+          body: `<p><a href="https://edmhousenetwork.com/armin-van-buuren-is-bringing-a-state-of-trance-to-malaysia/" target="_blank" rel="noopener">EDM House Network</a> links the wait to ASOT 600 in Kuala Lumpur (2013, Sepang International Circuit) and ASOT 650: New Horizons (2014).</p>`,
+        },
+        {
+          heading: 'The rest of ASOT 2027',
+          body: `<p>Earlier in the year, see our <a href="/blog/asot-rotterdam-2027-guide">ASOT Rotterdam 2027 guide</a> (26–27 February, Rotterdam Ahoy). In June, ASOT goes to Los Angeles: <a href="/blog/asot-los-angeles-2027">ASOT Los Angeles 2027</a>. Host <a href="/artists/armin-van-buuren">Armin van Buuren</a> has a page with his history and sets.</p>`,
+        },
+      ],
+    },
+    ja: {
+      title: 'ASOT Malaysia 2027：13年ぶりの開催、4月10日',
+      description: 'A State of Trance が2027年4月10日に13年ぶりにマレーシアへ。確認できている情報と、これから発表される内容をまとめました。',
+      excerpt: 'ASOTが2027年4月10日に13年ぶりにマレーシアで開催。日付・年齢制限・事前登録と、未発表の内容。',
+      content: [
+        {
+          heading: 'A State of Trance がマレーシアに戻ってきます',
+          body: `<p>A State of Trance（ASOT）が、13年ぶりに<strong>2027年4月10日</strong>にマレーシアで開催されます（<a href="https://says.com/my/entertainment/a-state-of-trance-returns-to-malaysia-in-april-2027-after-13-years" target="_blank" rel="noopener">SAYS</a>）。<a href="https://says.com/my/entertainment/a-state-of-trance-returns-to-malaysia-in-april-2027-after-13-years" target="_blank" rel="noopener">SAYS</a>は開催地をクアラルンプールとしていますが、<a href="https://edmhousenetwork.com/armin-van-buuren-is-bringing-a-state-of-trance-to-malaysia/" target="_blank" rel="noopener">EDM House Network</a>は都市名を挙げていません。<a href="https://edmhousenetwork.com/armin-van-buuren-is-bringing-a-state-of-trance-to-malaysia/" target="_blank" rel="noopener">EDM House Network</a>によると、2027年に東南アジアで発表されている ASOT は、今のところこれだけです。</p>`,
+        },
+        {
+          heading: '分かっていること・未発表のこと',
+          body: `<ul><li><strong>日付：</strong>2027年4月10日</li><li><strong>年齢制限：</strong>21歳以上（<a href="https://edmhousenetwork.com/armin-van-buuren-is-bringing-a-state-of-trance-to-malaysia/" target="_blank" rel="noopener">EDM House Network</a>）</li><li><strong>事前登録：</strong>ASOTのフェス公式サイトで受付中（<a href="https://edmhousenetwork.com/armin-van-buuren-is-bringing-a-state-of-trance-to-malaysia/" target="_blank" rel="noopener">EDM House Network</a>）</li><li><strong>会場・ラインナップ・チケット：</strong>未発表です。<a href="https://says.com/my/entertainment/a-state-of-trance-returns-to-malaysia-in-april-2027-after-13-years" target="_blank" rel="noopener">SAYS</a>によると、会場とチケットの詳細は2027年1月5日に発表される予定です。</li></ul><p>詳細が出たら、このページを更新します。</p>`,
+        },
+        {
+          heading: '前回のマレーシア開催',
+          body: `<p><a href="https://edmhousenetwork.com/armin-van-buuren-is-bringing-a-state-of-trance-to-malaysia/" target="_blank" rel="noopener">EDM House Network</a>は、前回を2013年のクアラルンプール（Sepang International Circuit）の ASOT 600と、2014年の ASOT 650: New Horizons としています。</p>`,
+        },
+        {
+          heading: '2027年のほかの ASOT',
+          body: `<p>2月26〜27日にRotterdam Ahoyで開催される<a href="/blog/asot-rotterdam-2027-guide">ASOT Rotterdam 2027ガイド</a>と、6月の<a href="/blog/asot-los-angeles-2027">ASOT Los Angeles 2027</a>もどうぞ。主催の<a href="/artists/armin-van-buuren">Armin van Buuren</a>のページもあります。</p>`,
+        },
+      ],
+    },
+  },
+  {
+    slug: 'trancewave-oslo-2027-atb-chicane-gareth-emery-ottaviani',
+    date: '2027-01-02',
+    readTime: 3,
+    tags: ['trancewave', 'oslo', 'norway', 'atb', 'gareth-emery'],
+    en: {
+      title: 'Trancewave Oslo 2027: ATB, Chicane, Gareth Emery and Giuseppe Ottaviani on 2 April',
+      description: 'Trancewave brings ATB, Chicane, Gareth Emery and Giuseppe Ottaviani to Hangaren in Oslo on 2 April 2027. Venue, times, age limit and tickets.',
+      excerpt: 'Trancewave, 2 April 2027 in Oslo: ATB, Chicane, Gareth Emery and Giuseppe Ottaviani. Venue, times and tickets from 499 kr.',
+      content: [
+        {
+          heading: 'Four trance names in one night',
+          body: `<p>Trancewave takes over Hangaren in Fornebu, Oslo, on <strong>Friday 2 April 2027</strong>, with <a href="/artists/atb">ATB</a>, Chicane, <a href="/artists/gareth-emery">Gareth Emery</a> and <a href="/artists/giuseppe-ottaviani">Giuseppe Ottaviani</a> (<a href="https://www.visitoslo.com/de/event/trancewave" target="_blank" rel="noopener">Visit Oslo</a>).</p>`,
+        },
+        {
+          heading: 'Details',
+          body: `<ul><li><strong>Venue:</strong> Hangaren, Fornebu, Oslo</li><li><strong>Time:</strong> 19:00–02:00 in the event description (the listing shows 19:00–23:59)</li><li><strong>Age limit:</strong> 20+</li><li><strong>Tickets:</strong> from 499 kr. They are released in stages and the price rises with each release. A VIP option exists, but its price is not listed.</li></ul><p>Source: <a href="https://www.visitoslo.com/de/event/trancewave" target="_blank" rel="noopener">Visit Oslo</a>. Check the organiser before you buy.</p>`,
+        },
+        {
+          heading: 'Good to know',
+          body: `<p>The date is the Friday of Easter weekend in Norway, so plan travel early. That is our note, not from the organiser. For more 2027 trance dates, see our <a href="/blog/trance-events-january-2027-uk-paul-van-dyk-tiesto">January 2027 guide</a>.</p>`,
+        },
+      ],
+    },
+    ja: {
+      title: 'Trancewave Oslo 2027：ATB・Chicane・Gareth Emery・Giuseppe Ottaviani、4月2日',
+      description: 'Trancewaveが2027年4月2日にオスロのHangarenで開催。ATB、Chicane、Gareth Emery、Giuseppe Ottavianiが出演。会場・時間・年齢制限・チケット。',
+      excerpt: 'Trancewave（2027年4月2日・オスロ）：ATB、Chicane、Gareth Emery、Giuseppe Ottaviani。会場、時間、499クローネからのチケット。',
+      content: [
+        {
+          heading: '1夜に4人のトランス・アクト',
+          body: `<p>Trancewaveは、<strong>2027年4月2日（金）</strong>にオスロ・フォルネブのHangarenで開催され、<a href="/artists/atb">ATB</a>、Chicane、<a href="/artists/gareth-emery">Gareth Emery</a>、<a href="/artists/giuseppe-ottaviani">Giuseppe Ottaviani</a>が出演します（<a href="https://www.visitoslo.com/de/event/trancewave" target="_blank" rel="noopener">Visit Oslo</a>）。</p>`,
+        },
+        {
+          heading: '詳細',
+          body: `<ul><li><strong>会場：</strong>Hangaren（オスロ・フォルネブ）</li><li><strong>時間：</strong>イベント説明では19:00〜02:00（一覧には19:00〜23:59と表示）</li><li><strong>年齢制限：</strong>20歳以上</li><li><strong>チケット：</strong>499クローネから。段階的に発売され、発売ごとに値上がりします。VIPもありますが、価格は載っていません。</li></ul><p>出典：<a href="https://www.visitoslo.com/de/event/trancewave" target="_blank" rel="noopener">Visit Oslo</a>。購入前に主催者で確認してください。</p>`,
+        },
+        {
+          heading: '補足',
+          body: `<p>この日はノルウェーのイースター連休の金曜にあたります。早めの手配がおすすめです（当サイトのメモで、主催者の情報ではありません）。ほかの2027年の日程は<a href="/blog/trance-events-january-2027-uk-paul-van-dyk-tiesto">2027年1月ガイド</a>をどうぞ。</p>`,
+        },
+      ],
+    },
+  },
+  {
+    slug: 'trance-world-festival-kiel-2027-ronski-speed',
+    date: '2027-01-02',
+    readTime: 3,
+    tags: ['trance-world-festival', 'kiel', 'germany', 'ronski-speed', 'festival'],
+    en: {
+      title: 'Trance World Festival Kiel 2027: Ronski Speed and a Trance-Only Night on 17 April',
+      description: 'The first Trance World Festival is on 17 April 2027 at MAX Nachttheater, Kiel, with Ronski Speed, Miss Cortex and more. Lineup, tickets and what to check.',
+      excerpt: 'The first Trance World Festival, 17 April 2027 in Kiel: five confirmed acts including Ronski Speed, and ticket tiers from about €12 to €25.',
+      content: [
+        {
+          heading: 'A trance-only night in Kiel',
+          body: `<p>The first Trance World Festival is set for <strong>Saturday 17 April 2027</strong> at MAX Nachttheater in Kiel, Germany, starting at 21:00 (<a href="https://www.mvp.de/kiel/veranstaltungen/trance-world-festival-max-nachttheater-kiel/" target="_blank" rel="noopener">MVP Kiel</a>). <a href="https://www.festivalhopper.de/festival/trance-world-festival" target="_blank" rel="noopener">Festivalhopper</a> describes it as an indoor festival with about 1,100 visitors expected.</p>`,
+        },
+        {
+          heading: 'Confirmed artists',
+          body: `<p>Five acts are listed: DJ Phoenix, DJ Rico, Miss Cortex, <a href="/artists/ronski-speed">Ronski Speed</a> and Xijaro &amp; Pitch, with more in preparation (<a href="https://www.festivalhopper.de/festival/trance-world-festival" target="_blank" rel="noopener">Festivalhopper</a>, updated 15 December 2026).</p>`,
+        },
+        {
+          heading: 'Tickets',
+          body: `<p><a href="https://www.mvp.de/kiel/veranstaltungen/trance-world-festival-max-nachttheater-kiel/" target="_blank" rel="noopener">MVP Kiel</a> lists tickets from €15. <a href="https://www.festivalhopper.de/festival/trance-world-festival" target="_blank" rel="noopener">Festivalhopper</a> lists tiers from an €12 early bird up to €20, €25 at the door, and a €89.95 VIP ticket. The two listings differ, so check the official ticket page before you buy.</p>`,
+        },
+        {
+          heading: 'Where it fits',
+          body: `<p>Small, single-genre nights like this are a good way to hear German trance DJs outside the big festivals. For bigger April dates, see <a href="/blog/asot-malaysia-2027-kuala-lumpur-april-10">ASOT Malaysia</a>.</p>`,
+        },
+      ],
+    },
+    ja: {
+      title: 'Trance World Festival Kiel 2027：Ronski Speedらが出演、4月17日のトランス専門ナイト',
+      description: '初開催のTrance World Festivalが2027年4月17日にキールのMAX Nachttheaterで開催。Ronski Speed、Miss Cortexほか。出演者とチケット。',
+      excerpt: '初開催のTrance World Festival（2027年4月17日・キール）：Ronski Speedら5組と、約12〜25ユーロのチケット。',
+      content: [
+        {
+          heading: 'キールでのトランス専門の一夜',
+          body: `<p>初開催のTrance World Festivalは、<strong>2027年4月17日（土）</strong>21:00からドイツ・キールのMAX Nachttheaterで開催されます（<a href="https://www.mvp.de/kiel/veranstaltungen/trance-world-festival-max-nachttheater-kiel/" target="_blank" rel="noopener">MVP Kiel</a>）。<a href="https://www.festivalhopper.de/festival/trance-world-festival" target="_blank" rel="noopener">Festivalhopper</a>によると、屋内フェスで来場者は約1,100人の見込みです。</p>`,
+        },
+        {
+          heading: '発表済みの出演者',
+          body: `<p>DJ Phoenix、DJ Rico、Miss Cortex、<a href="/artists/ronski-speed">Ronski Speed</a>、Xijaro &amp; Pitchの5組が掲載されており、追加も準備中です（<a href="https://www.festivalhopper.de/festival/trance-world-festival" target="_blank" rel="noopener">Festivalhopper</a>、2026年12月15日更新）。</p>`,
+        },
+        {
+          heading: 'チケット',
+          body: `<p><a href="https://www.mvp.de/kiel/veranstaltungen/trance-world-festival-max-nachttheater-kiel/" target="_blank" rel="noopener">MVP Kiel</a>では15ユーロからです。<a href="https://www.festivalhopper.de/festival/trance-world-festival" target="_blank" rel="noopener">Festivalhopper</a>には、早割12ユーロから20ユーロまでの段階、当日25ユーロ、VIP 89.95ユーロと載っています。掲載元によって違うので、購入前に公式のチケットページで確認してください。</p>`,
+        },
+        {
+          heading: '位置づけ',
+          body: `<p>大型フェス以外で、ドイツのトランスDJを聴ける小規模な専門イベントです。4月のもっと大きな日程は<a href="/blog/asot-malaysia-2027-kuala-lumpur-april-10">ASOT Malaysia</a>をどうぞ。</p>`,
+        },
+      ],
+    },
+  },
+  {
+    slug: 'ultra-miami-2027-asot-15th-takeover-armin-van-buuren',
+    date: '2027-01-02',
+    readTime: 3,
+    tags: ['ultra-miami', 'miami', 'asot', 'armin-van-buuren', 'festival'],
+    en: {
+      title: 'Ultra Miami 2027 for Trance Fans: Armin van Buuren and ASOT\'s 15th Takeover',
+      description: 'Ultra Miami runs 26–28 March 2027. Armin van Buuren headlines and A State of Trance hosts its 15th takeover. What is known, and what is still missing.',
+      excerpt: 'Ultra Miami, 26–28 March 2027: Armin van Buuren, ASOT\'s 15th stage takeover, Vini Vici\'s psytrance showcase, and ticket info.',
+      content: [
+        {
+          heading: 'Ultra Miami 2027, trance edition',
+          body: `<p>Ultra Music Festival returns to Bayfront Park in Miami from <strong>26 to 28 March 2027</strong> (<a href="https://www.beatportal.com/articles/1678845-ultra-miami-unveils-2027-phase-one-lineup-calvin-harris-dom-dolla-indira-paganotto-more" target="_blank" rel="noopener">Beatportal</a>). It closes Miami Music Week, which runs 22–28 March (<a href="https://www.miamiandbeaches.com/events/miami-music-week-guide" target="_blank" rel="noopener">Miami &amp; Beaches</a>). See our <a href="/events/ultra-music-festival-miami">Ultra Miami page</a> for the history.</p>`,
+        },
+        {
+          heading: 'A State of Trance: 15th takeover',
+          body: `<p><a href="/artists/armin-van-buuren">Armin van Buuren</a> is among the headliners, and his A State of Trance stage takeover will be its 15th at Ultra Miami (<a href="https://www.beatportal.com/articles/1678845-ultra-miami-unveils-2027-phase-one-lineup-calvin-harris-dom-dolla-indira-paganotto-more" target="_blank" rel="noopener">Beatportal</a>). The sources do not give the stage day, times or artists yet (<a href="https://edmhousenetwork.com/ultra-miami-2027-reveals-phase-2-lineup-with-80-acts/" target="_blank" rel="noopener">EDM House Network</a>).</p>`,
+        },
+        {
+          heading: 'Other trance-related acts',
+          body: `<p>Vini Vici's Alteza Records returns for its second dedicated psytrance showcase, and <a href="/artists/dash-berlin">Dash Berlin</a> is listed among returning artists (<a href="https://edmhousenetwork.com/ultra-miami-2027-reveals-phase-2-lineup-with-80-acts/" target="_blank" rel="noopener">EDM House Network</a>).</p>`,
+        },
+        {
+          heading: 'Tickets',
+          body: `<p><a href="https://edmhousenetwork.com/ultra-miami-2027-reveals-phase-2-lineup-with-80-acts/" target="_blank" rel="noopener">EDM House Network</a> says tickets are on sale through the festival's official site, with no prices given. Phase 2 added 80+ acts on 16 December 2026.</p>`,
+        },
+      ],
+    },
+    ja: {
+      title: 'トランスファンのためのUltra Miami 2027：Armin van BuurenとASOT 15回目のステージ',
+      description: 'Ultra Miamiは2027年3月26〜28日。Armin van Buurenが出演し、A State of Tranceが15回目のステージを担当。分かっていること・未発表のこと。',
+      excerpt: 'Ultra Miami（2027年3月26〜28日）：Armin van Buuren、ASOTの15回目のステージ、Vini Viciのサイトランス枠、チケット情報。',
+      content: [
+        {
+          heading: 'Ultra Miami 2027：トランス視点のまとめ',
+          body: `<p>Ultra Music Festivalは、<strong>2027年3月26〜28日</strong>にマイアミのBayfront Parkで開催されます（<a href="https://www.beatportal.com/articles/1678845-ultra-miami-unveils-2027-phase-one-lineup-calvin-harris-dom-dolla-indira-paganotto-more" target="_blank" rel="noopener">Beatportal</a>）。3月22〜28日のMiami Music Weekの締めくくりです（<a href="https://www.miamiandbeaches.com/events/miami-music-week-guide" target="_blank" rel="noopener">Miami &amp; Beaches</a>）。歴史は<a href="/events/ultra-music-festival-miami">Ultra Miamiのページ</a>をどうぞ。</p>`,
+        },
+        {
+          heading: 'A State of Trance：15回目のステージ',
+          body: `<p><a href="/artists/armin-van-buuren">Armin van Buuren</a>はヘッドライナーの1人で、彼のA State of Tranceステージは、Ultra Miamiで15回目になります（<a href="https://www.beatportal.com/articles/1678845-ultra-miami-unveils-2027-phase-one-lineup-calvin-harris-dom-dolla-indira-paganotto-more" target="_blank" rel="noopener">Beatportal</a>）。ステージの日程、時間、出演者は、まだ出典に載っていません（<a href="https://edmhousenetwork.com/ultra-miami-2027-reveals-phase-2-lineup-with-80-acts/" target="_blank" rel="noopener">EDM House Network</a>）。</p>`,
+        },
+        {
+          heading: 'ほかのトランス関連',
+          body: `<p>Vini ViciのAlteza Recordsが2回目のサイトランス専用ステージで戻り、<a href="/artists/dash-berlin">Dash Berlin</a>も再出演アーティストに載っています（<a href="https://edmhousenetwork.com/ultra-miami-2027-reveals-phase-2-lineup-with-80-acts/" target="_blank" rel="noopener">EDM House Network</a>）。</p>`,
+        },
+        {
+          heading: 'チケット',
+          body: `<p><a href="https://edmhousenetwork.com/ultra-miami-2027-reveals-phase-2-lineup-with-80-acts/" target="_blank" rel="noopener">EDM House Network</a>によると、チケットは公式サイトで販売中ですが、価格は載っていません。第2弾で、2026年12月16日に80組以上が追加されました。</p>`,
+        },
+      ],
+    },
+  },
 ];

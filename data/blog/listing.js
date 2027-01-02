@@ -1,6 +1,18 @@
 // Lightweight listing data — no article body content.
 // Newest first. Keep in sync with data/blog/posts.js when adding articles.
 export const listing = [
+  { slug: 'ultra-miami-2027-asot-15th-takeover-armin-van-buuren', date: '2027-01-02', readTime: 3, tags: ['ultra-miami', 'miami', 'asot', 'armin-van-buuren', 'festival'],
+    en: { title: 'Ultra Miami 2027 for Trance Fans: Armin van Buuren and ASOT\'s 15th Takeover', excerpt: 'Ultra Miami, 26–28 March 2027: Armin van Buuren, ASOT\'s 15th stage takeover, Vini Vici\'s psytrance showcase, and ticket info.' },
+    ja: { title: 'トランスファンのためのUltra Miami 2027：Armin van BuurenとASOT 15回目のステージ', excerpt: 'Ultra Miami（2027年3月26〜28日）：Armin van Buuren、ASOTの15回目のステージ、Vini Viciのサイトランス枠、チケット情報。' } },
+  { slug: 'trance-world-festival-kiel-2027-ronski-speed', date: '2027-01-02', readTime: 3, tags: ['trance-world-festival', 'kiel', 'germany', 'ronski-speed', 'festival'],
+    en: { title: 'Trance World Festival Kiel 2027: Ronski Speed and a Trance-Only Night on 17 April', excerpt: 'The first Trance World Festival, 17 April 2027 in Kiel: five confirmed acts including Ronski Speed, and ticket tiers from about €12 to €25.' },
+    ja: { title: 'Trance World Festival Kiel 2027：Ronski Speedらが出演、4月17日のトランス専門ナイト', excerpt: '初開催のTrance World Festival（2027年4月17日・キール）：Ronski Speedら5組と、約12〜25ユーロのチケット。' } },
+  { slug: 'trancewave-oslo-2027-atb-chicane-gareth-emery-ottaviani', date: '2027-01-02', readTime: 3, tags: ['trancewave', 'oslo', 'norway', 'atb', 'gareth-emery'],
+    en: { title: 'Trancewave Oslo 2027: ATB, Chicane, Gareth Emery and Giuseppe Ottaviani on 2 April', excerpt: 'Trancewave, 2 April 2027 in Oslo: ATB, Chicane, Gareth Emery and Giuseppe Ottaviani. Venue, times and tickets from 499 kr.' },
+    ja: { title: 'Trancewave Oslo 2027：ATB・Chicane・Gareth Emery・Giuseppe Ottaviani、4月2日', excerpt: 'Trancewave（2027年4月2日・オスロ）：ATB、Chicane、Gareth Emery、Giuseppe Ottaviani。会場、時間、499クローネからのチケット。' } },
+  { slug: 'asot-malaysia-2027-kuala-lumpur-april-10', date: '2027-01-02', readTime: 3, tags: ['asot', 'malaysia', 'kuala-lumpur', 'armin-van-buuren', 'festival'],
+    en: { title: 'ASOT Malaysia 2027: A State of Trance Returns on 10 April After 13 Years', excerpt: 'ASOT returns to Malaysia on 10 April 2027 after 13 years. Date, age limit, pre-registration, and what is still to be announced.' },
+    ja: { title: 'ASOT Malaysia 2027：13年ぶりの開催、4月10日', excerpt: 'ASOTが2027年4月10日に13年ぶりにマレーシアで開催。日付・年齢制限・事前登録と、未発表の内容。' } },
   { slug: 'luminosity-beach-festival-2027-20th-anniversary', date: '2026-12-29', readTime: 3, tags: ['luminosity', 'festival', 'netherlands', 'zandvoort', 'uplifting-trance'],
     en: { title: 'Luminosity Beach Festival 2027: 20th Anniversary Week, Dates and First Lineup', excerpt: 'Luminosity turns 20 with a seven-day anniversary week, 21–27 June 2027. Here are the dates, venues, the first announced artists and the ticket status.' },
     ja: { title: 'Luminosity Beach Festival 2027：20周年の1週間・日程・第1弾ラインナップ', excerpt: 'Luminosityが20周年を迎え、2027年6月21〜27日の7日間を開催。日程・会場・第1弾アーティスト・チケット状況をまとめました。' } },
