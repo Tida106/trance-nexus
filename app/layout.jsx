@@ -187,6 +187,25 @@ export default function RootLayout({ children }) {
           }}
         />
 
+        {/* Travelpayouts Drive loader — required by Travelpayouts for site
+            ownership verification. Keep all Drive features switched OFF in
+            the Travelpayouts dashboard (Drive > Advanced settings); affiliate
+            boxes are placed by hand. Snippet is the vendor-supplied one. */}
+        <script
+          data-noptimize="1"
+          data-cfasync="false"
+          data-wpfc-render="false"
+          dangerouslySetInnerHTML={{
+            __html: `(function () {
+    var script = document.createElement("script");
+    script.async = 1;
+    script.setAttribute("data-cmp-ab","2");
+    script.src = 'https://emrld.ltd/NjMwNTA0.js?t=630504';
+    document.head.appendChild(script);
+})();`,
+          }}
+        />
+
         {/* AdSense — lazyOnload defers until after the load event so it does
             not contend with first paint or hydration. */}
         <Script
